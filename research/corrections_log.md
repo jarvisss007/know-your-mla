@@ -1,0 +1,11 @@
+# Corrections log
+
+Every correction to a published figure or claim, in either direction, with the date, the old value, the new value and the source.
+
+| Date | Page | Old | New | Source |
+|---|---|---|---|---|
+| 30 Nov 2026 | research/treasury/CAG_FINDINGS_DRAFT.md | SJCE Mysuru 50.30, BVBCET Hubballi 95.93 (swapped) | SJCE Mysuru 95.93, BVBCET Hubballi 50.30 (₹ crore) | CAG Report No. 1 of 2026, Table 2.16, p. 58 |
+| 24 Nov 2026 | reports/statewide_check.html | One site, many works: 90 sites, 1,183 works, ₹47.0 crore (75% of money records) | 125 sites, 1,559 works, ₹56.5 crore (all money records) | Bhuvan-BHUGRAM records, full download |
+| 24 Nov 2026 | reports/statewide_check.html | Land development: 518 works, ₹20.2 crore material | 710 works, ₹26.9 crore material | same |
+| 30 Nov 2026 | reports/statewide_check.html | Bachigondanahalli: "no pond visible" | Adds the tank-bed explanation and the satellite water-history check | JRC Global Surface Water; Esri imagery |
+| 30 Nov 2026 | reports/statewide_check.html | Devadurga suspensions placed next to approval speed | Removed (the suspension order does not cite photo approvals) | Assembly Q 1359 of 21 Feb 2024 |
