@@ -186,6 +186,18 @@ For this corporation, as on 31 March 2025 and as on the date of reply:
 3. For each such work where the agreement was terminated, rescinded or closed before completion: the date and reason, the amount paid to that contractor, the date of any re-tender, the name of the new contractor and the new agreement amount.
 4. The same list (item 1) for this office in electronic form (spreadsheet), if it is held in that form.
 """},
+    {"id": "l11", "title": "11. The Chief Minister's grant works given to KRIDL: who did them, and are they done",
+     "to": "Public Information Officer, Office of the Executive Engineer, Karnataka Rural Infrastructure Development Limited (KRIDL), [district] division\n[address]",
+     "why": "The Chief Minister's special grant for 2024-25 sent ₹30 crore for 244 works in Shiggaon-Savanur to KRIDL, a state company that can take government works without an open tender. The order is dated 5 October 2024, ten days before the by-election there was announced (the Government's answer to Assembly question 2844, 18 March 2026). The national auditor has found that KRIDL gets such works done through private \"group leaders\". The answer does not say who did the works or whether they were finished. The same letter works for any seat: change the seat and the order date.",
+     "annex": None,
+     "body": """Information sought
+
+1. For works entrusted to this division under the Chief Minister's special sanction (account head 5054-03-337-0-75-059) for [constituency] in 2024-25, including the 244 works ordered on 5 October 2024 for Shiggaon-Savanur (as listed in the Government's reply to Legislative Assembly unstarred question 2844, answered 18 March 2026): the list of works, with, for each, the work code, the village, the estimated amount, and the dates of administrative approval and technical sanction.
+2. For each such work: the name of every group leader, piece-worker, sub-contractor or supplier engaged, with the date and amount of each work order issued to them.
+3. For each such work: the amounts paid to date to each person named in item 2, with the dates of payment.
+4. For each such work: the date of the completion certificate, or, if not completed, its present stage; and the geo-tagged photographs of the completed work, if held.
+5. The lists in items 1 to 3 in electronic form (spreadsheet), if they are held in that form.
+"""},
 ]
 
 # ---- Kannada (needs a native reader's review, like the rest of the site's Kannada) ----
@@ -331,6 +343,17 @@ KN = {
 2. ಅಂತಹ ಪ್ರತಿ ಕಾಮಗಾರಿಗೆ: ಅನುಮೋದಿಸಿದ ಪ್ರತಿ ಪರಿಷ್ಕೃತ ಅಂದಾಜು, ದಿನಾಂಕ, ಪರಿಷ್ಕೃತ ಮೊತ್ತ, ಅನುಮೋದಿಸಿದ ಅಧಿಕಾರಿ ಮತ್ತು ದಾಖಲಿಸಿದ ಕಾರಣದೊಂದಿಗೆ.
 3. ಪೂರ್ಣಗೊಳ್ಳುವ ಮೊದಲೇ ಕರಾರು ರದ್ದಾದ, ಕೊನೆಗೊಳಿಸಿದ ಅಥವಾ ಮುಕ್ತಾಯಗೊಳಿಸಿದ ಪ್ರತಿ ಕಾಮಗಾರಿಗೆ: ದಿನಾಂಕ ಮತ್ತು ಕಾರಣ, ಆ ಗುತ್ತಿಗೆದಾರನಿಗೆ ಪಾವತಿಸಿದ ಮೊತ್ತ, ಮರು-ಟೆಂಡರ್ ದಿನಾಂಕ, ಹೊಸ ಗುತ್ತಿಗೆದಾರನ ಹೆಸರು ಮತ್ತು ಹೊಸ ಕರಾರು ಮೊತ್ತ.
 4. ಮೇಲಿನ 1ನೇ ಅಂಶದ ಪಟ್ಟಿ ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
+"""},
+    "l11": {"title": "11. ಕೆಆರ್‌ಐಡಿಎಲ್‌ಗೆ ನೀಡಿದ ಮುಖ್ಯಮಂತ್ರಿಗಳ ಅನುದಾನದ ಕಾಮಗಾರಿಗಳು: ಮಾಡಿದವರು ಯಾರು, ಮುಗಿದಿವೆಯೇ",
+            "to": "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿ, ಕಾರ್ಯನಿರ್ವಾಹಕ ಎಂಜಿನಿಯರ್ ಅವರ ಕಚೇರಿ, ಕರ್ನಾಟಕ ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿ ನಿಯಮಿತ (ಕೆಆರ್‌ಐಡಿಎಲ್), [ಜಿಲ್ಲೆ] ವಿಭಾಗ\n[ವಿಳಾಸ]",
+            "why": "2024-25ರ ಮುಖ್ಯಮಂತ್ರಿಗಳ ವಿಶೇಷ ಅನುದಾನದಲ್ಲಿ ಶಿಗ್ಗಾವಿ-ಸವಣೂರಿನ 244 ಕಾಮಗಾರಿಗಳಿಗೆ ₹30 ಕೋಟಿಯನ್ನು ಕೆಆರ್‌ಐಡಿಎಲ್‌ಗೆ ನೀಡಲಾಯಿತು; ಇದು ಮುಕ್ತ ಟೆಂಡರ್ ಇಲ್ಲದೆ ಸರ್ಕಾರಿ ಕಾಮಗಾರಿ ಪಡೆಯಬಹುದಾದ ರಾಜ್ಯ ಸರ್ಕಾರಿ ಕಂಪನಿ. ಆದೇಶದ ದಿನಾಂಕ 5 ಅಕ್ಟೋಬರ್ 2024, ಅಲ್ಲಿನ ಉಪಚುನಾವಣೆ ಘೋಷಣೆಗೆ ಹತ್ತು ದಿನ ಮೊದಲು (ವಿಧಾನಸಭೆ ಪ್ರಶ್ನೆ 2844ಕ್ಕೆ ಸರ್ಕಾರದ ಉತ್ತರ, 18 ಮಾರ್ಚ್ 2026). ಕೆಆರ್‌ಐಡಿಎಲ್ ಇಂತಹ ಕಾಮಗಾರಿಗಳನ್ನು ಖಾಸಗಿ \"ಗುಂಪು ನಾಯಕರ\" ಮೂಲಕ ಮಾಡಿಸುತ್ತದೆ ಎಂದು ರಾಷ್ಟ್ರೀಯ ಲೆಕ್ಕಪರಿಶೋಧಕರು ಕಂಡುಕೊಂಡಿದ್ದಾರೆ. ಕಾಮಗಾರಿ ಮಾಡಿದವರು ಯಾರು, ಅವು ಮುಗಿದಿವೆಯೇ ಎಂದು ಉತ್ತರ ಹೇಳುವುದಿಲ್ಲ. ಯಾವುದೇ ಕ್ಷೇತ್ರಕ್ಕೂ ಇದೇ ಪತ್ರ ಬಳಸಬಹುದು: ಕ್ಷೇತ್ರ ಮತ್ತು ಆದೇಶದ ದಿನಾಂಕ ಬದಲಿಸಿ.",
+            "body": """ಕೋರಿರುವ ಮಾಹಿತಿ
+
+1. 2024-25ರಲ್ಲಿ [ಕ್ಷೇತ್ರ]ಕ್ಕೆ ಮುಖ್ಯಮಂತ್ರಿಗಳ ವಿಶೇಷ ಮಂಜೂರಾತಿಯಡಿ (ಲೆಕ್ಕ ಶೀರ್ಷಿಕೆ 5054-03-337-0-75-059) ಈ ವಿಭಾಗಕ್ಕೆ ವಹಿಸಿದ ಕಾಮಗಾರಿಗಳು, ಶಿಗ್ಗಾವಿ-ಸವಣೂರಿಗೆ 5 ಅಕ್ಟೋಬರ್ 2024ರಂದು ಆದೇಶಿಸಿದ 244 ಕಾಮಗಾರಿಗಳೂ ಸೇರಿ (ವಿಧಾನಸಭೆಯ ಚುಕ್ಕೆ ಗುರುತಿಲ್ಲದ ಪ್ರಶ್ನೆ 2844ಕ್ಕೆ 18 ಮಾರ್ಚ್ 2026ರಂದು ಸರ್ಕಾರ ನೀಡಿದ ಉತ್ತರದಲ್ಲಿರುವಂತೆ): ಕಾಮಗಾರಿಗಳ ಪಟ್ಟಿ; ಪ್ರತಿಯೊಂದಕ್ಕೂ ಕಾಮಗಾರಿ ಸಂಕೇತ, ಗ್ರಾಮ, ಅಂದಾಜು ಮೊತ್ತ, ಆಡಳಿತಾತ್ಮಕ ಅನುಮೋದನೆ ಮತ್ತು ತಾಂತ್ರಿಕ ಮಂಜೂರಾತಿಯ ದಿನಾಂಕಗಳು.
+2. ಅಂತಹ ಪ್ರತಿ ಕಾಮಗಾರಿಗೆ: ತೊಡಗಿಸಿಕೊಂಡ ಪ್ರತಿ ಗುಂಪು ನಾಯಕ, ಪೀಸ್-ವರ್ಕರ್, ಉಪಗುತ್ತಿಗೆದಾರ ಅಥವಾ ಸರಬರಾಜುದಾರರ ಹೆಸರು, ಅವರಿಗೆ ನೀಡಿದ ಪ್ರತಿ ಕಾರ್ಯಾದೇಶದ ದಿನಾಂಕ ಮತ್ತು ಮೊತ್ತದೊಂದಿಗೆ.
+3. ಅಂತಹ ಪ್ರತಿ ಕಾಮಗಾರಿಗೆ: 2ನೇ ಅಂಶದಲ್ಲಿ ಹೆಸರಿಸಿದ ಪ್ರತಿಯೊಬ್ಬರಿಗೆ ಇಲ್ಲಿಯವರೆಗೆ ಪಾವತಿಸಿದ ಮೊತ್ತ, ಪಾವತಿ ದಿನಾಂಕಗಳೊಂದಿಗೆ.
+4. ಅಂತಹ ಪ್ರತಿ ಕಾಮಗಾರಿಗೆ: ಪೂರ್ಣಗೊಂಡ ಪ್ರಮಾಣಪತ್ರದ ದಿನಾಂಕ, ಅಥವಾ ಪೂರ್ಣಗೊಂಡಿಲ್ಲದಿದ್ದರೆ ಅದರ ಪ್ರಸ್ತುತ ಹಂತ; ಮತ್ತು ಪೂರ್ಣಗೊಂಡ ಕಾಮಗಾರಿಯ ಜಿಯೋ-ಟ್ಯಾಗ್ ಮಾಡಿದ ಛಾಯಾಚಿತ್ರಗಳು, ಇದ್ದರೆ.
+5. 1ರಿಂದ 3ನೇ ಅಂಶಗಳ ಪಟ್ಟಿಗಳು ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
 """},
 }
 for _l in LETTERS:
