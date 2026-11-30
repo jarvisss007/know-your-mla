@@ -165,7 +165,7 @@ Checks:
 - 153 convictions, 697 concluded, four years: Lokayukta statement 24 Nov 2026, PTI via ThePrint (link on the tracker page).
 - Same wording as the tracker page; nothing new is claimed.
 
-## 10. Week of 1-5 Dec 2026: five posts, English only. DRAFT, NOT POSTED, waiting for the owner
+## 10. Week of 1-5 Dec 2026: five posts, English only. SCHEDULED on X 30 Nov on the owner's "OK", each with its card, 7:00 AM PST (8:30 PM IST) on 1, 2, 3, 4 and 5 Dec; confirmed in X's Scheduled list (5 posts, 5 images). Link replies still to add after each goes live
 
 One a day at 8:30 PM IST (7:00 AM PST), each with its card and one link reply; Sunday off. Lengths are counted the way X counts them (link = 23, the rupee sign = 2). Every figure is on the linked live page; checked 30 Nov.
 
