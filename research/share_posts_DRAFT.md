@@ -164,3 +164,58 @@ Checks:
 - 148 since 2023, outside the 1,248: Council USQ 452 (628), 20 Aug 2026 (tracker page, "The government's own count").
 - 153 convictions, 697 concluded, four years: Lokayukta statement 24 Nov 2026, PTI via ThePrint (link on the tracker page).
 - Same wording as the tracker page; nothing new is claimed.
+
+## 10. Week of 1-5 Dec 2026: five posts, English only. DRAFT, NOT POSTED, waiting for the owner
+
+One a day at 8:30 PM IST (7:00 AM PST), each with its card and one link reply; Sunday off. Lengths are counted the way X counts them (link = 23, the rupee sign = 2). Every figure is on the linked live page; checked 30 Nov.
+
+### Tue 1 Dec, 8:30 PM IST (7:00 AM PST), card `cards/money/grants-en.png` (276 chars)
+> The BJP MLA for Jamkhandi has taken the CM's grant split to the High Court. In 2025-26, 135 of 136 Congress seats were sanctioned ₹50 crore; 62 of 63 BJP seats and all 18 JD(S) seats ₹25 crore. In 2022 the BJP government did the same: ₹52 crore each to 63 of its own seats.
+
+Link reply:
+```
+Your seat's figures, with the Assembly answers: https://jarvisss007.github.io/know-your-mla/mla/jamkhandi.html
+How we read them: https://jarvisss007.github.io/know-your-mla/reports/follow_the_money.html#cmgrants
+```
+
+### Wed 2 Dec, 8:30 PM IST (7:00 AM PST), card `cards/money/stalled-en.png` (271 chars)
+> A lift-irrigation scheme near Doddahalla, Shivamogga division: estimated at ₹2.30 crore, started March 2009, due August 2010. In March 2025: 90% done, ₹4.50 crore spent, tender cancelled. One of 4,328 unfinished works in Karnataka's own accounts. Who is the contractor?
+
+Link reply:
+```
+The accounts, page by page: https://jarvisss007.github.io/know-your-mla/reports/follow_the_money.html#stalled
+The RTI letter that asks: https://jarvisss007.github.io/know-your-mla/rti.html#letter-l10
+Know a stalled work near you? https://jarvisss007.github.io/know-your-mla/#join
+```
+
+### Thu 3 Dec, 8:30 PM IST (7:00 AM PST), card `cards/join/you-decide-en.png` (186 chars)
+> What should we check next in your town? A road paid for but never built, a tank "desilted" twice, a scheme that never reached you. Tell us in one minute: no account, no name. Link below.
+
+Link reply:
+```
+https://jarvisss007.github.io/know-your-mla/#join
+```
+
+### Fri 4 Dec, 8:30 PM IST (7:00 AM PST), card `cards/money/yettinahole-en.png` (276 chars)
+> Yettinahole, the project to carry water to drought-hit districts east of the Ghats: of 43 works the national auditor checked, 29 worth ₹14,806 crore went to seven contractors. One got 11 contracts worth ₹5,217 crore. 44 of 55 were awarded without checking bidders' finances.
+
+Link reply:
+```
+The audit, with page references: https://jarvisss007.github.io/know-your-mla/reports/follow_the_money.html#yettinahole
+```
+
+### Sat 5 Dec, 8:30 PM IST (7:00 AM PST), card `cards/money/roads-en.png` (265 chars)
+> Karnataka's rural-roads plan: 125 of 126 rural Congress seats got 30 km of road (₹21.87 crore). All 50 rural BJP seats got 22 km (₹16.04 crore); JD(S), 17 of 18. The exceptions run both ways: Channapatna 22 km, Hagaribommanahalli 30. Allocations, not roads built.
+
+Link reply:
+```
+Each seat's figure is on its report card, e.g. https://jarvisss007.github.io/know-your-mla/mla/channapatna.html
+Find your MLA: https://jarvisss007.github.io/know-your-mla/
+```
+
+Checks:
+- Tue: 135/136, 62/63, 18/18 recounted from cmidp_2025_26_by_seat_dept_usq1793.csv (Aug 2025 list, USQ 1793); BJP 2022 Rs 52 cr to 63 seats from USQ 114, shown on every report card; Jamkhandi High Court case (WP 32024/2025) on mla/jamkhandi.html. The live #cmgrants section was corrected for the Aug list on 30 Nov (477bd7d) before this draft.
+- Wed: Finance Accounts 2024-25 App. IX p. 646, as on #stalled; that section now links RTI letter 10 (was wrongly letter 8, fixed 30 Nov, 92c1e44). Third reply line is the #join ask from handoff_have_your_say_X.md.
+- Thu: option A of handoff_have_your_say_X.md, link moved to the reply per the X rules.
+- Fri: CAG Report 10 of 2025, as on #yettinahole (29 of 43, Rs 14,805.80 cr; 11 contracts Rs 5,216.58 cr; 44 of 55).
+- Sat: Pragathi Patha, USQ 654 (10 Dec 2025), recounted from pragathi_patha_allocation_by_seat.csv; part-urban seats (Mangalore North/South, Shimoga, Manvi) are outside the 126/50 rural counts. Shown on every report card.
