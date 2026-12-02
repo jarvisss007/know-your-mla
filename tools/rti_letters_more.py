@@ -112,6 +112,17 @@ Scheme or layout: [name and place]
 3. For each such proceeding: whether any stay was granted, by which authority or court, and on what date.
 4. The number of evictions under section 64A carried out in this circle in each year since 2018, and the area of forest land recovered.
 """},
+    {"id": "l21", "title": "21. Power the state buys from private plants: who sells it, and at what price",
+     "to": "Public Information Officer, [Hubli Electricity Supply Company Ltd (HESCOM) / Bangalore Electricity Supply Company Ltd (BESCOM) / GESCOM / CESC / MESCOM], Corporate Office\n[address]",
+     "why": "Karnataka's electricity supply companies buy power from hundreds of private plants: sugar-mill cogeneration, solar, wind and small hydro. The state renewable energy agency (KREDL) lists 72 sugar-mill cogeneration plants with 1,731.61 MW (February 2023); several of those mills are linked to people in public office through declared shareholdings or directorships. The affidavit every candidate files asks about contracts with government companies only where a private company is involved, so most of these sales never show up there. The supply company's own register shows who sells power to the public, for how long, and at what price.",
+     "annex": None,
+     "body": """Information sought
+
+1. A list of every power-purchase agreement in force at any time since 1 April 2018 between this company and a generator of cogeneration, biomass, solar, wind or mini-hydel power: the generator's name, the plant's location and capacity, the date and term of the agreement, the tariff per unit, and the number of the Karnataka Electricity Regulatory Commission order approving the agreement or tariff, if any.
+2. For each such generator: the units purchased and the amount paid in each financial year from 2018-19 to date, and any amount outstanding on the date of this application.
+3. Every agreement in item 1 that was signed, extended or re-priced without competitive bidding: the date, and the authority that approved it.
+4. The lists in items 1 and 2 in electronic form (spreadsheet), if they are held in that form.
+"""},
 ]
 
 MORE_KN = {
@@ -211,5 +222,15 @@ MORE_KN = {
 2. ಐದು ವರ್ಷಗಳಿಗೂ ಹೆಚ್ಚು ಕಾಲ ಬಾಕಿ ಇರುವ ಪ್ರತಿ ಪ್ರಕ್ರಿಯೆ ಅಥವಾ ಮೇಲ್ಮನವಿಗೆ: ಪ್ರಕರಣ ಸಂಖ್ಯೆ, ಗ್ರಾಮ ಮತ್ತು ಸರ್ವೆ ಸಂಖ್ಯೆ, ವಿಸ್ತೀರ್ಣ, ಮೂಲ ಆದೇಶದ ದಿನಾಂಕ, ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಿದ ದಿನಾಂಕ, ಮತ್ತು ನಡೆದ ವಿಚಾರಣೆಗಳ ದಿನಾಂಕಗಳು.
 3. ಅಂತಹ ಪ್ರತಿ ಪ್ರಕ್ರಿಯೆಗೆ: ಯಾವುದೇ ತಡೆಯಾಜ್ಞೆ ನೀಡಲಾಯಿತೇ, ಯಾವ ಪ್ರಾಧಿಕಾರ ಅಥವಾ ನ್ಯಾಯಾಲಯ, ಯಾವ ದಿನಾಂಕದಂದು.
 4. 2018ರಿಂದ ಪ್ರತಿ ವರ್ಷ ಈ ವೃತ್ತದಲ್ಲಿ ಸೆಕ್ಷನ್ 64ಎ ಅಡಿ ನಡೆಸಿದ ತೆರವುಗಳ ಸಂಖ್ಯೆ, ಮತ್ತು ಮರಳಿ ಪಡೆದ ಅರಣ್ಯ ಭೂಮಿಯ ವಿಸ್ತೀರ್ಣ.
+"""},
+    "l21": {"title": "21. ಖಾಸಗಿ ಘಟಕಗಳಿಂದ ರಾಜ್ಯ ಖರೀದಿಸುವ ವಿದ್ಯುತ್: ಮಾರುವವರು ಯಾರು, ಯಾವ ಬೆಲೆಗೆ",
+            "to": "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿ, [ಹುಬ್ಬಳ್ಳಿ ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿ ನಿಯಮಿತ (ಹೆಸ್ಕಾಂ) / ಬೆಂಗಳೂರು ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿ ನಿಯಮಿತ (ಬೆಸ್ಕಾಂ) / ಜೆಸ್ಕಾಂ / ಸೆಸ್ಕ್ / ಮೆಸ್ಕಾಂ], ಕಾರ್ಪೊರೇಟ್ ಕಚೇರಿ\n[ವಿಳಾಸ]",
+            "why": "ಕರ್ನಾಟಕದ ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿಗಳು ನೂರಾರು ಖಾಸಗಿ ಘಟಕಗಳಿಂದ ವಿದ್ಯುತ್ ಖರೀದಿಸುತ್ತವೆ: ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆಗಳ ಸಹ-ಉತ್ಪಾದನೆ, ಸೌರ, ಪವನ ಮತ್ತು ಕಿರು ಜಲವಿದ್ಯುತ್. ರಾಜ್ಯ ನವೀಕರಿಸಬಹುದಾದ ಇಂಧನ ಸಂಸ್ಥೆ (ಕೆಆರ್‌ಇಡಿಎಲ್) 1,731.61 ಮೆಗಾವ್ಯಾಟ್ ಸಾಮರ್ಥ್ಯದ 72 ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆ ಸಹ-ಉತ್ಪಾದನಾ ಘಟಕಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡಿದೆ (ಫೆಬ್ರವರಿ 2023); ಅವುಗಳಲ್ಲಿ ಹಲವು ಕಾರ್ಖಾನೆಗಳು ಘೋಷಿತ ಷೇರುಗಳು ಅಥವಾ ನಿರ್ದೇಶಕತ್ವದ ಮೂಲಕ ಸಾರ್ವಜನಿಕ ಹುದ್ದೆಯಲ್ಲಿರುವವರೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿವೆ. ಪ್ರತಿ ಅಭ್ಯರ್ಥಿ ಸಲ್ಲಿಸುವ ಪ್ರಮಾಣಪತ್ರವು ಸರ್ಕಾರಿ ಕಂಪನಿಗಳೊಂದಿಗಿನ ಗುತ್ತಿಗೆಗಳ ಬಗ್ಗೆ ಖಾಸಗಿ ಕಂಪನಿ ಒಳಗೊಂಡಿದ್ದರೆ ಮಾತ್ರ ಕೇಳುತ್ತದೆ; ಹೀಗಾಗಿ ಈ ಮಾರಾಟಗಳಲ್ಲಿ ಹೆಚ್ಚಿನವು ಅಲ್ಲಿ ಕಾಣಿಸುವುದೇ ಇಲ್ಲ. ಸಾರ್ವಜನಿಕರಿಗೆ ವಿದ್ಯುತ್ ಮಾರುವವರು ಯಾರು, ಎಷ್ಟು ಕಾಲ, ಯಾವ ಬೆಲೆಗೆ ಎಂಬುದನ್ನು ಸರಬರಾಜು ಕಂಪನಿಯ ಸ್ವಂತ ರಿಜಿಸ್ಟರ್ ತೋರಿಸುತ್ತದೆ.",
+            "body": """ಕೋರಿರುವ ಮಾಹಿತಿ
+
+1. 1 ಏಪ್ರಿಲ್ 2018ರಿಂದ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಜಾರಿಯಲ್ಲಿದ್ದ, ಈ ಕಂಪನಿ ಮತ್ತು ಸಹ-ಉತ್ಪಾದನೆ, ಜೀವರಾಶಿ, ಸೌರ, ಪವನ ಅಥವಾ ಕಿರು ಜಲವಿದ್ಯುತ್ ಉತ್ಪಾದಕರ ನಡುವಿನ ಪ್ರತಿ ವಿದ್ಯುತ್ ಖರೀದಿ ಒಪ್ಪಂದದ ಪಟ್ಟಿ: ಉತ್ಪಾದಕರ ಹೆಸರು, ಘಟಕದ ಸ್ಥಳ ಮತ್ತು ಸಾಮರ್ಥ್ಯ, ಒಪ್ಪಂದದ ದಿನಾಂಕ ಮತ್ತು ಅವಧಿ, ಪ್ರತಿ ಯೂನಿಟ್ ದರ, ಮತ್ತು ಒಪ್ಪಂದ ಅಥವಾ ದರವನ್ನು ಅನುಮೋದಿಸಿದ ಕರ್ನಾಟಕ ವಿದ್ಯುತ್ ನಿಯಂತ್ರಣ ಆಯೋಗದ ಆದೇಶದ ಸಂಖ್ಯೆ, ಇದ್ದರೆ.
+2. ಅಂತಹ ಪ್ರತಿ ಉತ್ಪಾದಕರಿಗೆ: 2018-19ರಿಂದ ಇಲ್ಲಿಯವರೆಗೆ ಪ್ರತಿ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ಖರೀದಿಸಿದ ಯೂನಿಟ್‌ಗಳು ಮತ್ತು ಪಾವತಿಸಿದ ಮೊತ್ತ, ಮತ್ತು ಈ ಅರ್ಜಿಯ ದಿನಾಂಕದಂದು ಬಾಕಿ ಇರುವ ಮೊತ್ತ.
+3. 1ನೇ ಅಂಶದಲ್ಲಿನ ಒಪ್ಪಂದಗಳಲ್ಲಿ ಸ್ಪರ್ಧಾತ್ಮಕ ಬಿಡ್ ಇಲ್ಲದೆ ಸಹಿ ಮಾಡಿದ, ವಿಸ್ತರಿಸಿದ ಅಥವಾ ದರ ಬದಲಿಸಿದ ಪ್ರತಿಯೊಂದು: ದಿನಾಂಕ, ಮತ್ತು ಅನುಮೋದಿಸಿದ ಪ್ರಾಧಿಕಾರ.
+4. 1 ಮತ್ತು 2ನೇ ಅಂಶಗಳ ಪಟ್ಟಿಗಳು ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
 """},
 }
