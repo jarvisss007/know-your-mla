@@ -123,6 +123,17 @@ Scheme or layout: [name and place]
 3. Every agreement in item 1 that was signed, extended or re-priced without competitive bidding: the date, and the authority that approved it.
 4. The lists in items 1 and 2 in electronic form (spreadsheet), if they are held in that form.
 """},
+    {"id": "l22", "title": "22. Sugarcane bills: which mills paid farmers by the end of the season",
+     "to": "Public Information Officer, Office of the Commissioner for Cane Development and Director of Sugar, Bengaluru\n[address]",
+     "why": "Sugar mills must pay farmers the fair and remunerative price within 14 days of receiving cane, or pay 15% a year interest (Sugarcane (Control) Order, 1966). On 28 February 2026, mid-season, Karnataka's mills still owed farmers ₹4,746 crore, and the Government tabled a mill-by-mill statement in the Assembly. Since then only district totals have been reported. The Cane Commissioner's fortnightly statement shows, mill by mill, who paid and who did not.",
+     "annex": None,
+     "body": """Information sought
+
+1. The mill-wise fortnightly statement of cane payments for the 2025-26 season as on the last date of crushing and as on 30 September 2026: for each factory, the cane crushed, the amount payable at the fair and remunerative price, the amount payable as additional price under the Government order of November 2025, the amount paid, and the balance.
+2. For each factory with a balance on 30 September 2026: whether interest under clause 3(3A) of the Sugarcane (Control) Order, 1966 was paid to farmers, and the amount; and the date of any notice under clause 3(8) or any Revenue Recovery Certificate issued, with the amount and the present status of recovery.
+3. The same statement as in item 1 for the 2026-27 season, as on the latest date for which it has been prepared.
+4. The statements in items 1 and 3 in electronic form (spreadsheet), if they are held in that form.
+"""},
 ]
 
 MORE_KN = {
@@ -232,5 +243,15 @@ MORE_KN = {
 2. ಅಂತಹ ಪ್ರತಿ ಉತ್ಪಾದಕರಿಗೆ: 2018-19ರಿಂದ ಇಲ್ಲಿಯವರೆಗೆ ಪ್ರತಿ ಹಣಕಾಸು ವರ್ಷದಲ್ಲಿ ಖರೀದಿಸಿದ ಯೂನಿಟ್‌ಗಳು ಮತ್ತು ಪಾವತಿಸಿದ ಮೊತ್ತ, ಮತ್ತು ಈ ಅರ್ಜಿಯ ದಿನಾಂಕದಂದು ಬಾಕಿ ಇರುವ ಮೊತ್ತ.
 3. 1ನೇ ಅಂಶದಲ್ಲಿನ ಒಪ್ಪಂದಗಳಲ್ಲಿ ಸ್ಪರ್ಧಾತ್ಮಕ ಬಿಡ್ ಇಲ್ಲದೆ ಸಹಿ ಮಾಡಿದ, ವಿಸ್ತರಿಸಿದ ಅಥವಾ ದರ ಬದಲಿಸಿದ ಪ್ರತಿಯೊಂದು: ದಿನಾಂಕ, ಮತ್ತು ಅನುಮೋದಿಸಿದ ಪ್ರಾಧಿಕಾರ.
 4. 1 ಮತ್ತು 2ನೇ ಅಂಶಗಳ ಪಟ್ಟಿಗಳು ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
+"""},
+    "l22": {"title": "22. ಕಬ್ಬಿನ ಬಿಲ್ಲುಗಳು: ಹಂಗಾಮಿನ ಕೊನೆಗೆ ರೈತರಿಗೆ ಯಾವ ಕಾರ್ಖಾನೆಗಳು ಪಾವತಿಸಿದವು",
+            "to": "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿ, ಕಬ್ಬು ಅಭಿವೃದ್ಧಿ ಆಯುಕ್ತರು ಮತ್ತು ಸಕ್ಕರೆ ನಿರ್ದೇಶಕರ ಕಚೇರಿ, ಬೆಂಗಳೂರು\n[ವಿಳಾಸ]",
+            "why": "ಸಕ್ಕರೆ ಕಾರ್ಖಾನೆಗಳು ಕಬ್ಬು ಪಡೆದ 14 ದಿನಗಳೊಳಗೆ ರೈತರಿಗೆ ನ್ಯಾಯಯುತ ಮತ್ತು ಲಾಭದಾಯಕ ಬೆಲೆ ಪಾವತಿಸಬೇಕು, ಇಲ್ಲದಿದ್ದರೆ ವರ್ಷಕ್ಕೆ 15% ಬಡ್ಡಿ ನೀಡಬೇಕು (ಕಬ್ಬು (ನಿಯಂತ್ರಣ) ಆದೇಶ, 1966). ಹಂಗಾಮಿನ ಮಧ್ಯೆ, 28 ಫೆಬ್ರವರಿ 2026ರಂದು, ಕರ್ನಾಟಕದ ಕಾರ್ಖಾನೆಗಳು ರೈತರಿಗೆ ಇನ್ನೂ ₹4,746 ಕೋಟಿ ಬಾಕಿ ಉಳಿಸಿಕೊಂಡಿದ್ದವು; ಸರ್ಕಾರ ಕಾರ್ಖಾನೆವಾರು ವಿವರವನ್ನು ವಿಧಾನಸಭೆಯಲ್ಲಿ ಮಂಡಿಸಿತು. ಅಂದಿನಿಂದ ಜಿಲ್ಲಾ ಒಟ್ಟು ಮೊತ್ತಗಳು ಮಾತ್ರ ವರದಿಯಾಗಿವೆ. ಯಾರು ಪಾವತಿಸಿದರು, ಯಾರು ಪಾವತಿಸಲಿಲ್ಲ ಎಂಬುದನ್ನು ಕಬ್ಬು ಆಯುಕ್ತರ ಹದಿನೈದು ದಿನಗಳ ವಿವರಣಾ ಪಟ್ಟಿ ಕಾರ್ಖಾನೆವಾರು ತೋರಿಸುತ್ತದೆ.",
+            "body": """ಕೋರಿರುವ ಮಾಹಿತಿ
+
+1. 2025-26ರ ಹಂಗಾಮಿನ ಕಬ್ಬು ಪಾವತಿಯ ಕಾರ್ಖಾನೆವಾರು ಹದಿನೈದು ದಿನಗಳ ವಿವರಣಾ ಪಟ್ಟಿ, ಅರೆಯುವಿಕೆಯ ಕೊನೆಯ ದಿನಾಂಕದಂದು ಮತ್ತು 30 ಸೆಪ್ಟೆಂಬರ್ 2026ರಂದು ಇದ್ದಂತೆ: ಪ್ರತಿ ಕಾರ್ಖಾನೆಗೆ ಅರೆದ ಕಬ್ಬು, ನ್ಯಾಯಯುತ ಮತ್ತು ಲಾಭದಾಯಕ ಬೆಲೆಯಲ್ಲಿ ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ, ನವೆಂಬರ್ 2025ರ ಸರ್ಕಾರಿ ಆದೇಶದಡಿ ಹೆಚ್ಚುವರಿ ಬೆಲೆಯಾಗಿ ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ, ಪಾವತಿಸಿದ ಮೊತ್ತ, ಮತ್ತು ಬಾಕಿ.
+2. 30 ಸೆಪ್ಟೆಂಬರ್ 2026ರಂದು ಬಾಕಿ ಇದ್ದ ಪ್ರತಿ ಕಾರ್ಖಾನೆಗೆ: ಕಬ್ಬು (ನಿಯಂತ್ರಣ) ಆದೇಶ, 1966ರ ಖಂಡ 3(3ಎ)ರಡಿ ರೈತರಿಗೆ ಬಡ್ಡಿ ಪಾವತಿಸಲಾಯಿತೇ, ಮತ್ತು ಮೊತ್ತ; ಹಾಗೂ ಖಂಡ 3(8)ರಡಿ ನೀಡಿದ ಯಾವುದೇ ನೋಟಿಸ್ ಅಥವಾ ಕಂದಾಯ ವಸೂಲಾತಿ ಪ್ರಮಾಣಪತ್ರದ ದಿನಾಂಕ, ಮೊತ್ತ ಮತ್ತು ವಸೂಲಾತಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ.
+3. 2026-27ರ ಹಂಗಾಮಿಗೆ 1ನೇ ಅಂಶದಲ್ಲಿರುವಂತೆಯೇ ವಿವರಣಾ ಪಟ್ಟಿ, ಅದನ್ನು ಸಿದ್ಧಪಡಿಸಿದ ಇತ್ತೀಚಿನ ದಿನಾಂಕದಂತೆ.
+4. 1 ಮತ್ತು 3ನೇ ಅಂಶಗಳ ವಿವರಣಾ ಪಟ್ಟಿಗಳು ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
 """},
 }
