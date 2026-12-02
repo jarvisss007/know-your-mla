@@ -145,6 +145,17 @@ Scheme or layout: [name and place]
 3. The number of cases of illegal quarrying or mining booked in this district in each year since 2018, the total penalty imposed, and the total recovered.
 4. If names are withheld under section 8(1)(j), please give the rest of the information with the names removed (section 10). The register in item 1 in electronic form (spreadsheet), if it is held in that form.
 """},
+    {"id": "l24", "title": "24. Land and civic-amenity sites given to trusts and institutions",
+     "to": "Public Information Officer, [Bangalore Development Authority / the Urban Development Authority of (city) / Karnataka Industrial Areas Development Board / Office of the Deputy Commissioner, (district)]\n[address]",
+     "why": "Every new layout keeps civic-amenity (CA) sites for schools, hospitals, temples and community halls, and the State also grants Government land and industrial-area plots to trusts and institutions. Under the 2016 CA-site rules, a site may be given at half the rate only to bodies serving people with disabilities, SC and ST bodies, Kannada-medium-only schools and government offices; everyone else pays at least the guideline rate. Lists of who received such land appear only in pieces, when a legislator asks a question in the Assembly. Many legislators declare trusts and educational institutions in their own affidavits, but there is no complete register to check those against.",
+     "annex": None,
+     "body": """Information sought
+
+1. A list of every civic-amenity site, grant of Government land, or institutional or civic-amenity plot allotted by this office to a trust, society, educational, medical or religious institution, or any other private body, from 1 April 2013 to the date of this application, showing for each: the name of the allottee, the village or layout and site or survey number, the extent, the purpose, the rate charged and any concession given (with the rule or order under which it was given), the date of the allotment order, and the lease period.
+2. For each allotment in item 1: whether it was later cancelled, surrendered or taken back, and whether the site has been used for the purpose for which it was given (as on the date of the last inspection, with that date).
+3. Copies of any orders made since 1 April 2013 that allowed an allotment in item 1 to be made below the rate fixed by the rules, or outside the categories allowed by the rules.
+4. The list in item 1 in electronic form (spreadsheet), if it is held in that form.
+"""},
 ]
 
 MORE_KN = {
@@ -274,5 +285,15 @@ MORE_KN = {
 2. 1 ಏಪ್ರಿಲ್ 2017ರಿಂದ ಈ ಕಚೇರಿ ಹೊರಡಿಸಿದ, ₹1 ಕೋಟಿ ಅಥವಾ ಹೆಚ್ಚಿನ ಮೊತ್ತದ ರಾಜಧನ, ದಂಡ ಅಥವಾ ಅನುಮತಿಯಿಲ್ಲದೆ ತೆಗೆದ ಖನಿಜದ ಮೌಲ್ಯದ ಪ್ರತಿಯೊಂದು ಬೇಡಿಕೆ: ಬೇಡಿಕೆಯ ಉಲ್ಲೇಖ ಮತ್ತು ದಿನಾಂಕ, ಮೊತ್ತ, ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆ, ಮತ್ತು ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ (ಪಾವತಿಸಲಾಗಿದೆ, ವಿವಾದದಲ್ಲಿದೆ, ನ್ಯಾಯಾಲಯ ಅಥವಾ ಪ್ರಾಧಿಕಾರ ತಡೆ ನೀಡಿದೆ, ಅಥವಾ ಬಾಕಿ).
 3. 2018ರಿಂದ ಪ್ರತಿ ವರ್ಷ ಈ ಜಿಲ್ಲೆಯಲ್ಲಿ ದಾಖಲಾದ ಅಕ್ರಮ ಕಲ್ಲುಗಣಿಗಾರಿಕೆ ಅಥವಾ ಗಣಿಗಾರಿಕೆ ಪ್ರಕರಣಗಳ ಸಂಖ್ಯೆ, ವಿಧಿಸಿದ ಒಟ್ಟು ದಂಡ, ಮತ್ತು ವಸೂಲಾದ ಒಟ್ಟು ಮೊತ್ತ.
 4. ಹೆಸರುಗಳನ್ನು ಸೆಕ್ಷನ್ 8(1)(ಜೆ)ರಡಿ ತಡೆಹಿಡಿದರೆ, ಹೆಸರುಗಳನ್ನು ತೆಗೆದು ಉಳಿದ ಮಾಹಿತಿಯನ್ನು ನೀಡಿ (ಸೆಕ್ಷನ್ 10). 1ನೇ ಅಂಶದ ನೋಂದಣಿ ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
+"""},
+    "l24": {"title": "24. ಟ್ರಸ್ಟ್‌ಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳಿಗೆ ನೀಡಿದ ಭೂಮಿ ಮತ್ತು ನಾಗರಿಕ ಸೌಲಭ್ಯ ನಿವೇಶನಗಳು",
+            "to": "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿ, [ಬೆಂಗಳೂರು ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ / (ನಗರ) ನಗರಾಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರ / ಕರ್ನಾಟಕ ಕೈಗಾರಿಕಾ ಪ್ರದೇಶಾಭಿವೃದ್ಧಿ ಮಂಡಳಿ / ಜಿಲ್ಲಾಧಿಕಾರಿಗಳ ಕಚೇರಿ, (ಜಿಲ್ಲೆ)]\n[ವಿಳಾಸ]",
+            "why": "ಪ್ರತಿ ಹೊಸ ಬಡಾವಣೆಯಲ್ಲಿ ಶಾಲೆ, ಆಸ್ಪತ್ರೆ, ದೇವಸ್ಥಾನ ಮತ್ತು ಸಮುದಾಯ ಭವನಗಳಿಗಾಗಿ ನಾಗರಿಕ ಸೌಲಭ್ಯ (ಸಿಎ) ನಿವೇಶನಗಳನ್ನು ಮೀಸಲಿಡಲಾಗುತ್ತದೆ; ಸರ್ಕಾರವು ಟ್ರಸ್ಟ್‌ಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳಿಗೆ ಸರ್ಕಾರಿ ಭೂಮಿ ಮತ್ತು ಕೈಗಾರಿಕಾ ಪ್ರದೇಶದ ನಿವೇಶನಗಳನ್ನೂ ನೀಡುತ್ತದೆ. 2016ರ ಸಿಎ ನಿವೇಶನ ನಿಯಮಗಳ ಪ್ರಕಾರ, ಅಂಗವಿಕಲರ ಸೇವೆಯ ಸಂಸ್ಥೆಗಳು, ಪರಿಶಿಷ್ಟ ಜಾತಿ ಮತ್ತು ಪರಿಶಿಷ್ಟ ಪಂಗಡದ ಸಂಸ್ಥೆಗಳು, ಕನ್ನಡ ಮಾಧ್ಯಮ ಮಾತ್ರದ ಶಾಲೆಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ಕಚೇರಿಗಳಿಗೆ ಮಾತ್ರ ಅರ್ಧ ದರದಲ್ಲಿ ನಿವೇಶನ ನೀಡಬಹುದು; ಉಳಿದವರು ಕನಿಷ್ಠ ಮಾರ್ಗಸೂಚಿ ದರ ಪಾವತಿಸಬೇಕು. ಇಂತಹ ಭೂಮಿ ಯಾರಿಗೆ ಸಿಕ್ಕಿತು ಎಂಬ ಪಟ್ಟಿಗಳು ಶಾಸಕರು ವಿಧಾನಸಭೆಯಲ್ಲಿ ಪ್ರಶ್ನೆ ಕೇಳಿದಾಗ ಮಾತ್ರ, ತುಣುಕುಗಳಾಗಿ ಹೊರಬರುತ್ತವೆ. ಅನೇಕ ಶಾಸಕರು ತಮ್ಮ ಪ್ರಮಾಣಪತ್ರಗಳಲ್ಲಿ ಟ್ರಸ್ಟ್‌ಗಳು ಮತ್ತು ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳನ್ನು ಘೋಷಿಸುತ್ತಾರೆ, ಆದರೆ ಅವುಗಳನ್ನು ಹೋಲಿಸಿ ನೋಡಲು ಸಂಪೂರ್ಣ ನೋಂದಣಿ ಇಲ್ಲ.",
+            "body": """ಕೋರಿರುವ ಮಾಹಿತಿ
+
+1. 1 ಏಪ್ರಿಲ್ 2013ರಿಂದ ಈ ಅರ್ಜಿಯ ದಿನಾಂಕದವರೆಗೆ ಈ ಕಚೇರಿಯು ಟ್ರಸ್ಟ್, ಸಂಘ, ಶೈಕ್ಷಣಿಕ, ವೈದ್ಯಕೀಯ ಅಥವಾ ಧಾರ್ಮಿಕ ಸಂಸ್ಥೆ, ಅಥವಾ ಇತರ ಯಾವುದೇ ಖಾಸಗಿ ಸಂಸ್ಥೆಗೆ ಹಂಚಿಕೆ ಮಾಡಿದ ಪ್ರತಿಯೊಂದು ನಾಗರಿಕ ಸೌಲಭ್ಯ ನಿವೇಶನ, ಸರ್ಕಾರಿ ಭೂಮಿಯ ಮಂಜೂರಾತಿ, ಅಥವಾ ಸಾಂಸ್ಥಿಕ ಅಥವಾ ನಾಗರಿಕ ಸೌಲಭ್ಯ ನಿವೇಶನದ ಪಟ್ಟಿ. ಪ್ರತಿಯೊಂದಕ್ಕೂ: ಹಂಚಿಕೆದಾರರ ಹೆಸರು, ಗ್ರಾಮ ಅಥವಾ ಬಡಾವಣೆ ಮತ್ತು ನಿವೇಶನ ಅಥವಾ ಸರ್ವೆ ನಂಬರ್, ವಿಸ್ತೀರ್ಣ, ಉದ್ದೇಶ, ವಿಧಿಸಿದ ದರ ಮತ್ತು ನೀಡಿದ ಯಾವುದೇ ರಿಯಾಯಿತಿ (ಅದನ್ನು ನೀಡಿದ ನಿಯಮ ಅಥವಾ ಆದೇಶದೊಂದಿಗೆ), ಹಂಚಿಕೆ ಆದೇಶದ ದಿನಾಂಕ, ಮತ್ತು ಗುತ್ತಿಗೆ ಅವಧಿ.
+2. 1ನೇ ಅಂಶದ ಪ್ರತಿ ಹಂಚಿಕೆಗೆ: ಅದನ್ನು ನಂತರ ರದ್ದುಪಡಿಸಲಾಯಿತೇ, ಹಿಂದಿರುಗಿಸಲಾಯಿತೇ ಅಥವಾ ವಾಪಸ್ ಪಡೆಯಲಾಯಿತೇ; ಮತ್ತು ನೀಡಿದ ಉದ್ದೇಶಕ್ಕೆ ನಿವೇಶನವನ್ನು ಬಳಸಲಾಗುತ್ತಿದೆಯೇ (ಕೊನೆಯ ತಪಾಸಣೆಯ ದಿನಾಂಕದಂತೆ, ಆ ದಿನಾಂಕದೊಂದಿಗೆ).
+3. 1ನೇ ಅಂಶದಲ್ಲಿನ ಯಾವುದೇ ಹಂಚಿಕೆಯನ್ನು ನಿಯಮಗಳು ನಿಗದಿಪಡಿಸಿದ ದರಕ್ಕಿಂತ ಕಡಿಮೆ ದರದಲ್ಲಿ, ಅಥವಾ ನಿಯಮಗಳು ಅನುಮತಿಸಿದ ವರ್ಗಗಳ ಹೊರಗೆ, ಮಾಡಲು ಅನುಮತಿಸಿದ, 1 ಏಪ್ರಿಲ್ 2013ರಿಂದ ಹೊರಡಿಸಿದ ಯಾವುದೇ ಆದೇಶಗಳ ಪ್ರತಿಗಳು.
+4. 1ನೇ ಅಂಶದ ಪಟ್ಟಿ ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
 """},
 }

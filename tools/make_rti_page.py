@@ -356,7 +356,7 @@ KN = {
 5. 1ರಿಂದ 3ನೇ ಅಂಶಗಳ ಪಟ್ಟಿಗಳು ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
 """},
 }
-from rti_letters_more import MORE, MORE_KN  # letters 12-23 (land, co-operatives, sanctions, power purchases, cane bills, quarry leases)
+from rti_letters_more import MORE, MORE_KN  # letters 12-24 (land, co-operatives, sanctions, power purchases, cane bills, quarry leases, CA sites)
 LETTERS += MORE
 KN.update(MORE_KN)
 for _l in LETTERS:
@@ -524,7 +524,7 @@ page = f"""<!doctype html>
 <h2{K("ಪತ್ರಗಳು")}>The letters</h2>
 {''.join(cards[:11])}
 <h2 id="more-letters"{K("ಇನ್ನಷ್ಟು ಪತ್ರಗಳು: ಭೂಮಿ, ಸಹಕಾರ ಸಾಲ, ತಡೆಹಿಡಿದ ಮಂಜೂರಾತಿಗಳು")}>More letters: land, co-operative loans, stalled sanctions</h2>
-<p class="note"{K("12ರಿಂದ 23ರವರೆಗಿನ ಪತ್ರಗಳು 2026ರ ದಾಳಿಗಳನ್ನು ಮೀರಿ ಹೋಗುತ್ತವೆ. ಸರ್ಕಾರದ ವಿವೇಚನೆಯಲ್ಲಿ ನಿವೇಶನ ಪಡೆದವರು ಯಾರು, ಸಹಕಾರ ಸಂಸ್ಥೆಗಳು ತಮ್ಮದೇ ನಿರ್ದೇಶಕರಿಗೆ ಎಷ್ಟು ಸಾಲ ನೀಡುತ್ತವೆ, ಅಭಿಯೋಜನೆಯ ಮಂಜೂರಾತಿ ಕೋರಿಕೆಗಳು ಮತ್ತು ಲೋಕಾಯುಕ್ತ ವರದಿಗಳು ವರ್ಷಗಟ್ಟಲೆ ಏಕೆ ಬಾಕಿ ಉಳಿಯುತ್ತವೆ: ಈ ಪ್ರಶ್ನೆಗಳ ಹಿಂದಿನ ದಾಖಲೆಗಳನ್ನು ಅವು ಕೇಳುತ್ತವೆ. ಅವು ಯಾರನ್ನೂ ಹೆಸರಿಸುವುದಿಲ್ಲ; ಎಲ್ಲರನ್ನೂ ಒಳಗೊಳ್ಳುವ ರಿಜಿಸ್ಟರ್‌ಗಳನ್ನು ಕೇಳುತ್ತವೆ. [ಚೌಕ ಆವರಣ]ಗಳಲ್ಲಿನ ಭಾಗಗಳನ್ನು ನೀವೇ ತುಂಬಿ.")}>Letters 12 to 23 go beyond the 2026 raids. They ask for the records behind questions our research keeps reaching: who got sites at the Government's discretion, what co-operatives lend to their own directors, who sells power to the state, which sugar mills paid farmers, who holds quarry leases, and why requests to prosecute and Lokayukta findings sit for years. They name no one; they ask for registers that cover everyone. Fill in the parts in [square brackets] yourself.</p>
+<p class="note"{K("12ರಿಂದ 24ರವರೆಗಿನ ಪತ್ರಗಳು 2026ರ ದಾಳಿಗಳನ್ನು ಮೀರಿ ಹೋಗುತ್ತವೆ. ಸರ್ಕಾರದ ವಿವೇಚನೆಯಲ್ಲಿ ನಿವೇಶನ ಮತ್ತು ನಾಗರಿಕ ಸೌಲಭ್ಯ ಭೂಮಿ ಪಡೆದವರು ಯಾರು, ಸಹಕಾರ ಸಂಸ್ಥೆಗಳು ತಮ್ಮದೇ ನಿರ್ದೇಶಕರಿಗೆ ಎಷ್ಟು ಸಾಲ ನೀಡುತ್ತವೆ, ಅಭಿಯೋಜನೆಯ ಮಂಜೂರಾತಿ ಕೋರಿಕೆಗಳು ಮತ್ತು ಲೋಕಾಯುಕ್ತ ವರದಿಗಳು ವರ್ಷಗಟ್ಟಲೆ ಏಕೆ ಬಾಕಿ ಉಳಿಯುತ್ತವೆ: ಈ ಪ್ರಶ್ನೆಗಳ ಹಿಂದಿನ ದಾಖಲೆಗಳನ್ನು ಅವು ಕೇಳುತ್ತವೆ. ಅವು ಯಾರನ್ನೂ ಹೆಸರಿಸುವುದಿಲ್ಲ; ಎಲ್ಲರನ್ನೂ ಒಳಗೊಳ್ಳುವ ರಿಜಿಸ್ಟರ್‌ಗಳನ್ನು ಕೇಳುತ್ತವೆ. [ಚೌಕ ಆವರಣ]ಗಳಲ್ಲಿನ ಭಾಗಗಳನ್ನು ನೀವೇ ತುಂಬಿ.")}>Letters 12 to 24 go beyond the 2026 raids. They ask for the records behind questions our research keeps reaching: who got sites and civic-amenity land at the Government's discretion, what co-operatives lend to their own directors, who sells power to the state, which sugar mills paid farmers, who holds quarry leases, and why requests to prosecute and Lokayukta findings sit for years. They name no one; they ask for registers that cover everyone. Fill in the parts in [square brackets] yourself.</p>
 {''.join(cards[11:])}
 
 <h2{K("ಸಲ್ಲಿಸುವುದು ಹೇಗೆ")}>How to file</h2>
