@@ -134,6 +134,17 @@ Scheme or layout: [name and place]
 3. The same statement as in item 1 for the 2026-27 season, as on the latest date for which it has been prepared.
 4. The statements in items 1 and 3 in electronic form (spreadsheet), if they are held in that form.
 """},
+    {"id": "l23", "title": "23. Quarries and mines: who holds the leases, and who owes the State",
+     "to": "Public Information Officer, Office of the Senior Geologist / Deputy Director, Department of Mines and Geology, [district]\n[address]",
+     "why": "Every stone quarry and mine in Karnataka works under a lease or permit granted by the Department of Mines and Geology, and every stone crusher needs a licence. A lease is a contract with the State Government, which a candidate must declare in the election affidavit if it is held personally or through a partnership firm or private company. Among Karnataka's legislators, many declare quarry, crusher or mineral businesses, but only one has listed a quarry lease there. The Department's register of leases and its demands for unpaid royalty and penalties are not published online.",
+     "annex": None,
+     "body": """Information sought
+
+1. The register of every quarry lease, mining lease, quarry permit and stone-crusher licence in force in this district on the date of this application: the name of the lessee or licensee (person or firm), the village and survey number, the area, the mineral, the date of grant and the term.
+2. Every demand for royalty, penalty or the value of minerals removed without permission, of ₹1 crore or more, raised by this office since 1 April 2017: the demand reference and date, the amount, the person or firm, and its present status (paid, disputed, stayed by a court or authority, or pending).
+3. The number of cases of illegal quarrying or mining booked in this district in each year since 2018, the total penalty imposed, and the total recovered.
+4. If names are withheld under section 8(1)(j), please give the rest of the information with the names removed (section 10). The register in item 1 in electronic form (spreadsheet), if it is held in that form.
+"""},
 ]
 
 MORE_KN = {
@@ -253,5 +264,15 @@ MORE_KN = {
 2. 30 ಸೆಪ್ಟೆಂಬರ್ 2026ರಂದು ಬಾಕಿ ಇದ್ದ ಪ್ರತಿ ಕಾರ್ಖಾನೆಗೆ: ಕಬ್ಬು (ನಿಯಂತ್ರಣ) ಆದೇಶ, 1966ರ ಖಂಡ 3(3ಎ)ರಡಿ ರೈತರಿಗೆ ಬಡ್ಡಿ ಪಾವತಿಸಲಾಯಿತೇ, ಮತ್ತು ಮೊತ್ತ; ಹಾಗೂ ಖಂಡ 3(8)ರಡಿ ನೀಡಿದ ಯಾವುದೇ ನೋಟಿಸ್ ಅಥವಾ ಕಂದಾಯ ವಸೂಲಾತಿ ಪ್ರಮಾಣಪತ್ರದ ದಿನಾಂಕ, ಮೊತ್ತ ಮತ್ತು ವಸೂಲಾತಿಯ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ.
 3. 2026-27ರ ಹಂಗಾಮಿಗೆ 1ನೇ ಅಂಶದಲ್ಲಿರುವಂತೆಯೇ ವಿವರಣಾ ಪಟ್ಟಿ, ಅದನ್ನು ಸಿದ್ಧಪಡಿಸಿದ ಇತ್ತೀಚಿನ ದಿನಾಂಕದಂತೆ.
 4. 1 ಮತ್ತು 3ನೇ ಅಂಶಗಳ ವಿವರಣಾ ಪಟ್ಟಿಗಳು ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
+"""},
+    "l23": {"title": "23. ಕಲ್ಲುಗಣಿ ಮತ್ತು ಗಣಿಗಳು: ಗುತ್ತಿಗೆ ಯಾರ ಬಳಿ ಇದೆ, ಸರ್ಕಾರಕ್ಕೆ ಯಾರು ಬಾಕಿ ಉಳಿಸಿದ್ದಾರೆ",
+            "to": "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿ, ಹಿರಿಯ ಭೂವಿಜ್ಞಾನಿ / ಉಪ ನಿರ್ದೇಶಕರ ಕಚೇರಿ, ಗಣಿ ಮತ್ತು ಭೂವಿಜ್ಞಾನ ಇಲಾಖೆ, [ಜಿಲ್ಲೆ]\n[ವಿಳಾಸ]",
+            "why": "ಕರ್ನಾಟಕದ ಪ್ರತಿಯೊಂದು ಕಲ್ಲುಗಣಿ ಮತ್ತು ಗಣಿ ಗಣಿ ಮತ್ತು ಭೂವಿಜ್ಞಾನ ಇಲಾಖೆ ನೀಡಿದ ಗುತ್ತಿಗೆ ಅಥವಾ ಪರವಾನಗಿಯಡಿ ನಡೆಯುತ್ತದೆ; ಪ್ರತಿಯೊಂದು ಕಲ್ಲು ಕ್ರಷರ್‌ಗೆ ಪರವಾನಗಿ ಬೇಕು. ಗುತ್ತಿಗೆ ರಾಜ್ಯ ಸರ್ಕಾರದೊಂದಿಗಿನ ಒಪ್ಪಂದ. ಅಭ್ಯರ್ಥಿಯು ಸ್ವತಃ, ಪಾಲುದಾರಿಕೆ ಸಂಸ್ಥೆ ಅಥವಾ ಖಾಸಗಿ ಕಂಪನಿಯ ಮೂಲಕ ಅದನ್ನು ಹೊಂದಿದ್ದರೆ ಚುನಾವಣಾ ಪ್ರಮಾಣಪತ್ರದಲ್ಲಿ ಘೋಷಿಸಬೇಕು. ಕರ್ನಾಟಕದ ಶಾಸಕರಲ್ಲಿ ಹಲವರು ಕಲ್ಲುಗಣಿ, ಕ್ರಷರ್ ಅಥವಾ ಖನಿಜ ವ್ಯವಹಾರಗಳನ್ನು ಘೋಷಿಸಿದ್ದಾರೆ, ಆದರೆ ಒಬ್ಬರು ಮಾತ್ರ ಅಲ್ಲಿ ಕಲ್ಲುಗಣಿ ಗುತ್ತಿಗೆಯನ್ನು ಪಟ್ಟಿ ಮಾಡಿದ್ದಾರೆ. ಇಲಾಖೆಯ ಗುತ್ತಿಗೆ ನೋಂದಣಿ ಮತ್ತು ಬಾಕಿ ರಾಜಧನ ಹಾಗೂ ದಂಡದ ಬೇಡಿಕೆಗಳು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾಗಿಲ್ಲ.",
+            "body": """ಕೋರಿರುವ ಮಾಹಿತಿ
+
+1. ಈ ಅರ್ಜಿಯ ದಿನಾಂಕದಂದು ಈ ಜಿಲ್ಲೆಯಲ್ಲಿ ಜಾರಿಯಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಕಲ್ಲುಗಣಿ ಗುತ್ತಿಗೆ, ಗಣಿ ಗುತ್ತಿಗೆ, ಕಲ್ಲುಗಣಿ ಪರವಾನಿಗೆ ಮತ್ತು ಕಲ್ಲು ಕ್ರಷರ್ ಪರವಾನಗಿಯ ನೋಂದಣಿ: ಗುತ್ತಿಗೆದಾರ ಅಥವಾ ಪರವಾನಗಿದಾರರ ಹೆಸರು (ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆ), ಗ್ರಾಮ ಮತ್ತು ಸರ್ವೆ ನಂಬರ್, ವಿಸ್ತೀರ್ಣ, ಖನಿಜ, ಮಂಜೂರಾದ ದಿನಾಂಕ ಮತ್ತು ಅವಧಿ.
+2. 1 ಏಪ್ರಿಲ್ 2017ರಿಂದ ಈ ಕಚೇರಿ ಹೊರಡಿಸಿದ, ₹1 ಕೋಟಿ ಅಥವಾ ಹೆಚ್ಚಿನ ಮೊತ್ತದ ರಾಜಧನ, ದಂಡ ಅಥವಾ ಅನುಮತಿಯಿಲ್ಲದೆ ತೆಗೆದ ಖನಿಜದ ಮೌಲ್ಯದ ಪ್ರತಿಯೊಂದು ಬೇಡಿಕೆ: ಬೇಡಿಕೆಯ ಉಲ್ಲೇಖ ಮತ್ತು ದಿನಾಂಕ, ಮೊತ್ತ, ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆ, ಮತ್ತು ಪ್ರಸ್ತುತ ಸ್ಥಿತಿ (ಪಾವತಿಸಲಾಗಿದೆ, ವಿವಾದದಲ್ಲಿದೆ, ನ್ಯಾಯಾಲಯ ಅಥವಾ ಪ್ರಾಧಿಕಾರ ತಡೆ ನೀಡಿದೆ, ಅಥವಾ ಬಾಕಿ).
+3. 2018ರಿಂದ ಪ್ರತಿ ವರ್ಷ ಈ ಜಿಲ್ಲೆಯಲ್ಲಿ ದಾಖಲಾದ ಅಕ್ರಮ ಕಲ್ಲುಗಣಿಗಾರಿಕೆ ಅಥವಾ ಗಣಿಗಾರಿಕೆ ಪ್ರಕರಣಗಳ ಸಂಖ್ಯೆ, ವಿಧಿಸಿದ ಒಟ್ಟು ದಂಡ, ಮತ್ತು ವಸೂಲಾದ ಒಟ್ಟು ಮೊತ್ತ.
+4. ಹೆಸರುಗಳನ್ನು ಸೆಕ್ಷನ್ 8(1)(ಜೆ)ರಡಿ ತಡೆಹಿಡಿದರೆ, ಹೆಸರುಗಳನ್ನು ತೆಗೆದು ಉಳಿದ ಮಾಹಿತಿಯನ್ನು ನೀಡಿ (ಸೆಕ್ಷನ್ 10). 1ನೇ ಅಂಶದ ನೋಂದಣಿ ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
 """},
 }
