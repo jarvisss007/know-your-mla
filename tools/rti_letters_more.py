@@ -156,6 +156,18 @@ Scheme or layout: [name and place]
 3. Copies of any orders made since 1 April 2013 that allowed an allotment in item 1 to be made below the rate fixed by the rules, or outside the categories allowed by the rules.
 4. The list in item 1 in electronic form (spreadsheet), if it is held in that form.
 """},
+    {"id": "l25", "title": "25. Liquor licences: who holds them, and who won the 2026 auction",
+     "to": "Public Information Officer, Office of the Commissioner of Excise, Bengaluru (or the Deputy Commissioner of Excise, [district])\n[address]",
+     "why": "Karnataka issued no new licences for liquor shops (CL-2) or bars (CL-9) from 1992 until 2026, when it began auctioning licences that had fallen dormant. Because they are scarce, these licences are worth crores of rupees, and they are granted by the State. Many legislators declare bars, wine shops or distillery holdings in their own affidavits, and the same legislators make the rules on excise. The register of who holds each licence, and the results of the 2026 auction, are not published online.",
+     "annex": None,
+     "body": """Information sought
+
+1. The register of CL-2, CL-9 and CL-7 licences in force in this jurisdiction on the date of this application: the licence number and type, the name of the licensee (person or firm), the address of the licensed premises, and the date of grant or of the last transfer.
+2. The results of the e-auction of CL-2A and CL-9A licences held from January 2026: for each licence offered, the location, the reserve price, the name of the winning bidder (person or firm), the winning bid, and whether the amount has been paid and the licence issued.
+3. The number of licences forfeited or cancelled as dormant under the rules amended in 2025, by type, and the date of each forfeiture.
+4. Every licensee owing licence fee, additional licence fee or other excise dues of ₹10 lakh or more on the date of this application: the licence number and type, the amount, and its status (being recovered, disputed, stayed, or written off).
+5. If names are withheld under section 8(1)(j), please give the rest of the information with the names removed (section 10). Items 1 and 2 in electronic form (spreadsheet), if they are held in that form.
+"""},
 ]
 
 MORE_KN = {
@@ -295,5 +307,16 @@ MORE_KN = {
 2. 1ನೇ ಅಂಶದ ಪ್ರತಿ ಹಂಚಿಕೆಗೆ: ಅದನ್ನು ನಂತರ ರದ್ದುಪಡಿಸಲಾಯಿತೇ, ಹಿಂದಿರುಗಿಸಲಾಯಿತೇ ಅಥವಾ ವಾಪಸ್ ಪಡೆಯಲಾಯಿತೇ; ಮತ್ತು ನೀಡಿದ ಉದ್ದೇಶಕ್ಕೆ ನಿವೇಶನವನ್ನು ಬಳಸಲಾಗುತ್ತಿದೆಯೇ (ಕೊನೆಯ ತಪಾಸಣೆಯ ದಿನಾಂಕದಂತೆ, ಆ ದಿನಾಂಕದೊಂದಿಗೆ).
 3. 1ನೇ ಅಂಶದಲ್ಲಿನ ಯಾವುದೇ ಹಂಚಿಕೆಯನ್ನು ನಿಯಮಗಳು ನಿಗದಿಪಡಿಸಿದ ದರಕ್ಕಿಂತ ಕಡಿಮೆ ದರದಲ್ಲಿ, ಅಥವಾ ನಿಯಮಗಳು ಅನುಮತಿಸಿದ ವರ್ಗಗಳ ಹೊರಗೆ, ಮಾಡಲು ಅನುಮತಿಸಿದ, 1 ಏಪ್ರಿಲ್ 2013ರಿಂದ ಹೊರಡಿಸಿದ ಯಾವುದೇ ಆದೇಶಗಳ ಪ್ರತಿಗಳು.
 4. 1ನೇ ಅಂಶದ ಪಟ್ಟಿ ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
+"""},
+    "l25": {"title": "25. ಮದ್ಯ ಪರವಾನಗಿಗಳು: ಯಾರ ಬಳಿ ಇವೆ, 2026ರ ಹರಾಜಿನಲ್ಲಿ ಯಾರು ಗೆದ್ದರು",
+            "to": "ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ಅಧಿಕಾರಿ, ಅಬಕಾರಿ ಆಯುಕ್ತರ ಕಚೇರಿ, ಬೆಂಗಳೂರು (ಅಥವಾ ಅಬಕಾರಿ ಉಪ ಆಯುಕ್ತರು, [ಜಿಲ್ಲೆ])\n[ವಿಳಾಸ]",
+            "why": "ಕರ್ನಾಟಕವು 1992ರಿಂದ 2026ರವರೆಗೆ ಮದ್ಯದ ಅಂಗಡಿಗಳಿಗೆ (ಸಿಎಲ್-2) ಅಥವಾ ಬಾರ್‌ಗಳಿಗೆ (ಸಿಎಲ್-9) ಹೊಸ ಪರವಾನಗಿ ನೀಡಿರಲಿಲ್ಲ; 2026ರಲ್ಲಿ ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದ ಪರವಾನಗಿಗಳನ್ನು ಹರಾಜು ಹಾಕಲು ಆರಂಭಿಸಿತು. ವಿರಳವಾಗಿರುವುದರಿಂದ ಈ ಪರವಾನಗಿಗಳು ಕೋಟ್ಯಂತರ ರೂಪಾಯಿ ಮೌಲ್ಯದವು, ಮತ್ತು ಅವನ್ನು ರಾಜ್ಯ ನೀಡುತ್ತದೆ. ಅನೇಕ ಶಾಸಕರು ತಮ್ಮ ಪ್ರಮಾಣಪತ್ರಗಳಲ್ಲಿ ಬಾರ್, ವೈನ್ ಅಂಗಡಿ ಅಥವಾ ಡಿಸ್ಟಿಲರಿ ಹೂಡಿಕೆಗಳನ್ನು ಘೋಷಿಸುತ್ತಾರೆ, ಮತ್ತು ಅದೇ ಶಾಸಕರು ಅಬಕಾರಿ ನಿಯಮಗಳನ್ನು ರೂಪಿಸುತ್ತಾರೆ. ಪ್ರತಿ ಪರವಾನಗಿ ಯಾರ ಬಳಿ ಇದೆ ಎಂಬ ನೋಂದಣಿ ಮತ್ತು 2026ರ ಹರಾಜಿನ ಫಲಿತಾಂಶಗಳು ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪ್ರಕಟವಾಗಿಲ್ಲ.",
+            "body": """ಕೋರಿರುವ ಮಾಹಿತಿ
+
+1. ಈ ಅರ್ಜಿಯ ದಿನಾಂಕದಂದು ಈ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಜಾರಿಯಲ್ಲಿರುವ ಸಿಎಲ್-2, ಸಿಎಲ್-9 ಮತ್ತು ಸಿಎಲ್-7 ಪರವಾನಗಿಗಳ ನೋಂದಣಿ: ಪರವಾನಗಿ ಸಂಖ್ಯೆ ಮತ್ತು ಬಗೆ, ಪರವಾನಗಿದಾರರ ಹೆಸರು (ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆ), ಪರವಾನಗಿ ಪಡೆದ ಆವರಣದ ವಿಳಾಸ, ಮತ್ತು ಮಂಜೂರಾದ ಅಥವಾ ಕೊನೆಯ ವರ್ಗಾವಣೆಯ ದಿನಾಂಕ.
+2. ಜನವರಿ 2026ರಿಂದ ನಡೆದ ಸಿಎಲ್-2ಎ ಮತ್ತು ಸಿಎಲ್-9ಎ ಪರವಾನಗಿಗಳ ಇ-ಹರಾಜಿನ ಫಲಿತಾಂಶಗಳು: ಹರಾಜಿಗಿಟ್ಟ ಪ್ರತಿ ಪರವಾನಗಿಗೆ ಸ್ಥಳ, ಮೀಸಲು ಬೆಲೆ, ಗೆದ್ದ ಬಿಡ್‌ದಾರರ ಹೆಸರು (ವ್ಯಕ್ತಿ ಅಥವಾ ಸಂಸ್ಥೆ), ಗೆದ್ದ ಬಿಡ್ ಮೊತ್ತ, ಮತ್ತು ಮೊತ್ತ ಪಾವತಿಯಾಗಿ ಪರವಾನಗಿ ನೀಡಲಾಗಿದೆಯೇ.
+3. 2025ರಲ್ಲಿ ತಿದ್ದುಪಡಿಯಾದ ನಿಯಮಗಳಡಿ ನಿಷ್ಕ್ರಿಯವೆಂದು ಮುಟ್ಟುಗೋಲು ಅಥವಾ ರದ್ದುಪಡಿಸಿದ ಪರವಾನಗಿಗಳ ಸಂಖ್ಯೆ, ಬಗೆವಾರು, ಮತ್ತು ಪ್ರತಿ ಮುಟ್ಟುಗೋಲಿನ ದಿನಾಂಕ.
+4. ಈ ಅರ್ಜಿಯ ದಿನಾಂಕದಂದು ₹10 ಲಕ್ಷ ಅಥವಾ ಹೆಚ್ಚಿನ ಪರವಾನಗಿ ಶುಲ್ಕ, ಹೆಚ್ಚುವರಿ ಪರವಾನಗಿ ಶುಲ್ಕ ಅಥವಾ ಇತರ ಅಬಕಾರಿ ಬಾಕಿ ಉಳಿಸಿಕೊಂಡಿರುವ ಪ್ರತಿಯೊಬ್ಬ ಪರವಾನಗಿದಾರ: ಪರವಾನಗಿ ಸಂಖ್ಯೆ ಮತ್ತು ಬಗೆ, ಮೊತ್ತ, ಮತ್ತು ಅದರ ಸ್ಥಿತಿ (ವಸೂಲಾಗುತ್ತಿದೆ, ವಿವಾದದಲ್ಲಿದೆ, ತಡೆ ನೀಡಲಾಗಿದೆ, ಅಥವಾ ಮನ್ನಾ ಮಾಡಲಾಗಿದೆ).
+5. ಹೆಸರುಗಳನ್ನು ಸೆಕ್ಷನ್ 8(1)(ಜೆ)ರಡಿ ತಡೆಹಿಡಿದರೆ, ಹೆಸರುಗಳನ್ನು ತೆಗೆದು ಉಳಿದ ಮಾಹಿತಿಯನ್ನು ನೀಡಿ (ಸೆಕ್ಷನ್ 10). 1 ಮತ್ತು 2ನೇ ಅಂಶಗಳು ವಿದ್ಯುನ್ಮಾನ ರೂಪದಲ್ಲಿ (ಸ್ಪ್ರೆಡ್‌ಶೀಟ್) ಇದ್ದರೆ, ಆ ರೂಪದಲ್ಲಿ.
 """},
 }
