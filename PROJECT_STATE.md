@@ -1,6 +1,6 @@
 # Project state: start here (any Claude session, any account)
 
-Last updated 20 Nov 2026 by the research and site session. Read this, then `CHANNEL_OPS.md` (who owns what) and `research/METHOD.md` (standards).
+Last updated 2 Dec 2026 by the research and site session. Read this, then `CHANNEL_OPS.md` (who owns what) and `research/METHOD.md` (standards).
 Before any edit: `git pull --ff-only`. Another session commits often. Commit and push new work as you make it; never leave it only on one machine.
 
 ## The live site (GitHub Pages from `main`, repo root)
@@ -15,7 +15,7 @@ https://jarvisss007.github.io/know-your-mla/. Push to `main` to publish; it is l
 | MLA report cards (224 pages + list + `sitemap.xml`) | `mla/<constituency-slug>.html`, `mla/index.html` | `py tools/make_mla_pages.py` (re-run after `D` changes) |
 | Farmer scheme finder | `farmers.html` | hand-edited |
 | Research reports (test versions) | `reports/` | `py tools/publish_reports.py` (copies drafts from `research/`) |
-| RTI letters (5 letters, EN/KN switch) | `rti.html` | `py tools/make_rti_page.py` (reads the officials tracker; re-run after it changes) |
+| RTI letters (20 letters, EN/KN switch) | `rti.html` | `py tools/make_rti_page.py` (reads the officials tracker; letters 12-20 live in `tools/rti_letters_more.py`; re-run after either changes) |
 | After the raid (officials tracker, EN/KN) | `reports/officials_tracker.html`, `_kn.html` | `py research/officials_tracker/build.py` then `py tools/publish_reports.py`; names only in the private repo |
 | Follow the rupee (EN/KN) | `reports/follow_the_money.html`, `_kn.html` | hand-edited drafts in `research/follow_the_money/` (notes: FOLLOW_THE_MONEY_DRAFT.md), then `py tools/publish_reports.py`; edit both languages together |
 | Rural jobs photo check (ranking + tank findings) | `reports/photo_check.html`, `reports/tank_findings.html` | `py research/rural_jobs/make_ranking_page.py` (CSV: `research/rural_jobs/photo_check_blocks_2024-25.csv`); findings page hand-edited in `research/rural_jobs/findings/` (images and CSVs made from the private repo by `leads/make_public_assets.py`: community works only, no names, camera stamps cropped); then `py tools/publish_reports.py` |
@@ -32,6 +32,11 @@ https://jarvisss007.github.io/know-your-mla/. Push to `main` to publish; it is l
 | Video session (Mac) | videos; reads `research/handoff_*` |
 
 Always `git pull --ff-only` before editing; MGNREGA problems are never attributed to MLAs.
+
+## Added 2 Dec 2026 (research and site session)
+- **RTI page: letters 12-20** (`tools/rti_letters_more.py`, imported by `make_rti_page.py`): BDA G-category sites, co-op loans to directors (Registrar), DCC bank loans to legislators, co-op bank loans to sugar factories, Housing Board quotas, Governor's and Speaker's prosecution-sanction decisions, Lokayukta s.12(3) findings, Forest s.64A evictions. Every letter asks for a whole register and names no person. Kannada needs a native review.
+- **Cross-ownership note:** `make_rti_page.py` and `rti.html` belong to the leakage session, which was not active. Changes there are small: an import hook, a second "More letters" heading, and the lede/meta counts. The owner approved the exact text. The leakage session can take over `rti_letters_more.py` if it wants.
+- **Home:** date 2 Dec 2026; RTI hero tile; "File an RTI" link in the Take part menu, the footer and the flat page list.
 
 ## Added 16-20 Nov 2026 (research and site session)
 
