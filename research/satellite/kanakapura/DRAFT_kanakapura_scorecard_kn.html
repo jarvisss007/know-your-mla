@@ -1,0 +1,127 @@
+<title>ಉಪಗ್ರಹದಿಂದ ಕನಕಪುರ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=Noto+Sans+Kannada:wght@400;600&display=swap">
+<style>
+/* Layout: headline tiles, the "is it real?" date check, images, forest/water/cluster tables, limits. */
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --fg: #161a22; --muted: #5b6474; --line: #dde1e8; --grid: #e7eaef;
+  --red: #c21f30; --yellow: #f2b705; --blue: #1f6fbf; --warn-bg: #fff6d6; --warn-line: #e8c547;
+  --s19: #8a6d3b; --s25: #9aa3b2; --s26: #1f6fbf;
+  --display: "Space Grotesk", system-ui, sans-serif; --body: "Inter", system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11141a; --surface: #1a1e27; --fg: #eceef2; --muted: #9aa3b2; --line: #2b313d; --grid: #232834;
+  --red: #ef5261; --yellow: #f5c93a; --blue: #6aaef0; --warn-bg: #2a2410; --warn-line: #7a6420;
+  --s19: #d2a764; --s25: #6b7383; --s26: #6aaef0; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11141a; --surface: #1a1e27; --fg: #eceef2; --muted: #9aa3b2; --line: #2b313d; --grid: #232834;
+  --red: #ef5261; --yellow: #f5c93a; --blue: #6aaef0; --warn-bg: #2a2410; --warn-line: #7a6420;
+  --s19: #d2a764; --s25: #6b7383; --s26: #6aaef0; color-scheme: dark }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; }
+.wrap { max-width: 960px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); } h2 { font-size: 1.25rem; }
+p { margin: 0; }
+a { color: var(--blue); }
+.eyebrow { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--red); font-weight: 600; }
+.draft { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .06em; background: var(--yellow); color: #161a22; padding: 2px 8px; border-radius: 4px; }
+.lede { color: var(--muted); max-width: 66ch; }
+.sec { display: grid; gap: 12px; min-width: 0; }
+.warn { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 10px; padding: 14px 18px; display: grid; gap: 6px; max-width: 75ch; }
+.warn strong { font-family: var(--display); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 4px; align-content: start; }
+.tile .k { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.tile .v { font-family: var(--display); font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.tile .s { font-size: .88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.chart { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+.chart svg { width: 100%; height: auto; display: block; }
+.grid { stroke: var(--grid); stroke-width: 1; }
+.ax { fill: var(--muted); font: 12px var(--body); }
+.ln { fill: none; stroke-width: 2; }
+.lab { font: 600 13px var(--body); }
+.s19 { stroke: var(--s19); fill: var(--s19); } .s25 { stroke: var(--s25); fill: var(--s25); } .s26 { stroke: var(--s26); fill: var(--s26); }
+.ln.s19, .ln.s25, .ln.s26 { fill: none; }
+.pt { stroke: var(--surface); stroke-width: 1.5; } .pt.pick { stroke: var(--fg); stroke-width: 2; }
+figure { margin: 0; display: grid; gap: 8px; min-width: 0; }
+figure img { width: 100%; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; }
+figcaption { font-size: .85rem; color: var(--muted); }
+.maps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+@media (max-width: 720px) { .maps { grid-template-columns: 1fr; } }
+.tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; font-variant-numeric: tabular-nums; min-width: 600px; }
+th, td { padding: 8px 12px; text-align: right; border-bottom: 1px solid var(--line); }
+th:first-child, td:first-child { text-align: left; }
+th { font-size: .75rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+td.up { color: var(--blue); font-weight: 600; } td.dn { color: var(--red); font-weight: 600; }
+.kn { font-family: "Noto Sans Kannada", var(--body); color: var(--muted); font-size: .85rem; }
+.flag { font-size: .7rem; border: 1px solid var(--muted); color: var(--muted); border-radius: 999px; padding: 0 6px; margin-left: 4px; }
+ul.limits { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 72ch; }
+.foot { font-size: .85rem; color: var(--muted); max-width: 80ch; }
+.foot a { color: inherit; }
+.wrap[lang="kn"] { --display: "Noto Sans Kannada", "Space Grotesk", system-ui, sans-serif; --body: "Noto Sans Kannada", "Inter", system-ui, sans-serif; font-family: var(--body); }
+.wrap[lang="kn"] .eyebrow, .wrap[lang="kn"] .tile .k, .wrap[lang="kn"] th, .wrap[lang="kn"] .draft { letter-spacing: 0; text-transform: none; }
+.kn-note { font-size: .9rem; font-weight: 600; color: var(--muted); }
+</style>
+
+<div class="wrap" lang="kn">
+  <div style="display:grid;gap:8px">
+    <span class="eyebrow">ಗಂಡಭೇರುಂಡ · ನೆಲದಲ್ಲಿ ಏನು ಬದಲಾಯಿತು</span>
+    <h1>ಉಪಗ್ರಹದಿಂದ ಕನಕಪುರ, ಫೆಬ್ರವರಿ 2019 ಮತ್ತು ಫೆಬ್ರವರಿ 2026</h1>
+    <span><span class="draft">ಕರಡು · ಪ್ರಕಟಣೆಗೆ ಅಲ್ಲ</span><a href="index.html" lang="en" hreflang="en" style="margin-left:10px;font-weight:600">English</a></span>
+    <p class="kn-note">ಕನ್ನಡ ಅನುವಾದ ಕರಡು — ಸ್ಥಳೀಯ ಕನ್ನಡ ಓದುಗರು ಪರಿಶೀಲಿಸಬೇಕು</p>
+  </div>
+  <p class="lede">ವಿಧಾನಸಭಾ ಕ್ಷೇತ್ರ 184ರ (ರಾಮನಗರ, ಈಗ ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಜಿಲ್ಲೆ) ಮೋಡವಿಲ್ಲದ ಎರಡು Sentinel-2 ಉಪಗ್ರಹ ಚಿತ್ರಗಳನ್ನು 10 m ಅಳತೆಯ ಪ್ರತಿ ಚುಕ್ಕೆಯಲ್ಲೂ ಹೋಲಿಸಲಾಗಿದೆ. ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಇವು ಎರಡು ದಿನಗಳ ಅಂತರದಲ್ಲಿವೆ, ಆದರೆ ಏಳು ವರ್ಷಗಳ ಅಂತರದಲ್ಲಿ ತೆಗೆದವು: 13 ಫೆಬ್ರವರಿ 2019 ಮತ್ತು 11 ಫೆಬ್ರವರಿ 2026. ಯೋಜಿತ ಸರಣಿಯಲ್ಲಿ ಇದು ಎರಡನೆಯ ಕ್ಷೇತ್ರ. ಇದು ಭೂಮಿಯ ಹೊದಿಕೆಯನ್ನು ಮಾತ್ರ ಅಳೆಯುತ್ತದೆ; ಯಾವುದೇ ಬದಲಾವಣೆಗೆ ಯಾರು ಕಾರಣ ಎಂದು ಏನನ್ನೂ ಹೇಳುವುದಿಲ್ಲ.</p>
+
+  <div class="warn"><strong>ಮೊದಲು ಇದನ್ನು ಓದಿ: ಇಲ್ಲಿನ ಹೆಚ್ಚಿನ ಬದಲಾವಣೆ ಹವಾಮಾನ ಮತ್ತು ಋತುವಿನಿಂದ ಬಂದದ್ದು, ಭೂ ಬಳಕೆಯಿಂದಲ್ಲ.</strong><p>ಕನಕಪುರದಲ್ಲಿ ಹೆಚ್ಚಾಗಿ ಹೊಲಗಳು, ಪೊದೆಕಾಡು ಮತ್ತು ಒಣ ಎಲೆಉದುರುವ ಕಾಡು ಇದೆ; ಜನವರಿಯಿಂದ ಮಾರ್ಚ್‌ವರೆಗೆ ಇದು ಬೇಗ ಒಣಗುತ್ತದೆ. ಪರಿಶೀಲಿಸಿದ 30 ಸ್ಪಷ್ಟ ದಿನಾಂಕಗಳಲ್ಲಿ, ಹಸಿರು ಹೊದಿಕೆ 2019ರ ಜನವರಿ ಆರಂಭದಲ್ಲಿ ಪ್ರದೇಶದ ಸುಮಾರು 48% ಇತ್ತು, ಮಾರ್ಚ್ ಕೊನೆಗೆ ಸುಮಾರು 16%ಕ್ಕೆ ಇಳಿಯಿತು. ಫೆಬ್ರವರಿ 11ರಿಂದ 13ರ ಆಸುಪಾಸಿನಲ್ಲಿ ಅದು 2019ರಲ್ಲಿ 22%, 2025ರಲ್ಲಿ 52% ಮತ್ತು 2026ರಲ್ಲಿ 29% ಇತ್ತು. ಹೀಗಾಗಿ ಪರಿಶೀಲಿಸಿದ ಪ್ರತಿ ಜೋಡಿ ದಿನಾಂಕದಲ್ಲೂ 2026, 2019ಕ್ಕಿಂತ ಹೆಚ್ಚು ಹಸಿರಾಗಿತ್ತು; ಆದರೆ ಆ ಅಂತರ ಎಷ್ಟು ಎಂಬುದು ಯಾವ ದಿನವನ್ನು ಆರಿಸುತ್ತೇವೆ ಮತ್ತು ಅದಕ್ಕೂ ಮೊದಲು ಎಷ್ಟು ಮಳೆ ಬಂದಿತ್ತು ಎಂಬುದನ್ನು ಅವಲಂಬಿಸಿದೆ. ಕೆಳಗಿನ ಅಂಕಿ ಚೌಕಗಳನ್ನು ಕಾಡು ಹೆಚ್ಚಾಗಿದೆ ಅಥವಾ ಭೂಮಿ ಸರಿಪಡಿಸಲಾಗಿದೆ ಎಂದು ಉಲ್ಲೇಖಿಸಬೇಡಿ.</p></div>
+
+  <div class="tiles">
+    <div class="tile"><span class="k">ಹಸಿರು ಹೊದಿಕೆ (NDVI &gt; 0.4)</span><span class="v">+7,620 ha</span><span class="s">24,586 → 32,206 ha · ಪ್ರದೇಶದ 22.6% → 29.6%</span></div>
+    <div class="tile"><span class="k">ತೆರೆದ ನೀರು (MNDWI &gt; 0)</span><span class="v">+120 ha</span><span class="s">551 → 670 ha</span></div>
+    <div class="tile"><span class="k">ಬಯಲು ಅಥವಾ ಕಟ್ಟಡ (ಪರೋಕ್ಷ ಅಳತೆ)</span><span class="v">−6,366 ha ನಿವ್ವಳ</span><span class="s">14,418 → 8,052 ha · 3,759 ha ಹೊಸದಾಗಿ ಈ ವರ್ಗಕ್ಕೆ ಸೇರಿದೆ</span></div>
+    <div class="tile"><span class="k">ಹೋಲಿಸಿದ ಪ್ರದೇಶ</span><span class="v">108,864 ha</span><span class="s">ಕ್ಷೇತ್ರದ 100.0% ಎರಡೂ ಚಿತ್ರಗಳಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುತ್ತದೆ</span></div>
+  </div>
+
+  <section class="sec"><h2>ಬದಲಾವಣೆ ನಿಜವೇ? ಜನವರಿಯಿಂದ ಮಾರ್ಚ್‌ವರೆಗೆ ಪ್ರತಿ ಸ್ಪಷ್ಟ ದಿನಾಂಕದ ಹಸಿರು ಹೊದಿಕೆ</h2><div class="chart"><svg viewBox="0 0 640 300" role="img" aria-label="2019, 2025 ಮತ್ತು 2026ರ ಜನವರಿಯಿಂದ ಮಾರ್ಚ್‌ವರೆಗಿನ ಪ್ರತಿ ಸ್ಪಷ್ಟ ಉಪಗ್ರಹ ದಿನಾಂಕದಲ್ಲಿ, ಕ್ಷೇತ್ರದ ಎಷ್ಟು ಪಾಲು ಹಸಿರು ಹೊದಿಕೆ ಇತ್ತು"><line x1="44" x2="576" y1="266.0" y2="266.0" class="grid"/><text x="38" y="270.0" text-anchor="end" class="ax">0%</text><line x1="44" x2="576" y1="210.4" y2="210.4" class="grid"/><text x="38" y="214.4" text-anchor="end" class="ax">20%</text><line x1="44" x2="576" y1="154.9" y2="154.9" class="grid"/><text x="38" y="158.9" text-anchor="end" class="ax">40%</text><line x1="44" x2="576" y1="99.3" y2="99.3" class="grid"/><text x="38" y="103.3" text-anchor="end" class="ax">60%</text><line x1="44" x2="576" y1="43.8" y2="43.8" class="grid"/><text x="38" y="47.8" text-anchor="end" class="ax">80%</text><text x="44.0" y="288" text-anchor="middle" class="ax">1 ಜನವರಿ</text><text x="229.3" y="288" text-anchor="middle" class="ax">1 ಫೆಬ್ರವರಿ</text><text x="396.7" y="288" text-anchor="middle" class="ax">1 ಮಾರ್ಚ್</text><text x="576.0" y="288" text-anchor="middle" class="ax">31 ಮಾರ್ಚ್</text><polyline points="61.9,131.4 91.8,155.7 121.7,178.2 151.6,179.7 271.1,214.0 301.0,204.7 330.9,204.7 360.8,208.2 450.5,217.0 480.4,219.5 510.2,217.9 540.1,222.6 570.0,220.9" class="ln s19"/><circle cx="61.9" cy="131.4" r="3" class="pt s19"><title>2019-01-04: 48.5% ಹಸಿರು</title></circle><circle cx="91.8" cy="155.7" r="3" class="pt s19"><title>2019-01-09: 39.7% ಹಸಿರು</title></circle><circle cx="121.7" cy="178.2" r="3" class="pt s19"><title>2019-01-14: 31.6% ಹಸಿರು</title></circle><circle cx="151.6" cy="179.7" r="3" class="pt s19"><title>2019-01-19: 31.1% ಹಸಿರು</title></circle><circle cx="271.1" cy="214.0" r="3" class="pt s19"><title>2019-02-08: 18.7% ಹಸಿರು</title></circle><circle cx="301.0" cy="204.7" r="5" class="pt s19 pick"><title>2019-02-13: 22.1% ಹಸಿರು</title></circle><circle cx="330.9" cy="204.7" r="3" class="pt s19"><title>2019-02-18: 22.1% ಹಸಿರು</title></circle><circle cx="360.8" cy="208.2" r="3" class="pt s19"><title>2019-02-23: 20.8% ಹಸಿರು</title></circle><circle cx="450.5" cy="217.0" r="3" class="pt s19"><title>2019-03-10: 17.6% ಹಸಿರು</title></circle><circle cx="480.4" cy="219.5" r="3" class="pt s19"><title>2019-03-15: 16.7% ಹಸಿರು</title></circle><circle cx="510.2" cy="217.9" r="3" class="pt s19"><title>2019-03-20: 17.3% ಹಸಿರು</title></circle><circle cx="540.1" cy="222.6" r="3" class="pt s19"><title>2019-03-25: 15.6% ಹಸಿರು</title></circle><circle cx="570.0" cy="220.9" r="3" class="pt s19"><title>2019-03-30: 16.2% ಹಸಿರು</title></circle><polyline points="109.8,25.0 259.2,98.1 289.1,122.0 319.0,151.8 348.9,171.4 378.7,183.1 480.4,197.2" class="ln s25"/><circle cx="109.8" cy="25.0" r="3" class="pt s25"><title>2025-01-12: 86.8% ಹಸಿರು</title></circle><circle cx="259.2" cy="98.1" r="3" class="pt s25"><title>2025-02-06: 60.5% ಹಸಿರು</title></circle><circle cx="289.1" cy="122.0" r="3" class="pt s25"><title>2025-02-11: 51.8% ಹಸಿರು</title></circle><circle cx="319.0" cy="151.8" r="3" class="pt s25"><title>2025-02-16: 41.1% ಹಸಿರು</title></circle><circle cx="348.9" cy="171.4" r="3" class="pt s25"><title>2025-02-21: 34.1% ಹಸಿರು</title></circle><circle cx="378.7" cy="183.1" r="3" class="pt s25"><title>2025-02-26: 29.9% ಹಸಿರು</title></circle><circle cx="480.4" cy="197.2" r="3" class="pt s25"><title>2025-03-15: 24.8% ಹಸಿರು</title></circle><polyline points="79.9,106.7 139.6,132.9 169.5,138.6 199.4,158.6 229.3,174.8 259.2,174.2 289.1,184.7 319.0,197.5 408.6,205.9 450.5,200.6" class="ln s26"/><circle cx="79.9" cy="106.7" r="3" class="pt s26"><title>2026-01-07: 57.3% ಹಸಿರು</title></circle><circle cx="139.6" cy="132.9" r="3" class="pt s26"><title>2026-01-17: 47.9% ಹಸಿರು</title></circle><circle cx="169.5" cy="138.6" r="3" class="pt s26"><title>2026-01-22: 45.9% ಹಸಿರು</title></circle><circle cx="199.4" cy="158.6" r="3" class="pt s26"><title>2026-01-27: 38.6% ಹಸಿರು</title></circle><circle cx="229.3" cy="174.8" r="3" class="pt s26"><title>2026-02-01: 32.8% ಹಸಿರು</title></circle><circle cx="259.2" cy="174.2" r="3" class="pt s26"><title>2026-02-06: 33.0% ಹಸಿರು</title></circle><circle cx="289.1" cy="184.7" r="5" class="pt s26 pick"><title>2026-02-11: 29.3% ಹಸಿರು</title></circle><circle cx="319.0" cy="197.5" r="3" class="pt s26"><title>2026-02-16: 24.7% ಹಸಿರು</title></circle><circle cx="408.6" cy="205.9" r="3" class="pt s26"><title>2026-03-03: 21.6% ಹಸಿರು</title></circle><circle cx="450.5" cy="200.6" r="3" class="pt s26"><title>2026-03-10: 23.6% ಹಸಿರು</title></circle><text x="584" y="201.2" class="lab s25">2025</text><text x="584" y="217.2" class="lab s26">2026</text><text x="584" y="233.2" class="lab s19">2019</text></svg></div><p class="foot">NDVI 0.4ಕ್ಕಿಂತ ಹೆಚ್ಚಿರುವ ಕ್ಷೇತ್ರದ ಪಾಲು; ಗಡಿಯೊಳಗೆ 1%ಕ್ಕಿಂತ ಕಡಿಮೆ ಮೋಡವಿದ್ದ ಪ್ರತಿ Sentinel-2 ದಿನಾಂಕದಲ್ಲೂ 20 m ಅಳತೆಯಲ್ಲಿ ಲೆಕ್ಕ ಹಾಕಲಾಗಿದೆ. ದೊಡ್ಡ ಚುಕ್ಕೆಗಳು ಅಂಕಿ ಚೌಕಗಳಿಗೆ ಮತ್ತು ನಕ್ಷೆಗಳಿಗೆ ಬಳಸಿದ ಎರಡು ದಿನಾಂಕಗಳು. ಪ್ರತಿ ವರ್ಷದೊಳಗಿನ ಇಳಿಕೆ ಒಣ ಕಾಲದ್ದು. ವರ್ಷಗಳ ನಡುವಿನ ಅಂತರ ಹೆಚ್ಚಾಗಿ ಹಿಂದಿನ ಮುಂಗಾರು ಎಷ್ಟು ಮಳೆ ತಂದಿತ್ತು ಎಂಬುದರಿಂದ ಬರುತ್ತದೆ.</p></section>
+
+  <div class="maps">
+    <figure><picture><source srcset="truecolor_2019_2026.webp" type="image/webp"><img loading="lazy" width="1200" height="678" src="truecolor_2019_2026.png" alt="ಕನಕಪುರ ಕ್ಷೇತ್ರದ ನೈಜ ಬಣ್ಣದ ಉಪಗ್ರಹ ಚಿತ್ರಗಳು, ಫೆಬ್ರವರಿ 2019 ಮತ್ತು ಫೆಬ್ರವರಿ 2026; ಕ್ಷೇತ್ರದ ಗಡಿ ಹಳದಿ ಗೆರೆಯಲ್ಲಿ"></picture><figcaption>ನೈಜ ಬಣ್ಣ. ಎಡ: 13 ಫೆಬ್ರವರಿ 2019. ಬಲ: 11 ಫೆಬ್ರವರಿ 2026. ಹಳದಿ ಗೆರೆ: ಕ್ಷೇತ್ರದ ಗಡಿ.</figcaption></figure>
+    <figure><picture><source srcset="change_map_2019_2026.webp" type="image/webp"><img loading="lazy" width="900" height="1017" src="change_map_2019_2026.png" alt="ಬದಲಾವಣೆ ನಕ್ಷೆ: ಹಸಿರು ಬಣ್ಣ ಕಳೆದುಹೋದ ಹಸಿರು ಹೊದಿಕೆ, ನೀಲಿ ಕಳೆದುಹೋದ ನೀರು, ಕೆಂಪು ಹೊಸದಾಗಿ ಬಯಲಾದ ಅಥವಾ ಕಟ್ಟಡ ಬಂದ ಜಾಗ"></picture><figcaption>ಬದಲಾವಣೆ ನಕ್ಷೆ. ಹಸಿರು: ಕಳೆದುಹೋದ ಹಸಿರು ಹೊದಿಕೆ. ನೀಲಿ: ಕಳೆದುಹೋದ ನೀರು. ಕೆಂಪು: ಹೊಸದಾಗಿ ಬಯಲಾದ ಅಥವಾ ಕಟ್ಟಡ ಬಂದ ಜಾಗ (ಪರೋಕ್ಷ ಅಳತೆ). ನೈಋತ್ಯ ಭಾಗದ ಹೆಚ್ಚಿನ ಕಳೆದುಹೋದ ಹಸಿರು ಮತ್ತು ಕೆಂಪು ಜಾಗಗಳು ಹೊಲಗಳು ಮತ್ತು ಕಾಡಿನ ಅಂಚು; ಅವು ಒಂದು ದಿನಾಂಕದಲ್ಲಿ ಹಸಿರಾಗಿದ್ದು, ಇನ್ನೊಂದರಲ್ಲಿ ಒಣಗಿದ್ದವು ಅಥವಾ ಸುಟ್ಟಿದ್ದವು.</figcaption></figure>
+  </div>
+
+  <section class="sec">
+    <h2>ಕಾಡುಗಳು ಮತ್ತು ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು, ಉಳಿದ ಪ್ರದೇಶದೊಂದಿಗೆ ಹೋಲಿಕೆ</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>ಪ್ರದೇಶ</th><th>ಹೆಕ್ಟೇರ್</th><th>ಹಸಿರು 2019</th><th>ಹಸಿರು 2026</th><th>ಕಳೆದುಹೋದ ಹಸಿರು (ha)</th><th>ಹೊಸ ಹಸಿರು (ha)</th><th>ಹೊಸ ಬಯಲು (ha)</th></tr></thead>
+      <tbody><tr><td>ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳು ಮತ್ತು ಕಾಡುಗಳ ಒಳಗೆ (OSM)</td><td>32,122</td><td>9.7%</td><td>24.1%</td><td>906</td><td>5,537</td><td>463</td></tr><tr><td>ಉಳಿದ ಎಲ್ಲ ಕಡೆ</td><td>76,747</td><td>28.0%</td><td>31.9%</td><td>5,688</td><td>8,676</td><td>3,297</td></tr></tbody>
+    </table></div>
+    <p class="foot">ಗಡಿಯೊಳಗಿನ OpenStreetMap ಗೆರೆಗಳು: Cauvery WLS (21,409 ha), Chilandi State Forest (12,345 ha), Bannerghatta National Park (6,888 ha), Bananthamari Reserved Forest (1,832 ha), Cauvery North WLS (252 ha), Gangadharagudda Reserved Forest (201 ha), Tenginakal Reserved Forest (176 ha). ಕಾಡುಗಳ ಒಳಗೆ ಹಸಿರು ಪಾಲು 9.7%ರಿಂದ 24.1%ಕ್ಕೆ ಏರಿತು. ಒಣ ಎಲೆಉದುರುವ ಮರಗಳು ಒಂದು ದಿನಾಂಕದಲ್ಲಿ ಎಲೆ ತುಂಬಿಕೊಂಡು, ಇನ್ನೊಂದರಲ್ಲಿ ಬೋಳಾಗಿದ್ದರೆ ಹೀಗೆ ಕಾಣುತ್ತದೆ; ಇದನ್ನು ಹೊಸ ಕಾಡು ಎಂದು ಓದಬಾರದು.</p>
+  </section>
+  <section class="sec">
+    <h2>ಕೆರೆ-ಕಟ್ಟೆಗಳು: ತೆರೆದ ನೀರಿನಲ್ಲಿ ಅತಿ ದೊಡ್ಡ ಹತ್ತು ಬದಲಾವಣೆಗಳು (ಹೆಕ್ಟೇರ್)</h2>
+    <div class="tablewrap"><table>
+      <thead><tr><th>ಕೆರೆ / ಜಲಮೂಲ (OpenStreetMap)</th><th>ಸ್ಥಳ</th><th>ನೀರು 2019</th><th>ನೀರು 2026</th><th>ಬದಲಾವಣೆ</th><th>ಅದರ ಮೇಲೆ ಹಸಿರು 2019</th><th>ಅದರ ಮೇಲೆ ಹಸಿರು 2026</th></tr></thead>
+      <tbody><tr><td>Honaganahalli Kere <span lang="kn" class="kn">ಹೊನ್ನಿಗನಹಳ್ಳಿ ಕೆರೆ</span> <span class="flag">ಅಂಚು</span></td><td><a href="https://www.openstreetmap.org/?mlat=12.43559&mlon=77.27391#map=16/12.43559/77.27391" target="_blank" rel="noopener">12.4356, 77.2739</a></td><td>0.0</td><td>27.9</td><td class="up">+27.9</td><td>24.1</td><td>7.2</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/127303374)</td><td><a href="https://www.openstreetmap.org/?mlat=12.39718&mlon=77.61063#map=16/12.39718/77.61063" target="_blank" rel="noopener">12.3972, 77.6106</a></td><td>3.9</td><td>18.0</td><td class="up">+14.1</td><td>6.8</td><td>0.5</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/56139378)</td><td><a href="https://www.openstreetmap.org/?mlat=12.42142&mlon=77.37172#map=16/12.42142/77.37172" target="_blank" rel="noopener">12.4214, 77.3717</a></td><td>44.7</td><td>50.9</td><td class="up">+6.2</td><td>68.7</td><td>44.5</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/1159138439)</td><td><a href="https://www.openstreetmap.org/?mlat=12.50563&mlon=77.44513#map=16/12.50563/77.44513" target="_blank" rel="noopener">12.5056, 77.4451</a></td><td>1.4</td><td>6.9</td><td class="up">+5.5</td><td>0.3</td><td>0.2</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/1159138442)</td><td><a href="https://www.openstreetmap.org/?mlat=12.49935&mlon=77.52265#map=16/12.49935/77.52265" target="_blank" rel="noopener">12.4993, 77.5226</a></td><td>6.4</td><td>2.0</td><td class="dn">−4.4</td><td>3.3</td><td>7.1</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/971759790) <span class="flag">ಅಂಚು</span></td><td><a href="https://www.openstreetmap.org/?mlat=12.57168&mlon=77.32955#map=16/12.57168/77.32955" target="_blank" rel="noopener">12.5717, 77.3295</a></td><td>14.8</td><td>10.6</td><td class="dn">−4.2</td><td>0.4</td><td>2.9</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/409592628)</td><td><a href="https://www.openstreetmap.org/?mlat=12.41054&mlon=77.58512#map=16/12.41054/77.58512" target="_blank" rel="noopener">12.4105, 77.5851</a></td><td>17.5</td><td>20.4</td><td class="up">+2.9</td><td>0.8</td><td>0.2</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/392169037)</td><td><a href="https://www.openstreetmap.org/?mlat=12.39292&mlon=77.37221#map=16/12.39292/77.37221" target="_blank" rel="noopener">12.3929, 77.3722</a></td><td>7.1</td><td>4.3</td><td class="dn">−2.8</td><td>3.0</td><td>1.8</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (way/376415068)</td><td><a href="https://www.openstreetmap.org/?mlat=12.52116&mlon=77.37782#map=16/12.52116/77.37782" target="_blank" rel="noopener">12.5212, 77.3778</a></td><td>6.8</td><td>4.0</td><td class="dn">−2.8</td><td>0.1</td><td>0.6</td></tr><tr><td>ಹೆಸರಿಲ್ಲ (relation/2018006)</td><td><a href="https://www.openstreetmap.org/?mlat=12.43958&mlon=77.54635#map=16/12.43958/77.54635" target="_blank" rel="noopener">12.4396, 77.5464</a></td><td>11.8</td><td>13.8</td><td class="up">+2.0</td><td>2.9</td><td>1.7</td></tr></tbody>
+    </table></div>
+    <p class="foot">OpenStreetMapನಲ್ಲಿ 59 ನೀರಿನ ಜಾಗಗಳು ಕ್ಷೇತ್ರದ ಗಡಿಯನ್ನು ಮುಟ್ಟುತ್ತವೆ, ಅವುಗಳಲ್ಲಿ 4 ಜಾಗಗಳಿಗೆ ಹೆಸರಿದೆ; ಕನಿಷ್ಠ 2 ha ಇರುವವನ್ನು ಮಾತ್ರ ಅಳೆಯಲಾಗಿದೆ. "ಅದರ ಮೇಲೆ ಹಸಿರು" ಎಂದರೆ ಸಾಮಾನ್ಯವಾಗಿ ಒಣಗಿದ ಕೆರೆಯಂಗಳದಲ್ಲಿ ಬೆಳೆದ ಕಳೆ ಅಥವಾ ಬೆಳೆ. ಪ್ರತಿ ಮುಂಗಾರಿನಲ್ಲಿ ಕೆರೆಗಳು ತುಂಬುತ್ತವೆ, ಮತ್ತೆ ಖಾಲಿಯಾಗುತ್ತವೆ; ಆದ್ದರಿಂದ ಫೆಬ್ರವರಿಯ ಒಂದು ಚಿತ್ರ ಕೆರೆಯ ದೀರ್ಘಕಾಲದ ಸ್ಥಿತಿಯ ಬಗ್ಗೆ ಹೆಚ್ಚೇನೂ ಹೇಳುವುದಿಲ್ಲ. "ಅಂಚು" ಎಂದರೆ ಕ್ಷೇತ್ರದ ಗಡಿಯನ್ನು ದಾಟುವ ನೀರಿನ ಜಾಗ; ಗಡಿಯೊಳಗಿನ ಭಾಗವನ್ನು ಮಾತ್ರ ಎಣಿಸಲಾಗಿದೆ.</p>
+  </section>
+
+  <section class="sec">
+    <h2>ಸ್ಥಳಕ್ಕೆ ಹೋಗಿ ನೋಡಬೇಕಾದ ಜಾಗಗಳು: ಹೊಸದಾಗಿ ಬಯಲಾದ ಅಥವಾ ಕಟ್ಟಡ ಬಂದ 15 ದೊಡ್ಡ ಜಾಗಗಳು</h2>
+    <figure><picture><source srcset="clusters.webp" type="image/webp"><img loading="lazy" width="1150" height="1210" src="clusters.png" alt="ಕನಕಪುರ ಕ್ಷೇತ್ರದ ನಕ್ಷೆ; ಹೊಸದಾಗಿ ಬಯಲಾದ 15 ದೊಡ್ಡ ಜಾಗಗಳಿಗೆ ಸಂಖ್ಯೆ ಹಾಕಲಾಗಿದೆ"></picture><figcaption>ಸಂಖ್ಯೆಗಳು ಕೆಳಗಿನ ಪಟ್ಟಿಗೆ ಹೊಂದುತ್ತವೆ. ಹಿನ್ನೆಲೆ: 2026ರ ಚಿತ್ರ.</figcaption></figure>
+    <div class="tablewrap"><table>
+      <thead><tr><th>#</th><th>ಹೆಕ್ಟೇರ್</th><th>ಸ್ಥಳ (ನಕ್ಷೆ ತೆರೆಯುತ್ತದೆ)</th><th>2019ರಲ್ಲಿ ಹಸಿರು</th><th>OSM ಕಾಡಿನೊಳಗೆ</th><th>ಸುಟ್ಟ ನೆಲದ ಸೂಚಕ (dNBR)</th></tr></thead>
+      <tbody><tr><td>1</td><td>40.2</td><td><a href="https://www.openstreetmap.org/?mlat=12.3973&mlon=77.3217#map=16/12.3973/77.3217" target="_blank" rel="noopener">12.3973, 77.3217</a></td><td>1%</td><td>0%</td><td>0.22</td></tr><tr><td>2</td><td>34.5</td><td><a href="https://www.openstreetmap.org/?mlat=12.41145&mlon=77.34674#map=16/12.41145/77.34674" target="_blank" rel="noopener">12.4115, 77.3467</a></td><td>35%</td><td>18%</td><td>0.29</td></tr><tr><td>3</td><td>26.3</td><td><a href="https://www.openstreetmap.org/?mlat=12.40554&mlon=77.3294#map=16/12.40554/77.3294" target="_blank" rel="noopener">12.4055, 77.3294</a></td><td>3%</td><td>0%</td><td>0.12</td></tr><tr><td>4</td><td>17.5</td><td><a href="https://www.openstreetmap.org/?mlat=12.41784&mlon=77.31793#map=16/12.41784/77.31793" target="_blank" rel="noopener">12.4178, 77.3179</a></td><td>4%</td><td>0%</td><td>0.12</td></tr><tr><td>5</td><td>17.1</td><td><a href="https://www.openstreetmap.org/?mlat=12.40667&mlon=77.32417#map=16/12.40667/77.32417" target="_blank" rel="noopener">12.4067, 77.3242</a></td><td>0%</td><td>0%</td><td>0.19</td></tr><tr><td>6</td><td>15.7</td><td><a href="https://www.openstreetmap.org/?mlat=12.455&mlon=77.35798#map=16/12.455/77.35798" target="_blank" rel="noopener">12.4550, 77.3580</a></td><td>21%</td><td>0%</td><td>0.12</td></tr><tr><td>7</td><td>13.7</td><td><a href="https://www.openstreetmap.org/?mlat=12.40876&mlon=77.35471#map=16/12.40876/77.35471" target="_blank" rel="noopener">12.4088, 77.3547</a></td><td>17%</td><td>16%</td><td>0.34</td></tr><tr><td>8</td><td>11.5</td><td><a href="https://www.openstreetmap.org/?mlat=12.42671&mlon=77.31699#map=16/12.42671/77.31699" target="_blank" rel="noopener">12.4267, 77.3170</a></td><td>4%</td><td>0%</td><td>0.05</td></tr><tr><td>9</td><td>10.8</td><td><a href="https://www.openstreetmap.org/?mlat=12.49486&mlon=77.34574#map=16/12.49486/77.34574" target="_blank" rel="noopener">12.4949, 77.3457</a></td><td>1%</td><td>0%</td><td>0.07</td></tr><tr><td>10</td><td>10.5</td><td><a href="https://www.openstreetmap.org/?mlat=12.38232&mlon=77.37111#map=16/12.38232/77.37111" target="_blank" rel="noopener">12.3823, 77.3711</a></td><td>23%</td><td>100%</td><td>0.27</td></tr><tr><td>11</td><td>10.3</td><td><a href="https://www.openstreetmap.org/?mlat=12.44691&mlon=77.42374#map=16/12.44691/77.42374" target="_blank" rel="noopener">12.4469, 77.4237</a></td><td>2%</td><td>0%</td><td>0.21</td></tr><tr><td>12</td><td>9.9</td><td><a href="https://www.openstreetmap.org/?mlat=12.39777&mlon=77.35066#map=16/12.39777/77.35066" target="_blank" rel="noopener">12.3978, 77.3507</a></td><td>2%</td><td>100%</td><td>0.10</td></tr><tr><td>13</td><td>9.8</td><td><a href="https://www.openstreetmap.org/?mlat=12.47281&mlon=77.62065#map=16/12.47281/77.62065" target="_blank" rel="noopener">12.4728, 77.6206</a></td><td>18%</td><td>0%</td><td>0.05</td></tr><tr><td>14</td><td>9.5</td><td><a href="https://www.openstreetmap.org/?mlat=12.37912&mlon=77.38579#map=16/12.37912/77.38579" target="_blank" rel="noopener">12.3791, 77.3858</a></td><td>0%</td><td>0%</td><td>0.22</td></tr><tr><td>15</td><td>8.4</td><td><a href="https://www.openstreetmap.org/?mlat=12.42168&mlon=77.33341#map=16/12.42168/77.33341" target="_blank" rel="noopener">12.4217, 77.3334</a></td><td>0%</td><td>0%</td><td>0.04</td></tr></tbody>
+    </table></div>
+    <p class="foot">ಪ್ರತಿ ಜಾಗ 2019ರಲ್ಲಿ ಬಯಲಾಗಿರಲಿಲ್ಲ; 2026ರ ದಿನಾಂಕದಲ್ಲಿ ಬಯಲು ಅಥವಾ ಕಟ್ಟಡವಾಗಿ ಕಾಣುತ್ತದೆ. ಅದು ಕಲ್ಲುಗಣಿ, ಕಟ್ಟಡ ಕಾಮಗಾರಿ, ಉಳುಮೆ ಮಾಡಿದ ಅಥವಾ ಕೊಯ್ಲಾದ ಹೊಲ, ಒಣ ಹುಲ್ಲು, ಸುಟ್ಟ ಪೊದೆ ಅಥವಾ ನೀರು ಖಾಲಿಯಾದ ಕೆರೆ ಆಗಿರಬಹುದು. ಇವುಗಳಲ್ಲಿ ಯಾವುದು ಎಂದು ಈ ವಿಶ್ಲೇಷಣೆ ಹೇಳಲಾರದು; ಕಾರಣ, ಮಾಲೀಕತ್ವ ಅಥವಾ ಕಾನೂನುಬದ್ಧತೆಯ ಬಗ್ಗೆ ಏನನ್ನೂ ಹೇಳುವುದಿಲ್ಲ. dNBR ಸುಮಾರು 0.1ಕ್ಕಿಂತ ಹೆಚ್ಚಿರುವುದು ಸುಟ್ಟ ನೆಲದಲ್ಲಿ ಹಲವೊಮ್ಮೆ ಕಾಣುತ್ತದೆ, ಆದರೆ ಕೊಯ್ಲು ಮತ್ತು ತೆರವುಗೊಳಿಸಿದ ಜಾಗದಲ್ಲೂ ಕಾಣುತ್ತದೆ. ಒಟ್ಟು 305 ಜಾಗಗಳು 1 ha ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡವು, 34 ಜಾಗಗಳು 5 ha ಅಥವಾ ಅದಕ್ಕಿಂತ ದೊಡ್ಡವು. ಈ ಸ್ಥಳಗಳನ್ನು ನೆಲದಲ್ಲಿ ಪರಿಶೀಲಿಸಲು ಖಾಲಿ ಹಾಳೆ repoದ field_checks.csv ಕಡತದಲ್ಲಿದೆ: ಒಂದು ಫೋಟೋ ಮತ್ತು ಅಲ್ಲಿ ಏನಿದೆ ಎಂಬ ಒಂದು ಸಾಲು, ಪರೋಕ್ಷ ಅಳತೆಯನ್ನು ಖಚಿತ ಸಂಗತಿಯಾಗಿಸುತ್ತದೆ.</p>
+  </section>
+
+  <section class="sec">
+    <h2>ಮಿತಿಗಳು</h2>
+    <ul class="limits"><li>ವರ್ಷಕ್ಕೆ ಒಂದೇ ಚಿತ್ರ, ಅದೂ ಒಣ ಕಾಲದಲ್ಲಿ. ಇಲ್ಲಿ ಹಸಿರು ಹೊದಿಕೆ ವಾರದಿಂದ ವಾರಕ್ಕೆ ಬದಲಾಗುತ್ತದೆ; ಎಷ್ಟು ಎಂದು ಮೇಲಿನ ದಿನಾಂಕ ಪರಿಶೀಲನೆ ತೋರಿಸುತ್ತದೆ.</li><li>ಬಯಲು ಅಥವಾ ಕಟ್ಟಡದ ಅಂಕಿ ಒಂದು ಪರೋಕ್ಷ ಅಳತೆ. ಈ ಗ್ರಾಮೀಣ ಕ್ಷೇತ್ರದಲ್ಲಿ ಅದು ಹೆಚ್ಚಾಗಿ ಬರಿಯ ಮಣ್ಣು, ಕೊಯ್ಲಾದ ಹೊಲ, ಒಣ ಹುಲ್ಲು ಮತ್ತು ಸುಟ್ಟ ಪೊದೆ; ಹೀಗಾಗಿ 2019ರಿಂದ 2026ಕ್ಕೆ ಅದರ ಇಳಿಕೆ ಕಟ್ಟಡಗಳ ಬಗ್ಗೆ ಏನನ್ನೂ ಹೇಳುವುದಿಲ್ಲ.</li><li>ಎರಡು ವರ್ಷಗಳಿಗೆ ಬೇರೆ ಬೇರೆ ಉಪಗ್ರಹಗಳು (Sentinel-2A ಮತ್ತು 2B) ಮತ್ತು ಬೇರೆ ಸಂಸ್ಕರಣಾ ಆವೃತ್ತಿಗಳು ಬಳಕೆಯಾಗಿವೆ. 2022ರಿಂದ ಸಂಸ್ಕರಿಸಿದ ಚಿತ್ರಗಳಿಗೆ ಬೇಕಾದ -1000 ಪ್ರತಿಫಲನ ತಿದ್ದುಪಡಿಯನ್ನು ಮಾಡಲಾಗಿದೆ.</li><li>ಬಳಸಿದ ಮಿತಿ ಮೌಲ್ಯಗಳು ಪಠ್ಯಪುಸ್ತಕದ ಸಾಮಾನ್ಯ ಮೌಲ್ಯಗಳು, ಕರ್ನಾಟಕಕ್ಕೆ ಹೊಂದಿಸಿದವಲ್ಲ. ನಿಖರ ಹೆಕ್ಟೇರ್‌ಗಳಿಗಿಂತ ಬದಲಾವಣೆಯ ದಿಕ್ಕನ್ನು ಹೆಚ್ಚು ನಂಬಿ.</li><li>10 m ಚುಕ್ಕೆಗಳಲ್ಲಿ ರಸ್ತೆಗಳು, ಮರಗಳ ಸಾಲುಗಳು ಮತ್ತು ಸಣ್ಣ ಕೆರೆಗಳು ಮಸುಕಾಗುತ್ತವೆ. 2 ha ಗಿಂತ ಸಣ್ಣ ಕೆರೆ-ಕಟ್ಟೆಗಳನ್ನು ಅಳೆದಿಲ್ಲ.</li><li>ಕ್ಷೇತ್ರದ ಗಡಿ, DataMeet ಡಿಜಿಟಲ್ ರೂಪಕ್ಕೆ ತಂದ 2008ರ ಕ್ಷೇತ್ರಗಳ ನಕ್ಷೆಯಿಂದ ಬಂದದ್ದು; ಅದರಲ್ಲಿ ಗೊತ್ತಿರುವ ಸ್ಥಳ ತಪ್ಪುಗಳಿವೆ. ಕಾಡು, ಸಂರಕ್ಷಿತ ಪ್ರದೇಶ ಮತ್ತು ನೀರಿನ ಗೆರೆಗಳು OpenStreetMapನವು, ಅವು ಅಂದಾಜು ಮಾತ್ರ. ಅಂಚಿನ ಬಳಿಯ ಯಾವುದೇ ಅಂಕಿಯನ್ನು ಬಳಸುವ ಮೊದಲು ಅಧಿಕೃತ ನಕ್ಷೆಯೊಂದಿಗೆ ಹೋಲಿಸಿ ನೋಡಿ.</li></ul>
+  </section>
+
+  <p class="foot">ಮಾಹಿತಿ ಮೂಲ: Copernicus Sentinel-2 L2A, Microsoft Planetary Computer ಮೂಲಕ (13 ಫೆಬ್ರವರಿ 2019ರ Sentinel-2A ಚಿತ್ರ ಮತ್ತು 11 ಫೆಬ್ರವರಿ 2026ರ Sentinel-2B ಚಿತ್ರ, ಚಿತ್ರ ಹಾಳೆ (tile) 43PGP); ಕ್ಷೇತ್ರದ ಗಡಿ <a href="https://github.com/datameet/maps" target="_blank" rel="noopener">DataMeet</a> ನಿಂದ (CC BY 2.5 India); ನೀರು, ಕಾಡು ಮತ್ತು ಸಂರಕ್ಷಿತ ಪ್ರದೇಶಗಳ ಗೆರೆಗಳು OpenStreetMap ನಿಂದ (ODbL). ವಿಧಾನ, ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು ಮತ್ತು ಪ್ರತಿಯೊಂದು ಅಂಕಿ repoದ research/satellite/kanakapura/ ನಲ್ಲಿವೆ (METHOD.md, metrics.json). ಕರಡು, 16 ನವೆಂಬರ್ 2026.</p>
+</div>
