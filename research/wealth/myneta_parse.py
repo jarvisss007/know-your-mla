@@ -72,6 +72,18 @@ def parse(raw):
     k = t.find('Details of Liabilities'); lia = t[k:k + 20000] if k >= 0 else ''
     d['liab_affidavit'] = tot(lia, 'Total of Liabilities (as per affidavit)') if lia else None
     d['liab_calc'] = tot(lia, 'Totals (Calculated as Sum of Values)') if lia else None
+    # Liability basis used for net worth: part (i) loans + part (iii) government dues, as stated in the
+    # affidavit. myneta's headline also adds part (iv), liabilities the candidate says are in dispute.
+    d['liab_govt'] = tot(lia, 'Grand Total of all Govt Dues (as per affidavit)') if lia else None
+    k = lia.find('Whether any other liabilities are in dispute')
+    seg = lia[k:lia.find('Totals (Calculated', k)] if k >= 0 else ''
+    d['liab_disputed'] = (last_rs(seg) if seg.rstrip().split(' ')[-1:] != ['Nil'] and 'Rs' in seg else 0) if seg else None
+    if d['liab_affidavit'] is not None and not (d['liab_affidavit'] == 0 and (d['liab_calc'] or 0) > 0):
+        d['liab_basis'] = d['liab_affidavit'] + (d['liab_govt'] or 0)
+    elif d['liabilities'] is not None:
+        d['liab_basis'] = max(d['liabilities'] - (d['liab_disputed'] or 0), 0)
+    else:
+        d['liab_basis'] = None
     # ITR: latest year for self (first FY after 'self'), plus spouse
     k = t.find('Total Income Shown in ITR')
     itr = t[k:t.find('Data Readability Report of PAN', k)] if k >= 0 else ''
@@ -96,6 +108,16 @@ def parse(raw):
         for fy, v in re.findall(r'(\d{4}\s*-\s*\d{4})\s*\*\*\s*Rs\s*([\d,]+)', m.group(1)):
             fam += rs(v) or 0; years.add(fy.replace(' ', ''))
     d['itr_family_total'] = fam if years else None
+    # Years with no figure ("None", shown by myneta as Rs 0) are missing, not zero: count them for self and spouse
+    miss = {}; d['itr_self_years'] = 0
+    for who in ('self', 'spouse'):
+        m = re.search(r'\b' + who + r'\b\s+Y\s+(.*?)(?=\b(?:self|spouse|huf|dependent\d)\b\s+[YN]\b|$)', itr)
+        if not m: continue
+        filed = len(re.findall(r'(\d{4}\s*-\s*\d{4})\s*\*\*\s*Rs', m.group(1)))
+        blank = len(re.findall(r'None\s*\*\*\s*Rs\s*0\b', m.group(1)))
+        if filed and blank: miss[who] = blank
+        if who == 'self': d['itr_self_years'] = filed
+    d['itr_missing'] = ', '.join(f'{w}: {n} year(s) with no figure' for w, n in miss.items())
     d['itr_years'] = ','.join(sorted(years))
     m = re.search(r'<title>([^<]+)', raw); d['title'] = m.group(1).strip() if m else ''
     return d

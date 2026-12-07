@@ -8,7 +8,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 CACHE = pathlib.Path(sys.argv[1])
 B = json.load(open(CACHE / 'built.json'))
 rows, review = B['rows'], B['review']
-USE = ('exact', 'probable')
+USE = ('exact', 'probable', 'confirmed')  # confirmed = an uncertain match a person resolved (MATCH_DECISIONS.csv)
 PCT_FLOOR = 1.0  # crore: percentage rankings only for a starting total of at least Rs 1 crore
 
 def ok(r, y):
@@ -54,20 +54,32 @@ for r in rows:
     nw, dm, dl = r['networth_change_cr_2018_2023'], r['movable_change_cr_2018_2023'], r['liabilities_change_cr_2018_2023']
     if nw is not None and r['family_itr_income_cr_2023_affidavit'] is not None:
         I = r['family_itr_income_cr_2023_affidavit']
-        if nw >= 2 * I and nw - I >= 5.0 and len((r.get('itr_years_2023') or '').split(',')) >= 4:
+        nself = int(r.get('itr_self_years_2023') or 0)
+        miss = r.get('itr_missing_2023') or ''
+        if nself < 4:
+            r['income_test_2018_2023'] = (f'not tested: the 2023 affidavit gives an ITR figure for the MLA for only {nself} of the five years'
+                                          + (f' ({miss}; a year with no figure is missing, not zero)' if miss else ''))
+        elif nw >= 2 * I and nw - I >= 5.0:
             t = (f'growth larger than declared income would suggest: net worth up {nw} cr against {I} cr of family income in the five ITRs; '
                  'affidavits value land differently across years')
             if dm is not None and dl is not None and dm - max(dl, 0) > I:
                 t += '; the rise in movable assets alone, net of new borrowing, also exceeds that income'
+            if miss: t += f'; {miss}, counted as missing, so the income total is incomplete'
             r['income_test_2018_2023'] = t
-        elif len((r.get('itr_years_2023') or '').split(',')) < 4:
-            r['income_test_2018_2023'] = 'not tested: the 2023 affidavit lists fewer than four years of ITR income'
         else:
             r['income_test_2018_2023'] = 'within declared income' if nw <= I else 'above declared income, but not clearly (margin small)'
     r['addup_any'] = ' | '.join(x for x in (r['addup_2013'], r['addup_2018'], r['addup_2023']) if x)
 
+# Figures held out of the rankings until the scanned affidavit is checked (kept in the CSV and the medians)
+HOLD = {('K. Gopalaiah', 'Mahalakshmi Layout'):
+        '2023 affidavit may include a duplicated entry: the Solur (Magadi) agricultural parcel and both Nelamangala commercial '
+        'buildings appear in both the self and spouse columns with identical area, date, cost and value (about Rs 22.9 crore), and the '
+        'matching Janata Seva bank loans and Nelamangala godown liabilities are also listed twice; check the original affidavit'}
+for r in rows:
+    r['check_note'] = HOLD.get((r['name'], r['constituency']), '')
+
 def rank(key, n=20, reverse=True, floor_key=None):
-    c = [r for r in rows if r[key] is not None and (floor_key is None or r[floor_key] >= PCT_FLOOR)]
+    c = [r for r in rows if r[key] is not None and (floor_key is None or r[floor_key] >= PCT_FLOOR) and not r['check_note']]
     c.sort(key=lambda r: r[key], reverse=reverse)
     return c[:n]
 
@@ -115,6 +127,14 @@ summary = {
     'match_counts': {y: dict(Counter(r[f'match_{y}'] for r in rows)) for y in ('2023', '2018', '2013')},
     'grouping_counts': {y: dict(Counter(r[f'myneta_grouping_{y}'] for r in rows if r[f'match_{y}'] in USE)) for y in ('2018', '2013')},
     'n_review': len(review),
+    'decisions': (lambda D: {**{k: sum(1 for d in D if d['decision'] == k) for k in ('same_person', 'different_person', 'still_uncertain')},
+                             'same_person_bye': sum(1 for d in D if d['decision'] == 'same_person' and not any(
+                                 r['name'] == d['mla'] and r['constituency'] == d['seat'] and r[f"match_{d['year']}"] == 'confirmed' for r in rows))})(
+        list(csv.DictReader(open(HERE / 'MATCH_DECISIONS.csv', encoding='utf-8')))),
+    'held': [{'name': r['name'], 'constituency': r['constituency'], 'party_now': r['party_now'], 'note': r['check_note'],
+              'growth_cr_2018_2023': r['growth_cr_2018_2023'], 'growth_pct_2018_2023': r['growth_pct_2018_2023']} for r in rows if r['check_note']],
+    'itr_missing': [{'name': r['name'], 'constituency': r['constituency'], 'party_now': r['party_now'], 'missing': r['itr_missing_2023'],
+                     'self_years': r['itr_self_years_2023']} for r in rows if r.get('itr_missing_2023') and r['growth_cr_2018_2023'] is not None],
     'rankings': {k: [{f: r.get(f) for f in ('name', 'constituency', 'party_now', 'party_2018', 'party_2013', 'assets_cr_2013', 'assets_cr_2018', 'assets_cr_2023',
                                               'growth_cr_2018_2023', 'growth_pct_2018_2023', 'growth_cr_2013_2023', 'growth_pct_2013_2023',
                                               'movable_change_cr_2018_2023', 'immovable_change_cr_2018_2023', 'composition_2018_2023',
@@ -140,12 +160,12 @@ cols = ['name', 'constituency', 'party_now', 'elected_in']
 for y in ('2023', '2018', '2013'):
     cols += [f'match_{y}', f'myneta_id_{y}', f'name_on_affidavit_{y}', f'seat_{y}', f'party_{y}'] + ([f'myneta_grouping_{y}'] if y != '2023' else []) + [
         f'match_note_{y}', f'assets_cr_{y}', f'liabilities_cr_{y}', f'movable_cr_{y}', f'immovable_cr_{y}',
-        f'itr_self_latest_fy_{y}', f'itr_self_latest_lakh_{y}', f'itr_spouse_latest_lakh_{y}', f'itr_family_5yr_lakh_{y}', f'itr_years_{y}',
+        f'itr_self_latest_fy_{y}', f'itr_self_latest_lakh_{y}', f'itr_spouse_latest_lakh_{y}', f'itr_family_5yr_lakh_{y}', f'itr_years_{y}', f'itr_self_years_{y}', f'itr_missing_{y}', f'liab_disputed_cr_{y}',
         f'addup_{y}', f'url_{y}']
 for k in ('2013_2018', '2018_2023', '2013_2023'):
     cols += [f'growth_cr_{k}', f'growth_pct_{k}', f'movable_change_cr_{k}', f'immovable_change_cr_{k}', f'composition_{k}',
              f'liabilities_change_cr_{k}', f'networth_change_cr_{k}']
-cols += ['family_itr_income_cr_2023_affidavit', 'income_test_2018_2023'] + [f'rank_{k}' for k in R]
+cols += ['family_itr_income_cr_2023_affidavit', 'income_test_2018_2023', 'check_note'] + [f'rank_{k}' for k in R]
 with open(HERE / 'affidavits_2013_2018_2023.csv', 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, fieldnames=cols, extrasaction='ignore'); w.writeheader()
     for r in sorted(rows, key=lambda r: r['name']):

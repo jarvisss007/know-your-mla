@@ -64,8 +64,30 @@ for m in M:
         else:
             r['myneta_grouping'] = 'no link' if r.get('id') else 'no link, no match'
 
+# ---- a person's decisions on uncertain matches (MATCH_DECISIONS.csv): same_person -> 'confirmed' (used),
+# different_person -> 'excluded' (never used), still_uncertain -> left as it was
+DEC = {}
+if (HERE / 'MATCH_DECISIONS.csv').exists():
+    for d in csv.DictReader(open(HERE / 'MATCH_DECISIONS.csv', encoding='utf-8')):
+        DEC[(d['mla'], d['seat'], d['year'])] = d
+for m in M:
+    for y in ('2023', '2018', '2013'):
+        d = DEC.get((m['name'], m['constituency'], y)); r = m['y' + y]
+        if not d: continue
+        cid = d['candidate_id']
+        if d['decision'] == 'same_person' and cid in L[y]:
+            c = L[y][cid]
+            r.update(id=cid, name=c['name'], seat=c['seat'], party=c['party'], confidence='confirmed',
+                     note='confirmed same person by review: ' + d['evidence'])
+        elif d['decision'] == 'same_person':  # a by-election affidavit of the same person: settled, but not used as a general-election year
+            r['resolved'] = True
+            r['note'] += ' Review: ' + d['evidence']
+        elif d['decision'] == 'different_person':
+            r.update(confidence='excluded', note='excluded by review, a different person: ' + d['evidence'])
+USE = USE + ('confirmed',)
+
 # ---- fetch and parse detail pages
-need = {y: sorted({m['y' + y]['id'] for m in M if m['y' + y].get('id') and m['y' + y]['confidence'] in USE + ('uncertain',)}) for y in ('2023', '2018', '2013')}
+need = {y: sorted({m['y' + y]['id'] for m in M if m['y' + y].get('id') and m['y' + y]['confidence'] in USE + ('uncertain', 'excluded')}) for y in ('2023', '2018', '2013')}
 P = {}
 for y in ('2023', '2018', '2013'):
     if FETCH:
@@ -108,7 +130,9 @@ for m in M:
         out[f'party_{y}'] = r.get('party', '')
         if y != '2023': out[f'myneta_grouping_{y}'] = r.get('myneta_grouping', '')
         out[f'match_note_{y}'] = r.get('note', '')
-        a = d['assets'] if d else None; l = d['liabilities'] if d else None
+        a = d['assets'] if d else None
+        # liabilities: affidavit's stated loans (i) + government dues (iii); disputed amounts (iv) excluded
+        l = (d['liab_basis'] if d.get('liab_basis') is not None else d['liabilities']) if d else None
         mov, imm = split(d)
         if y == '2023' and not d and SITE[(m['name'], m['constituency'])]['assets_crore']:
             # e.g. K. J. George: not analysed on myneta; site figure from opencity, no breakdown
@@ -122,18 +146,25 @@ for m in M:
         out[f'itr_spouse_latest_lakh_{y}'] = round(d['itr_spouse'] / 1e5, 2) if d and d['itr_spouse'] is not None else ''
         out[f'itr_family_5yr_lakh_{y}'] = round(d['itr_family_total'] / 1e5, 2) if d and d.get('itr_family_total') else ''
         out[f'itr_years_{y}'] = d.get('itr_years', '') if d else ''
+        out[f'itr_self_years_{y}'] = d.get('itr_self_years', '') if d else ''
+        out[f'itr_missing_{y}'] = d.get('itr_missing', '') if d else ''
+        out[f'liab_disputed_cr_{y}'] = cr(d.get('liab_disputed')) if d else None
         # add-up checks
         chk = []
         if d:
             if a and mov is not None and imm is not None and abs(a - (mov + imm)) > max(0.01 * a, 1e5):
                 chk.append(f'{y}: total assets {cr(a)} cr != movable {cr(mov)} + immovable {cr(imm)}')
             for lab, x, c in (('movable', d['movable_affidavit'], d['movable_calc']), ('immovable', d['immovable_affidavit'], d['immovable_calc']),
-                              ('liabilities', d['liab_affidavit'], d['liab_calc'])):
+                              ('liabilities', None if d['liab_affidavit'] is None else d['liab_affidavit'] + (d['liab_govt'] or 0) + (d['liab_disputed'] or 0), d['liab_calc'])):
+                # myneta's row sum for liabilities includes disputed amounts, so compare it with all three stated parts
                 if x is not None and c is not None and abs(x - c) > max(0.10 * max(x, c), 1e7):
-                    chk.append(f'{y}: {lab} stated {cr(x)} cr vs rows add to {cr(c)} cr')
+                    if c < x:  # rows add to less than the stated total: item rows missing from myneta's transcription
+                        chk.append(f'{y}: {lab} stated {cr(x)} cr, myneta transcribed item rows adding to only {cr(c)} cr (items not transcribed; stated total used)')
+                    else:
+                        chk.append(f'{y}: {lab} stated {cr(x)} cr vs rows add to {cr(c)} cr')
         out[f'addup_{y}'] = '; '.join(chk)
         out[f'url_{y}'] = URL[y].format(r['id']) if r.get('id') and d else ''
-        if r['confidence'] in ('uncertain',) or (y != '2023' and r['confidence'] == 'none' and r.get('myneta_links')):
+        if r['confidence'] in ('uncertain',) or (y != '2023' and r['confidence'] == 'none' and r.get('myneta_links') and not r.get('resolved')):
             review.append({'mla': m['name'], 'constituency': m['constituency'], 'party_now': m['party'], 'year': y,
                            'candidate_found': r.get('name', ''), 'seat_found': r.get('seat', ''), 'party_then': r.get('party', ''),
                            'myneta_id': r.get('id', ''), 'assets_cr': cr(a), 'why_uncertain': r.get('note', ''),
