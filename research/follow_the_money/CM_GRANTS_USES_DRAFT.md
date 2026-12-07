@@ -7,6 +7,7 @@ Single read of scanned Assembly answers; every seat row adds to its printed seat
   - pp. 2-5: CM's special grant 2023-24, 140 rows, each seat's money split across 25 departments, Rs 3,510 crore (printed department totals match after the Badami row, typed in lakh, is converted).
   - pp. 6-12: rain grant, Rs 10 crore each to 189 seats (equal by design).
   - pp. 13-18: CM's infrastructure programme (CMIDP) 2025-26, 223 seats split across 30 departments, Rs 9,114 crore.
+    **Second reading, done blind on 7 Dec 2026, matches the data file on all 953 seat-department amounts.** It also matches every printed seat total, all 30 printed department column totals, and the printed grand total of Rs 9,114.00 crore. 141 seats get Rs 50 crore, 81 get Rs 25 crore, and Ranebennur gets Rs 39 crore. The only seat missing is Mangaluru (Ullal), the Speaker's seat. The column printed "Eng" is read as Energy; it covers Rs 1.18 crore across two seats.
 - **USQ 2844, 18 Mar 2026**: p. 5 splits the Rural Development money by executing agency; p. 39 lists the 2024-25 CM special sanctions with order dates.
 - **USQ 114, 15 Feb 2022** (BJP era): department split per seat.
 - **USQ 970**: Nanjangud's Backward Classes Welfare share was 43 community halls and hostels of about Rs 5 lakh each (supports reading BCW money as halls).
