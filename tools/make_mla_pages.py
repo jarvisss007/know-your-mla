@@ -337,7 +337,15 @@ def main():
     idx += f'<h1>Report cards: all 224 MLAs</h1><p class="fine">One page per constituency, from sworn affidavits and official district records. <span class="kn">ಎಲ್ಲ 224 ಶಾಸಕರ ವರದಿ ಕಾರ್ಡ್‌ಗಳು</span></p><ul class="list">{rows}</ul></div><script data-goatcounter="https://gandaberunda.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</body></html>\n'
     (OUT / "index.html").write_text(_codes(idx), encoding="utf-8", newline="\n")
     # sitemap helps search engines find every page
-    urls = [SITE] + [SITE + "mla/" + s + ".html" for s in slugs] + [SITE + "farmers.html", SITE + "members.html"] + [SITE + "members/" + q.name for q in sorted((ROOT / "members").glob("*.html"))]
+    # every public page, so a new report or page is never left out (drafts, research, video and cards are not served as pages)
+    skip = {"research", "video", ".git", "content", "cards", "node_modules", "brand", "tools", "data", "ops"}
+    pages = sorted(p for p in ROOT.rglob("*.html") if not (skip & set(p.relative_to(ROOT).parts)) and not p.name.startswith("__"))
+    urls = []
+    for p in pages:
+        rel = p.relative_to(ROOT).as_posix()
+        u = SITE + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
+        if u not in urls:
+            urls.append(u)
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
     print("ok", len(slugs), "pages")
