@@ -1,0 +1,278 @@
+page,dist_no,district,constituency,order_date,works,amount_cr,note
+3,1,Bagalkot,Mudhol,15.06.2022,52,25.000,later change-of-work orders 2024
+3,1,Bagalkot,Jamkhandi,12.08.2022,21,7.000,
+3,1,Bagalkot,Jamkhandi,12.12.2022,3,0.460,
+3,1,Bagalkot,Jamkhandi,17.02.2023,9,1.040,
+3,1,Bagalkot,Badami,19.01.2023,32,5.000,
+3,1,Bagalkot,Bilgi,02.07.2022,33,12.500,change of works 05.11.2024
+3,1,Bagalkot,Bilgi,22.09.2022,11,1.200,
+3,1,Bagalkot,Bagalkot,09.03.2023,1,1.820,
+3,1,Bagalkot,Terdal,10.03.2023,107,20.000,
+3,1,Bagalkot,Hungund,23.10.2022,3,1.820,
+4,2,Ballari,Kampli,07.01.2023,9,8.500,unstarted works continuation 12.06.2024
+4,2,Ballari,Kampli,08.07.2022,3,8.000,
+4,3,Bengaluru Rural,Devanahalli,16.06.2022,39,7.850,
+4,3,Bengaluru Rural,Devanahalli,20.09.2022,1,0.150,
+4,3,Bengaluru Rural,Devanahalli,21.11.2022,11,3.000,
+4,3,Bengaluru Rural,Devanahalli,06.01.2023,6,2.500,
+4,3,Bengaluru Rural,Devanahalli,10.02.2023,48,6.500,
+4,3,Bengaluru Rural,Hoskote,26.08.2022,27,10.000,
+4,3,Bengaluru Rural,MLC (Hoskote taluk),15.11.2022,23,10.000,MLC
+4,3,Bengaluru Rural,MLC (Hoskote taluk),16.03.2023,43,5.000,MLC
+4,3,Bengaluru Rural,MLC (Hoskote taluk),28.03.2023,79,10.000,MLC; revised 03.02.2024 from 15.00cr/122 works to 10.00cr/79 works
+4,3,Bengaluru Rural,MLC (Hoskote taluk),24.09.2024,23,5.000,MLC; balance 5.00cr sanctioned from FD 24.09.2024
+4,3,Ramanagara/Bengaluru Rural,Kanakapura+Magadi+Nelamangala,13.01.2023,12,4.000,joint row
+4,3,Bengaluru Rural,Nelamangala,19.01.2023,2,1.500,
+4,3,Bengaluru Rural,Nelamangala,04.03.2023,15,5.000,2 unstarted works continued 25.06.2024
+5,3,Bengaluru Rural,Nelamangala,08.06.2022,22,10.000,corrigendum 11.08.2022; 2 works Rs1cr cancelled 28.06.2024
+5,3,Bengaluru Rural,Nelamangala,11.08.2022,100,5.000,
+5,4,Bengaluru Urban,Yeshwanthpur,26.08.2022,56,25.000,printed as corrigendum order date
+5,4,Bengaluru Urban,Yeshwanthpur,28.02.2023,10,5.000,
+5,4,Bengaluru Urban,Byatarayanapura/Yelahanka taluk,09.09.2022,11,6.000,ambiguous seat
+5,4,Bengaluru Urban,Byatarayanapura,29.08.2022,22,20.600,change of work 14.11.2022 and 09.01.2023
+5,4,Bengaluru Urban,Byatarayanapura,03.03.2023,4,4.400,
+5,4,Bengaluru Urban,MLC (Bengaluru),30.05.2022,100,5.000,MLC
+5,4,Bengaluru Urban,Yelahanka taluk,28.03.2023,1,1.500,printed as corrigendum; taluk not seat
+5,4,Bengaluru Urban,Anekal,10.02.2023,21,10.000,
+5,4,Bengaluru Urban,Yeshwanthpur (Bengaluru North taluk),09.03.2023,1,1.500,
+5,4,Bengaluru Urban,Yeshwanthpur (Bengaluru South taluk),13.10.2022,1,1.000,printed as corrigendum
+5,5,Belagavi,Athani,08.12.2022,13,25.000,printed Athani taluk
+5,5,Belagavi,Belagavi Rural,25.04.2022,20,5.000,
+6,5,Belagavi,Hukkeri,14.12.2022,23,30.000,
+6,5,Belagavi,Nippani,08.07.2022,44,46.000,
+6,5,Belagavi,Chikkodi-Sadalga,26.08.2022,16,10.000,
+6,5,Belagavi,Chikkodi-Sadalga,13.04.2022,1,2.500,
+6,5,Belagavi,Chikkodi-Sadalga,08.03.2023,4,3.000,
+6,5,Belagavi,Khanapur,01.10.2022,13,5.000,
+6,5,Belagavi,Khanapur,22.09.2022,28,10.000,
+6,5,Belagavi,Khanapur,,,2.000,no order or date printed (file 61-RRC-2023)
+6,5,Belagavi,Yemkanmardi,14.07.2022,12,2.820,
+6,5,Belagavi,Yemkanmardi,01.10.2022,23,3.680,
+6,5,Belagavi,Yemkanmardi,17.03.2023,37,6.800,continuation 18.01.2024; change of work 08.08.2024
+6,5,Belagavi,Belagavi Rural,17.11.2022,2,1.400,
+6,5,Belagavi,Belagavi Dakshin,20.02.2023,12,15.000,
+6,5,Belagavi,Belagavi Dakshin,,,1.270,no order or date printed (file 923696-867-RRC)
+6,5,Belagavi,Belagavi Dakshin,14.11.2022,8,10.000,
+6,5,Belagavi,Belagavi taluk,21.02.2023,1,2.980,taluk not seat
+6,5,Belagavi,Arabhavi,18.11.2022,15,15.700,
+6,5,Belagavi,Arabhavi,27.02.2023,1,0.300,
+6,5,Belagavi,Belagavi taluk (Shindoli village),20.03.2023,1,3.110,taluk not seat
+7,5,Belagavi,Belagavi taluk (Shindoli village),20.03.2023,1,2.000,taluk not seat
+7,5,Belagavi,Raybag,22.02.2023,13,5.000,continuation/cancellations 10.06.2024
+7,6,Bidar,Aurad,08.07.2022,6,13.500,
+7,6,Bidar,Bhalki,17.02.2023,25,5.000,
+7,6,Bidar,Bhalki,16.03.2023,21,5.000,
+7,6,Bidar,Bidar Lok Sabha seat (Bhalki taluk),20.02.2023,4,5.000,MP seat not MLA
+7,6,Bidar,Humnabad,28.07.2022,4,15.000,
+7,7,Chamarajanagar,Chamarajanagar,10.11.2022,31,12.500,
+7,7,Chamarajanagar,Chamarajanagar,17.01.2023,39,12.500,
+7,7,Chamarajanagar,Kollegal,21.07.2022,4,2.000,
+7,7,Chamarajanagar,Kollegal,27.03.2023,32,10.000,
+7,7,Chamarajanagar,Hanur,21.11.2022,49,10.000,
+7,8,Chikkaballapura,Chintamani,13.09.2022,3,6.000,
+7,8,Chikkaballapura,Chintamani,06.03.2023,26,12.000,
+7,8,Chikkaballapura,Sidlaghatta,05.09.2022,46,25.000,further orders 06.03.2023 20.01.2024 19.11.2024
+8,8,Chikkaballapura,Gauribidanur,29.12.2022,7,3.400,order no 199-1-1 (possibly a revision)
+8,8,Chikkaballapura,Bagepalli,11.08.2022,56,9.500,change of works 10.02.2023
+8,8,Chikkaballapura,Bagepalli,12.01.2023,1,0.500,
+8,9,Chikkamagaluru,Sringeri,09.09.2022,3,3.500,
+8,9,Chikkamagaluru,Sringeri,16.09.2022,74,11.250,
+8,9,Chikkamagaluru,Chikkamagaluru,07.12.2022,73,25.000,
+8,9,Chikkamagaluru,Kadur,24.03.2023,43,5.000,order no 711-1-1
+8,9,Chikkamagaluru,Mudigere,15.12.2022,18,15.000,
+8,10,Chitradurga,Molakalmuru,06.09.2022,112,4.990,
+8,10,Chitradurga,Molakalmuru,,,0.010,no order or date printed
+8,10,Chitradurga,Hiriyur,29.12.2022,26,10.000,corrigendum 19.01.2024
+8,10,Chitradurga,Holalkere,08.12.2022,13,10.000,
+8,10,Chitradurga,Hosadurga,10.03.2023,4,3.500,
+8,10,Chitradurga,Hosadurga (taluk),20.03.2023,5,1.500,
+8,10,Chitradurga,Challakere,14.07.2022,7,5.000,
+8,11,Dakshina Kannada,Sullia,10.06.2022,123,30.200,corrigendum 16.08.2024
+9,11,Dakshina Kannada,Sullia,04.01.2023,58,13.700,printed only as corrigendum order 293(7)-1-1
+9,11,Dakshina Kannada,Sullia,04.01.2023,7,1.100,printed only as corrigendum order 293(7)-1-2
+9,11,Dakshina Kannada,Puttur,21.12.2022,131,14.850,change of work 24.02.2023 and 29.08.2024
+9,11,Dakshina Kannada,Mangaluru,28.06.2024,70,6.000,order dated after the 2023 election
+9,12,Davanagere,MLC (Jagalur taluk),25.04.2022,1,7.000,MLC
+9,12,Davanagere,Davanagere South,31.05.2022,4,20.000,
+9,12,Davanagere,Davanagere South,17.03.2023,20,40.000,corrigendum 19.01.2024
+9,12,Davanagere,Davanagere South (Davanagere taluk),,,5.000,no order or date printed (file 905131-754-RRC)
+9,12,Davanagere,Harihar,30.06.2022,6,4.500,
+9,12,Davanagere,Harihar,15.11.2022,1,0.500,
+9,12,Davanagere,Davanagere Lok Sabha seat area,15.09.2022,27,25.100,MP seat not MLA
+9,12,Davanagere,Mayakonda,26.12.2022,10,4.760,unstarted works cancelled 17.02.2024; change 08.10.2024
+9,12,Davanagere,Honnali,08.12.2022,31,10.000,further orders 01.02.2023 28.03.2023 19.01.2024
+10,13,Dharwad,Navalgund,05.09.2022,72,10.000,
+10,13,Dharwad,Kundgol,01.10.2022,16,5.200,
+10,13,Dharwad,Kundgol,29.03.2023,61,4.800,order 293(13)-3-1 dated on code start day
+10,13,Dharwad,Kundgol,07.01.2023,51,5.000,further order 21.01.2023
+10,14,Gadag,Gadag,16.09.2022,54,25.000,change of work 22.11.2022
+10,14,Gadag,Gadag RDPR University,16.09.2022,1,5.000,institution not seat
+10,14,Gadag,Nargund,26.08.2022,31,25.300,
+10,14,Gadag,Nargund,03.03.2023,13,2.700,
+10,15,Hassan,Shravanabelagola,20.06.2022,19,5.000,
+10,15,Hassan,Arsikere,16.07.2022,164,15.000,
+10,15,Hassan,Arsikere,22.12.2022,12,4.000,B. Doddenahalli village
+10,15,Hassan,Arsikere,25.01.2023,25,8.000,
+10,15,Hassan,Arsikere,14.03.2023,22,4.000,
+10,15,Hassan,Arsikere,29.03.2023,1,1.000,dated on code start day
+10,15,Hassan,Holenarasipur,29.06.2022,494,24.700,
+10,15,Hassan,Holenarasipur,14.07.2022,6,0.300,
+10,15,Hassan,Belur,22.09.2022,70,13.000,
+11,15,Hassan,Belur,05.01.2023,15,2.000,
+11,15,Hassan,Arkalgud,29.06.2022,172,10.000,
+11,15,Hassan,Arkalgud,02.09.2022,134,8.000,
+11,15,Hassan,Arkalgud,09.09.2022,40,2.000,
+11,15,Hassan,MLC (Hassan local authorities seat),20.01.2023,7,5.000,MLC
+11,15,Hassan,Hassan,29.08.2022,2,2.250,
+11,15,Hassan,Sakleshpur,23.08.2022,6,5.000,
+11,16,Haveri,Hirekerur,01.07.2022,20,15.000,
+11,16,Haveri,Hirekerur,06.07.2022,2,2.300,
+11,16,Haveri,Hirekerur,20.10.2022,6,5.613,printed Hirekerur/Rattihalli
+11,16,Haveri,Hirekerur,09.03.2023,14,10.800,printed Hirekerur/Rattihalli
+11,16,Haveri,Hangal,29.10.2022,24,15.000,change of work 02.03.2024; unstarted works restarted 21.01.2024 and 16.03.2024
+11,16,Haveri,Haveri taluk,07.12.2022,2,3.000,taluk not seat
+11,16,Haveri,Byadgi,29.12.2022,26,12.800,order 479-1-1; covers Byadgi Ranebennur Haveri taluks
+11,16,Haveri,Shiggaon (Savanur taluk),02.09.2022,3,2.000,
+12,16,Haveri,Shiggaon,25.01.2023,47,50.000,unstarted works cancellation 26.06.2024: 42 works Rs45.90cr
+12,16,Haveri,Shiggaon,14.02.2023,1,2.000,
+12,16,Haveri,Shiggaon,20.03.2023,2,3.000,
+12,16,Haveri,Shiggaon,20.03.2023,3,3.000,same order no 203-2 printed twice
+12,16,Haveri,Shiggaon,26.08.2022,23,24.300,unstarted works cancelled 26.06.2024 Rs5.45cr
+12,17,Kalaburagi,Jevargi,10.02.2023,4,2.500,
+12,17,Kalaburagi,Afzalpur,23.09.2022,6,6.000,
+12,17,Kalaburagi,Kalaburagi (city),15.10.2022,1,3.000,printed Kalaburagi; seat unclear (North or South)
+12,17,Kalaburagi,Kalaburagi Rural,20.01.2023,1,5.000,
+12,17,Kalaburagi,Chittapur,23.02.2022,2,4.000,date as printed (before FY 2022-23); continuation 10.07.2024
+12,18,Koppal,Yelburga,05.07.2022,9,5.000,
+12,18,Koppal,Kanakagiri,20.12.2022,44,15.000,
+12,18,Koppal,Kushtagi,11.08.2022,4,3.500,
+13,19,Kolar,Bangarpet,11.08.2022,73,16.300,continuation 08.02.2024
+13,19,Kolar,Bangarpet,09.01.2023,6,2.000,
+13,19,Kolar,Srinivaspur,02.11.2022,26,9.630,date printed '02 1.2022' (day 02; month digit missing); e-file series implies mid/late 2022; LOW
+13,19,Kolar,Srinivaspur,23.01.2023,,0.260,works count illegible; with next row together 7 (from printed district total)
+13,19,Kolar,Kolar,09.03.2023,,1.250,works count illegible; with previous row together 7
+13,19,Kolar,Kolar,14.02.2023,89,10.000,
+13,19,Kolar,KGF,20.08.2022,6,6.000,continuation 08.02.2024
+13,20,Kodagu,Madikeri,11.10.2022,1,8.000,day digit partly illegible (1?.10.2022)
+13,21,Mandya,KR Pet,02.09.2022,58,15.000,order 293(14)-1-1; works read 53 or 58 (faint); 58 matches printed district total
+13,21,Mandya,Mandya taluk,09.11.2022,1,1.750,taluk not seat
+13,21,Mandya,Maddur,17.09.2022,16,17.000,
+13,21,Mandya,Maddur,19.01.2023,28,8.000,
+13,21,Mandya,Nagamangala,20.07.2022,6,25.000,
+13,21,Mandya,Mandya,30.09.2022,61,10.000,
+13,21,Mandya,Melukote,17.12.2022,18,9.900,
+13,21,Mandya,Melukote,29.03.2023,1,0.100,dated on code start day
+14,21,Mandya,Melukote (Pandavapura taluk),29.03.2023,19,4.700,dated on code start day; whole order CANCELLED 01.02.2024 (Rs4.70cr 19 works)
+14,21,Mandya,Melukote (Pandavapura taluk),,,0.300,no order or date printed (same file 988489-84)
+14,21,Mandya,Malavalli,09.09.2022,56,10.000,24 unstarted works Rs4.20cr cancelled 01.02.2024
+14,21,Mandya,Malavalli,10.11.2022,28,3.950,
+14,21,Mandya,Malavalli,23.02.2023,6,0.700,
+14,21,Mandya,Malavalli,,,0.400,no order or date printed
+14,21,Mandya,Malavalli (taluk),07.01.2023,2,1.430,2 unstarted works Rs1.43cr cancelled 01.02.2024
+14,21,Mandya,Srirangapatna,27.10.2022,67,8.660,
+14,21,Mandya,Srirangapatna,23.02.2023,16,2.340,
+14,22,Mysuru,Chamundeshwari,29.06.2022,10,25.000,
+14,22,Mysuru,Krishnarajanagara,01.07.2022,160,8.000,
+14,22,Mysuru,KR Nagar and Saligrama taluk,09.03.2023,45,10.000,corrigenda 20.01.2024 16.03.2024
+14,22,Mysuru,Periyapatna (Tibetan colony),10.05.2022,1,1.580,
+14,22,Mysuru,Periyapatna,03.08.2022,16,10.000,
+14,22,Mysuru,Periyapatna,28.09.2022,28,4.750,
+15,22,Mysuru,Periyapatna,28.10.2022,2,0.250,
+15,22,Mysuru,Periyapatna,28.09.2022,9,2.000,
+15,22,Mysuru,Periyapatna,14.02.2023,4,1.500,
+15,22,Mysuru,Varuna,04.07.2022,28,8.500,further orders 05.09.2022 19.10.2022 14.12.2022
+15,22,Mysuru,Varuna,04.07.2022,26,5.000,further order 23.01.2024
+15,22,Mysuru,Varuna,18.01.2023,14,11.000,continuation 19.01.2024
+15,22,Mysuru,T Narasipur,13.09.2022,30,7.000,order 293(1)-4-1
+15,22,Mysuru,Hunsur,09.01.2023,38,10.000,order 293(1)-7-1
+15,22,Mysuru,HD Kote,21.09.2022,25,4.550,
+15,22,Mysuru,HD Kote,23.09.2022,4,0.450,
+15,23,Raichur,Sindhanur,18.07.2022,10,10.000,
+15,23,Raichur,Raichur Rural,08.08.2022,5,10.000,
+15,23,Raichur,Maski,01.10.2022,1,2.400,
+15,23,Raichur,Manvi,19.07.2022,14,10.000,
+15,24,Ramanagara,Channapatna,19.07.2022,150,21.900,
+16,24,Ramanagara,Channapatna,13.03.2023,52,3.100,
+16,24,Ramanagara,Channapatna,13.02.2023,20,10.000,
+16,24,Ramanagara,Ramanagara,30.01.2023,181,11.345,change of works 28.02.2024
+16,24,Ramanagara,Ramanagara,07.08.2024,15,0.855,order dated after the 2023 election
+16,24,Ramanagara,Ramanagara,,,0.300,no order or date printed
+16,24,Ramanagara,Ramanagara,13.02.2023,10,10.000,
+16,24,Ramanagara,Magadi,13.12.2022,24,10.000,
+16,24,Ramanagara,Channapatna (taluk),29.04.2022,62,25.000,
+16,24,Ramanagara,Channapatna (taluk),07.05.2022,59,25.000,
+16,24,Ramanagara,Channapatna (taluk),05.06.2024,5,25.000,order dated after the 2023 election (new file 1190456)
+16,24,Ramanagara,Kanakapura (taluk; Marale village),20.02.2023,1,2.000,
+16,24,Ramanagara/Bengaluru Rural,Kanakapura+Magadi 1cr & Nelamangala 4cr,03.03.2023,1,1.000,joint row; order 660-2-1
+16,24,Ramanagara,Ramanagara district joint (Ramanagara share),02.12.2022,100,5.000,joint 4-seat order; corrigenda 23.03.2023 19.01.2024
+16,24,Ramanagara,Ramanagara district joint (Channapatna share),02.12.2022,100,5.000,change of work 13.03.2023
+16,24,Ramanagara,Ramanagara district joint (Magadi share),29.03.2023,99,5.000,order 293(32)-3-1 dated on code start day; further 26.02.2024
+16,24,Ramanagara,Ramanagara district joint (Kanakapura share),02.12.2022,100,5.000,
+17,25,Shivamogga,Thirthahalli,06.02.2023,203,51.800,order 293(18)-1-1
+17,25,Shivamogga,Thirthahalli,24.05.2022,1,0.200,works digit faint; 1 by printed total
+17,25,Shivamogga,Thirthahalli,30.08.2022,78,23.700,
+17,25,Shivamogga,Thirthahalli,04.05.2022,1,0.200,
+17,25,Shivamogga,Thirthahalli,21.05.2022,4,1.100,day digit faint (2?.05.2022)
+17,25,Shivamogga,Thirthahalli,01.06.2022,6,4.000,
+17,25,Shivamogga,Thirthahalli,07.09.2022,7,5.200,
+17,25,Shivamogga,Thirthahalli,12.12.2022,3,2.350,
+17,25,Shivamogga,Sorab,16.08.2022,1,1.570,
+17,25,Shivamogga,Sorab,04.01.2023,18,10.000,order 774-1-1
+17,25,Shivamogga,Bhadravati,22.09.2022,56,9.712,
+17,25,Shivamogga,Bhadravati,15.11.2022,14,5.288,
+17,26,Tumakuru,Pavagada,14.06.2022,32,12.000,
+17,26,Tumakuru,Gubbi,28.07.2022,62,14.700,
+17,26,Tumakuru,Gubbi,13.12.2022,1,0.300,
+17,26,Tumakuru,Gubbi,12.08.2022,1,1.000,
+17,26,Tumakuru,Madhugiri,06.07.2022,210,15.000,
+17,26,Tumakuru,Tiptur,06.06.2022,53,5.000,
+17,26,Tumakuru,Tiptur,06.07.2022,55,5.000,
+18,26,Tumakuru,Tiptur,15.09.2022,27,2.000,
+18,26,Tumakuru,Tiptur,23.09.2022,31,3.000,
+18,26,Tumakuru,Tiptur,07.01.2023,22,2.000,
+18,26,Tumakuru,Tiptur,18.01.2023,9,1.000,change of work 22.02.2023
+18,26,Tumakuru,Tiptur,31.01.2023,13,1.000,
+18,26,Tumakuru,Tiptur,01.02.2023,14,1.000,
+18,26,Tumakuru,Tiptur,02.01.2023,23,3.000,
+18,26,Tumakuru,Tumakuru Rural,21.09.2022,2,0.240,
+18,26,Tumakuru,Tumakuru Rural,08.08.2022,86,11.860,
+18,26,Tumakuru,Tumakuru Rural,06.07.2022,58,2.900,
+18,26,Tumakuru,Chikkanayakanahalli,31.12.2022,35,24.500,
+18,26,Tumakuru,Kunigal,07.12.2022,285,15.000,
+18,26,Tumakuru,Kunigal (taluk; Huliyurdurga hobli),29.03.2023,7,3.000,dated on code start day; change of works 28.11.2024
+18,26,Tumakuru,Kunigal,22.02.2023,5,1.000,
+18,26,Tumakuru,Kunigal,02.12.2022,90,4.500,
+18,26,Tumakuru,Kunigal,06.02.2023,2,0.500,
+19,27,Udupi,Udupi,12.09.2022,83,10.000,change of agency 06.10.2022; change of works 07.08.2024
+19,27,Udupi,Udupi district-wide (district in-charge minister),21.03.2023,5,2.000,not a seat
+19,27,Udupi,Udupi,18.03.2023,9,3.000,
+19,27,Udupi,Kundapur taluk (Ballur Kota Korgi Basrur GPs),17.01.2023,13,5.000,taluk not seat; change of works 20.02.2024
+19,27,Udupi,Kundapur taluk,23.03.2023,15,5.000,taluk not seat
+19,27,Udupi,Karkala,08.02.2023,37,10.000,order 609-1-1
+19,28,Uttara Kannada,Haliyal,01.10.2022,27,5.000,
+19,28,Uttara Kannada,Haliyal,22.11.2022,83,15.940,
+19,28,Uttara Kannada,Haliyal,07.01.2023,13,1.850,
+19,28,Uttara Kannada,Haliyal,10.02.2023,15,2.060,
+19,28,Uttara Kannada,Haliyal,09.03.2023,1,0.150,
+19,28,Uttara Kannada,Yellapur,24.08.2022,59,27.400,order 293(6)-1-2
+19,28,Uttara Kannada,Yellapur (Mundgod taluk),10.05.2022,1,0.940,
+19,28,Uttara Kannada,Yellapur,21.12.2022,19,10.000,
+19,28,Uttara Kannada,Yellapur,09.03.2023,26,10.000,
+20,28,Uttara Kannada,Kumta,10.11.2022,12,2.000,printed Kumta-Honnavar
+20,28,Uttara Kannada,Kumta,12.01.2023,39,3.000,printed Kumta-Honnavar
+20,28,Uttara Kannada,Bhatkal,23.03.2023,103,9.815,printed Bhatkal-Honnavar
+20,28,Uttara Kannada,Bhatkal,29.03.2023,3,0.185,printed Bhatkal-Honnavar; dated on code start day
+20,28,Uttara Kannada,Sirsi,29.10.2022,186,25.000,
+20,29,Vijayanagara,Hadagali,30.06.2022,6,3.950,order 293(19)-1-2
+20,29,Vijayanagara,Vijayanagara,20.12.2022,14,24.000,
+20,30,Vijayapura,Nagthan,25.01.2023,31,8.000,order 293(24)-3-1
+20,30,Vijayapura,Basavana Bagewadi,14.07.2022,8,3.500,
+20,30,Vijayapura,Basavana Bagewadi,06.01.2023,14,7.500,change of work 01.08.2024
+20,30,Vijayapura,Indi,06.08.2022,6,5.000,
+20,30,Vijayapura,Babaleshwar,02.03.2023,30,10.000,order 750-1-1
+20,30,Vijayapura,Sindgi,11.07.2022,6,12.300,order 260-1-1
+20,30,Vijayapura,Chadchan & Tikota taluk,13.03.2023,4,2.000,taluk not seat
+20,30,Vijayapura,Muddebihal,07.01.2023,9,25.000,order 527-1-1; re-tendering 23.01.2024 and 01.02.2024
+21,30,Vijayapura,Muddebihal,03.03.2023,8,25.000,re-tendering 23.01.2024
+21,30,Vijayapura,Muddebihal (taluk),19.09.2022,4,13.660,
+21,31,Yadgir,Shahapur,06.07.2022,8,7.000,

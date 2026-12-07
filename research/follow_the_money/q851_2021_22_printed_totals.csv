@@ -1,0 +1,64 @@
+﻿table,dist_no,district,works,amount_cr,page
+P2,1,Bagalkot,112,54.00,23
+P2,2,Bengaluru Rural,108,15.00,23
+P2,3,Bengaluru Urban,128,90.00,23
+P2,4,Belagavi,264,148.65,24
+P2,4,Chamarajanagar,67,20.00,24
+P2,5,Chikkamagaluru,262,66.20,24
+P2,6,Chitradurga,334,51.55,24
+P2,7,Dakshina Kannada,440,65.00,25
+P2,8,Davanagere,520,118.41,25
+P2,9,Dharwad,58,13.00,25
+P2,10,Gadag,38,60.90,26
+P2,11,Hassan,5,8.25,26
+P2,12,Haveri,62,25.00,26
+P2,13,Kalaburagi,77,80.40,26
+P2,14,Kodagu,883,45.00,26
+P2,15,Koppal,18,14.00,26
+P2,16,Kolar,102,31.85,27
+P2,17,Mysuru,23,20.00,27
+P2,18,Shivamogga,381,122.00,27
+P2,19,Tumakuru,71,15.00,27
+P2,20,Udupi,357,64.00,27
+P2,22,Uttara Kannada,635,130.20,28
+P2,23,Vijayanagara,22,23.00,28
+P2,24,Vijayapura,219,20.00,28
+P2,25,Yadgir,15,29.10,28
+P2,GRAND,GRAND TOTAL,5201,1330.505,28
+P1,1,Bagalkot,43,39.00,29
+P1,2,Belagavi,212,126.00,29
+P1,3,Bengaluru Rural,32,10.00,29
+P1,4,Bengaluru Urban,27,35.00,29
+P1,5,Vijayapura,48,30.00,30
+P1,6,Vijayanagara+Ballari,69,60.00,30
+P1,7,Bidar,89,45.00,30
+P1,8,Shivamogga,184,64.00,31
+P1,9,Mandya,192,25.00,31
+P1,10,Mysuru,152,35.00,31
+P1,11,Yadgir,25,30.00,31
+P1,12,Chikkaballapur,14,10.00,31
+P1,13,Chikkamagaluru,487,58.00,32
+P1,14,Chitradurga,329,55.00,32
+P1,15,Ramanagara,21,5.00,32
+P1,16,Raichur,53,40.00,32
+P1,17,Udupi,330,54.00,33
+P1,18,Uttara Kannada,484,69.995,33
+P1,19,Hassan,226,30.00,33
+P1,20,Haveri,66,47.00,33
+P1,21,Kalaburagi,57,72.00,34
+P1,22,Koppal,33,30.00,34
+P1,23,Kolar,121,25.00,34
+P1,24,Kodagu,422,20.00,34
+P1,25,Gadag,15,20.00,34
+P1,26,Tumakuru,241,41.00,34
+P1,27,Chamarajanagar,120,37.00,35
+P1,28,Davanagere,122,55.00,35
+P1,29,Dakshina Kannada,770,95.00,35
+P1,30,Dharwad,175,51.00,36
+P1,SUB_MLA,MLA districts subtotal (ಒಟ್ಟು ಮೊತ್ತ),5159,1314.00,36
+P1,MLC,MLC section total,311,30.00,36
+P1,CUM1,running total after MLC,5470,1344.00,36
+P1,CUM2,running total after ADD1,5473,1357.35,36
+P1,CUM3,running total after ADD2-3,5536,1382.35,36
+P1,CUM4,running total after ADD4,5570,1407.35,36
+P1,GRAND,GRAND TOTAL (after ADD5-6),5594,1421.565,36
