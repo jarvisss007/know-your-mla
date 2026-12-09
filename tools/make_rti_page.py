@@ -359,6 +359,9 @@ KN = {
 from rti_letters_more import MORE, MORE_KN  # letters 12-25 (land, co-operatives, sanctions, power purchases, cane bills, quarry leases, CA sites, liquor licences)
 LETTERS += MORE
 KN.update(MORE_KN)
+from rti_letters_audit import AUDIT, AUDIT_KN  # letters 26-40 (land committees, stalled corruption cases, legislators' declarations, local funds, audit follow-up)
+LETTERS += AUDIT
+KN.update(AUDIT_KN)
 for _l in LETTERS:
     _k = KN[_l["id"]]
     _l.update({"title_kn": _k["title"], "to_kn": _k["to"], "why_kn": _k["why"], "body_kn": _k["body"]})
@@ -525,7 +528,10 @@ page = f"""<!doctype html>
 {''.join(cards[:11])}
 <h2 id="more-letters"{K("ಇನ್ನಷ್ಟು ಪತ್ರಗಳು: ಭೂಮಿ, ಸಹಕಾರ ಸಾಲ, ತಡೆಹಿಡಿದ ಮಂಜೂರಾತಿಗಳು")}>More letters: land, co-operative loans, stalled sanctions</h2>
 <p class="note"{K("12ರಿಂದ 25ರವರೆಗಿನ ಪತ್ರಗಳು 2026ರ ದಾಳಿಗಳನ್ನು ಮೀರಿ ಹೋಗುತ್ತವೆ. ಸರ್ಕಾರದ ವಿವೇಚನೆಯಲ್ಲಿ ನಿವೇಶನ ಮತ್ತು ನಾಗರಿಕ ಸೌಲಭ್ಯ ಭೂಮಿ ಪಡೆದವರು ಯಾರು, ಸಹಕಾರ ಸಂಸ್ಥೆಗಳು ತಮ್ಮದೇ ನಿರ್ದೇಶಕರಿಗೆ ಎಷ್ಟು ಸಾಲ ನೀಡುತ್ತವೆ, ಅಭಿಯೋಜನೆಯ ಮಂಜೂರಾತಿ ಕೋರಿಕೆಗಳು ಮತ್ತು ಲೋಕಾಯುಕ್ತ ವರದಿಗಳು ವರ್ಷಗಟ್ಟಲೆ ಏಕೆ ಬಾಕಿ ಉಳಿಯುತ್ತವೆ: ಈ ಪ್ರಶ್ನೆಗಳ ಹಿಂದಿನ ದಾಖಲೆಗಳನ್ನು ಅವು ಕೇಳುತ್ತವೆ. ಅವು ಯಾರನ್ನೂ ಹೆಸರಿಸುವುದಿಲ್ಲ; ಎಲ್ಲರನ್ನೂ ಒಳಗೊಳ್ಳುವ ರಿಜಿಸ್ಟರ್‌ಗಳನ್ನು ಕೇಳುತ್ತವೆ. [ಚೌಕ ಆವರಣ]ಗಳಲ್ಲಿನ ಭಾಗಗಳನ್ನು ನೀವೇ ತುಂಬಿ.")}>Letters 12 to 25 go beyond the 2026 raids. They ask for the records behind questions our research keeps reaching: who got sites and civic-amenity land at the Government's discretion, what co-operatives lend to their own directors, who sells power to the state, which sugar mills paid farmers, who holds quarry leases and liquor licences, and why requests to prosecute and Lokayukta findings sit for years. They name no one; they ask for registers that cover everyone. Fill in the parts in [square brackets] yourself.</p>
-{''.join(cards[11:])}
+{''.join(cards[11:25])}
+<h2 id="new-letters"{K("ಹೊಸ ಪತ್ರಗಳು: ಭೂ ಸಮಿತಿಗಳು, ನಿಂತ ಪ್ರಕರಣಗಳು, ಶಾಸಕರ ಸ್ವಂತ ಘೋಷಣೆಗಳು")}>New letters: land committees, stalled cases, legislators' own declarations</h2>
+<p class="note"{K("26ರಿಂದ 40ರವರೆಗಿನ ಪತ್ರಗಳು ಸರ್ಕಾರವೇ ವಿಧಾನ ಪರಿಷತ್ತಿಗೆ ನೀಡಿದ ಲಿಖಿತ ಉತ್ತರಗಳು ಮತ್ತು ಮಹಾಲೇಖಪಾಲರ ವರದಿಗಳಿಂದ ಹುಟ್ಟಿವೆ. ಆ ದಾಖಲೆಗಳು ಒಟ್ಟು ಸಂಖ್ಯೆಗಳನ್ನು ನೀಡುತ್ತವೆ; ಅವುಗಳ ಹಿಂದಿನ ತಾಲ್ಲೂಕುವಾರು, ಇಲಾಖೆವಾರು ಮತ್ತು ಪ್ರಕರಣವಾರು ದಾಖಲೆಗಳನ್ನು ಈ ಪತ್ರಗಳು ಕೇಳುತ್ತವೆ. ಅವು ಯಾರನ್ನೂ ಹೆಸರಿಸುವುದಿಲ್ಲ ಮತ್ತು ಯಾರ ಮೇಲೂ ಆರೋಪ ಮಾಡುವುದಿಲ್ಲ. [ಚೌಕ ಆವರಣ]ಗಳಲ್ಲಿನ ಭಾಗಗಳನ್ನು ನೀವೇ ತುಂಬಿ.")}>Letters 26 to 40 come from the Government's own written replies to the Legislative Council and from the national auditor's reports. Those documents give totals; these letters ask for the taluk, department and case records behind them. They name no one and accuse no one. Fill in the parts in [square brackets] yourself.</p>
+{''.join(cards[25:])}
 
 <h2{K("ಸಲ್ಲಿಸುವುದು ಹೇಗೆ")}>How to file</h2>
 <ol class="steps">
