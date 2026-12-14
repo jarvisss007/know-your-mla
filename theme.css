@@ -1,0 +1,65 @@
+/* Gandaberunda shared look: one header, one page top, one footer on every page.
+   Loaded after each page's own styles. site.js builds the header, page top and footer. */
+html, body { overflow-x: clip }
+
+/* Header */
+.gbnav { position: sticky; top: 0; z-index: 30; background: #11141a; color: #eceef2; box-shadow: 0 1px 0 #2b313d; font: 600 14px/1.3 "Space Grotesk", "Noto Sans Kannada", system-ui, sans-serif }
+.gbnav-in { max-width: 1040px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; gap: 14px; position: relative }
+.gbbrand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-size: 18px; font-weight: 700; flex: none }
+.gbbrand svg { width: 36px; height: 36px; flex: none }
+.gblinks { display: flex; gap: 2px; flex: 1; flex-wrap: wrap }
+.gblinks a { color: #eceef2; text-decoration: none; padding: 8px 10px; border-radius: 8px; white-space: nowrap }
+.gblinks a:hover { background: #222836 }
+.gblinks a.cur { box-shadow: inset 0 -3px 0 #f2b705; color: #f5c93a }
+.gbmenu { display: none; font: inherit; color: #eceef2; background: none; border: 1px solid #3a4150; border-radius: 999px; padding: 6px 14px; cursor: pointer; margin-left: auto }
+.gbtools { display: flex; align-items: center; margin-left: auto; flex: none }
+.gbnav .lang, .gbnav #lang { float: none; margin: 0 }
+.gbnav div.lang { display: flex; border: 1px solid #3a4150; border-radius: 999px; overflow: hidden; background: none }
+.gbnav div.lang button, .gbnav button.lang, .gbnav button#lang { font: 600 13px/1.2 "Noto Sans Kannada", system-ui, sans-serif; background: transparent; color: #eceef2; border: 0; padding: 7px 12px; cursor: pointer; border-radius: 0 }
+.gbnav button.lang, .gbnav button#lang { border: 1px solid #3a4150; border-radius: 999px }
+.gbnav div.lang button[aria-pressed=true], .gbnav div.lang button.on, .gbnav div.lang button.active { background: #f5c93a; color: #11141a }
+@media (max-width: 1060px) {
+  .gbmenu { display: inline-block; order: 2 } .gbtools { order: 3; margin-left: 0 }
+  .gblinks { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; background: #11141a; border-top: 1px solid #2b313d; padding: 8px 16px 20px; box-shadow: 0 16px 32px rgba(0,0,0,.4) }
+  .gbnav.open .gblinks { display: flex }
+  .gblinks a { font-size: 17px; padding: 12px 4px; border-bottom: 1px solid #222836; border-radius: 0 }
+  .gblinks a.cur { box-shadow: inset 3px 0 0 #f2b705; padding-left: 12px }
+}
+
+@media (max-width: 480px) {
+  .gbnav-in { gap: 8px; padding: 8px 12px } .gbbrand { font-size: 15px; gap: 7px } .gbbrand svg { width: 28px; height: 28px }
+  .gbmenu { padding: 6px 10px; font-size: 13px } .gbnav div.lang button, .gbnav button.lang, .gbnav button#lang { padding: 6px 8px; font-size: 12px }
+  .gbhero { padding-top: 28px; padding-bottom: 24px }
+}
+
+/* Page top: full-width dark band holding the page's own title and intro */
+.gbhero { --fg: #eceef2; --muted: #b6bdca; --line: #2b313d; --surface: #1a1e27; --chip: #222836; --red: #ef5261; --accent: #f5c93a;
+  margin: 0 calc(50% - 50vw) 28px; padding: 40px calc(50vw - 50%) 30px; color: #eceef2; border-bottom: 1px solid #2b313d;
+  background: radial-gradient(1200px 420px at 15% -10%, #2a2412 0%, transparent 60%), radial-gradient(900px 380px at 95% 0%, #33161b 0%, transparent 55%), #11141a }
+.gbhero h1 { font-size: clamp(32px, 6.5vw, 54px); line-height: 1.06; letter-spacing: -.01em; margin: 0 0 14px; color: #fff; text-wrap: balance }
+.gbhero h1 em { font-style: normal; color: #f5c93a }
+.gbhero .lede, .gbhero p { color: #b6bdca; font-size: clamp(16px, 2.1vw, 18.5px); max-width: 66ch; margin: 0 }
+.gbhero .kick, .gbhero .eyebrow { color: #f5c93a; font-weight: 700; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 10px; display: block }
+.gbhero .top { margin: 0 0 12px }
+.gbhero a { color: #f5c93a }
+.gbhero .home, p.home, body > .bar, .gbhid { display: none !important }
+.gb-top-flush { padding-top: 0 !important; margin-top: 0 !important }
+
+/* Section headings: the yellow-to-red marker used on the home page */
+.gbh2 { position: relative; padding-left: 14px }
+.gbh2::before { content: ""; position: absolute; left: 0; top: .18em; bottom: .18em; width: 5px; border-radius: 3px; background: linear-gradient(#f2b705, #c21f30) }
+
+/* Footer */
+.gbfoot, .wrap > .sitefoot { --fg: #eceef2; --muted: #9aa3b2; --line: #2b313d; --accent: #f5c93a; background: #11141a; color: #eceef2; border-top: 4px solid #f2b705 }
+.gbfoot { margin-top: 56px; font: 14px/1.5 system-ui, "Noto Sans Kannada", sans-serif }
+.gbfoot-in { max-width: 1040px; margin: 0 auto; padding: 30px 16px 40px }
+.gbfoot .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 20px }
+.gbfoot h4 { margin: 0 0 8px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #9aa3b2 }
+.gbfoot a { display: block; color: #eceef2; text-decoration: none; padding: 3px 0 }
+.gbfoot a:hover { color: #f5c93a }
+.gbfoot .note { color: #9aa3b2; font-size: 13px; margin: 24px 0 0; max-width: 72ch }
+.wrap > .sitefoot { margin: 56px calc(50% - 50vw) -48px; padding: 30px calc(50vw - 50%) 44px }
+.wrap > .sitefoot .fcols a { color: #eceef2 } .wrap > .sitefoot .fcols a:hover { color: #f5c93a }
+.wrap > .sitefoot .fnote { color: #9aa3b2 } .wrap > .sitefoot .fnote a { color: #f5c93a }
+
+@media print { .gbnav, .gbfoot { display: none } .gbhero { background: none; color: #000; margin: 0 0 16px; padding: 0; border: 0 } .gbhero h1 { color: #000 } .gbhero .lede, .gbhero p { color: #333 } }
