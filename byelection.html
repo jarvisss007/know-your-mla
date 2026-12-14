@@ -336,10 +336,10 @@ function tipFor(box) {
 }
 // horizontal bars, label above each bar so long names never collide with values
 function bars(id, rows, opt = {}) {
-  const box = document.getElementById(id), W = 720, rh = 46, pad = 6, max = opt.max || Math.max(...rows.map(r => r.v)) * 1.12;
+  const box = document.getElementById(id), W = Math.max(320, Math.min(720, box.clientWidth || 720)), rh = 46, pad = 6, max = opt.max || Math.max(...rows.map(r => r.v)) * 1.12;
   const svg = el('svg', { viewBox: `0 0 ${W} ${rows.length * rh + pad}`, role: 'img', 'aria-label': opt.label || '' }), tip = tipFor(box);
   rows.forEach((r, i) => {
-    const y = i * rh + pad, w = Math.max(r.v / max * (W - 90), 0), g = el('g', { class: 'row', tabindex: 0 });
+    const y = i * rh + pad, w = Math.max(r.v / max * (W - 175), 0), g = el('g', { class: 'row', tabindex: 0 });
     if (r.band) g.appendChild(el('rect', { x: 0, y: y - 3, width: W, height: rh - 2, rx: 6, fill: 'var(--band)' }));
     g.appendChild(el('text', { x: r.band ? 8 : 0, y: y + 13, class: 'm' }, r.l));
     if (r.v > 0) g.appendChild(el('rect', { class: 'bar', x: r.band ? 8 : 0, y: y + 20, width: w, height: 16, rx: 4, fill: r.hot ? 'var(--s1)' : 'var(--ctx)' }));
@@ -353,7 +353,7 @@ function bars(id, rows, opt = {}) {
   box.appendChild(svg);
 }
 function pairs(id, rows) {
-  const box = document.getElementById(id), W = 720, rh = 66, max = 44, svg = el('svg', { viewBox: `0 0 ${W} ${rows.length * rh}`, role: 'img', 'aria-label': 'Sanctioned against released, rural roads, 2024-25' }), tip = tipFor(box);
+  const box = document.getElementById(id), W = Math.max(320, Math.min(720, box.clientWidth || 720)), rh = 66, max = 44, svg = el('svg', { viewBox: `0 0 ${W} ${rows.length * rh}`, role: 'img', 'aria-label': 'Sanctioned against released, rural roads, 2024-25' }), tip = tipFor(box);
   rows.forEach((r, i) => {
     const y = i * rh, g = el('g', { class: 'row', tabindex: 0 }), sc = v => v / max * (W - 110);
     g.appendChild(el('text', { x: 0, y: y + 14, class: 'm' }, r.l));
