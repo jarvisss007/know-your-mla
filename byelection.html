@@ -53,7 +53,7 @@ a { color: var(--red) }
 .says > div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px }
 .says > div:first-child { border-top: 4px solid var(--ok) } .says > div:last-child { border-top: 4px solid var(--amber) }
 .says ul { margin: 8px 0 0; padding-left: 18px; font-size: 15px } .says li { margin: 4px 0 }
-nav.toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin: 30px -16px 0; padding: 8px 16px; display: flex; gap: 6px; overflow-x: auto; white-space: nowrap }
+nav.toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin: 30px -16px 0; padding: 8px 16px; display: flex; gap: 6px; overflow-x: auto; white-space: nowrap; scrollbar-width: none }
 nav.toc a { font-size: 13.5px; font-weight: 600; text-decoration: none; color: var(--muted); padding: 5px 10px; border-radius: 999px; background: var(--chip) }
 nav.toc a:hover { color: var(--fg) }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 14px 0 }
@@ -121,7 +121,7 @@ footer { margin-top: 48px; color: var(--muted); font-size: 14px }
 
 <p class="eyebrow" data-kn="ಹಣದ ಜಾಡು · ಉಪಚುನಾವಣೆ 2024">Follow the money · By-elections 2024</p>
 <h1 data-kn="ಮೂರು ಕ್ಷೇತ್ರ, ಒಂದು ಉಪಚುನಾವಣೆ, ರೂ 375 ಕೋಟಿ">Three seats, one by-election, Rs 375 crore</h1>
-<p class="lede" data-kn="ಚನ್ನಪಟ್ಟಣ, ಶಿಗ್ಗಾಂವಿ ಮತ್ತು ಸಂಡೂರು 2024ರ ನವೆಂಬರ್ 13ರಂದು ಉಪಚುನಾವಣೆ ಕಂಡವು. ಅದಕ್ಕೂ ಮುಂಚಿನ ತಿಂಗಳುಗಳಲ್ಲಿ ಈ ಕ್ಷೇತ್ರಗಳಿಗೆ ಸಿಕ್ಕ ವಿಶೇಷ ಅನುದಾನದ ಬಗ್ಗೆ ಸರ್ಕಾರವೇ ವಿಧಾನಸಭೆಯಲ್ಲಿ ನೀಡಿದ ಉತ್ತರಗಳು ಏನು ಹೇಳುತ್ತವೆ ಎಂಬುದು ಇಲ್ಲಿದೆ.">Channapatna, Shiggaon and Sandur voted in by-elections on 13 November 2024. In the months before, they were sanctioned special grants four to six times the usual size. This page sets out what the government's own answers in the Assembly show: how much, when, how much was actually paid, and what nobody has yet been told.</p>
+<p class="lede" data-kn="ಚನ್ನಪಟ್ಟಣ, ಶಿಗ್ಗಾಂವಿ ಮತ್ತು ಸಂಡೂರು 2024ರ ನವೆಂಬರ್ 13ರಂದು ಉಪಚುನಾವಣೆ ಕಂಡವು. ಅದಕ್ಕೂ ಮುಂಚಿನ ತಿಂಗಳುಗಳಲ್ಲಿ ಈ ಕ್ಷೇತ್ರಗಳಿಗೆ ಸಾಮಾನ್ಯ ಮೊತ್ತದ ನಾಲ್ಕರಿಂದ ಆರು ಪಟ್ಟು ವಿಶೇಷ ಅನುದಾನ ಮಂಜೂರಾಯಿತು. ಸರ್ಕಾರವೇ ವಿಧಾನಸಭೆಯಲ್ಲಿ ನೀಡಿದ ಉತ್ತರಗಳು ಏನು ತೋರಿಸುತ್ತವೆ ಎಂಬುದು ಇಲ್ಲಿದೆ: ಎಷ್ಟು, ಯಾವಾಗ, ನಿಜವಾಗಿ ಎಷ್ಟು ಪಾವತಿಯಾಯಿತು, ಮತ್ತು ಇನ್ನೂ ಯಾರಿಗೂ ತಿಳಿಸದಿರುವುದು ಏನು.">Channapatna, Shiggaon and Sandur voted in by-elections on 13 November 2024. In the months before, they were sanctioned special grants four to six times the usual size. This page sets out what the government's own answers in the Assembly show: how much, when, how much was actually paid, and what nobody has yet been told.</p>
 
 <div class="keyfig">
   <div><b>Rs 150 / 125 / 100 cr</b><span>Chief Minister's special grant to Channapatna, Sandur and Shiggaon over two years. Most seats on the same list got Rs 25 crore.</span><cite>Assembly question 1119, 11 Mar 2025</cite></div>
@@ -265,7 +265,290 @@ footer { margin-top: 48px; color: var(--muted); font-size: 14px }
 </footer>
 </div>
 
+<script>const KN = {
+"← Gandaberunda": "← ಗಂಡಭೇರುಂಡ",
+"Held draft, not published. This page goes live only after the Chief Minister's office and the Finance Department have been asked for comment and the reply window has passed.": "ತಡೆಹಿಡಿದ ಕರಡು, ಇನ್ನೂ ಪ್ರಕಟವಾಗಿಲ್ಲ. ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಚೇರಿ ಮತ್ತು ಆರ್ಥಿಕ ಇಲಾಖೆಯ ಪ್ರತಿಕ್ರಿಯೆ ಕೇಳಿ, ಉತ್ತರಕ್ಕೆ ನೀಡಿದ ಅವಧಿ ಮುಗಿದ ನಂತರವೇ ಈ ಪುಟ ಪ್ರಕಟವಾಗುತ್ತದೆ.",
+"Rs 150 / 125 / 100 cr": "ರೂ 150 / 125 / 100 ಕೋಟಿ",
+"Chief Minister's special grant to Channapatna, Sandur and Shiggaon over two years. Most seats on the same list got Rs 25 crore.": "ಎರಡು ವರ್ಷಗಳಲ್ಲಿ ಚನ್ನಪಟ್ಟಣ, ಸಂಡೂರು ಮತ್ತು ಶಿಗ್ಗಾಂವಿಗೆ ಮುಖ್ಯಮಂತ್ರಿಗಳ ವಿಶೇಷ ಅನುದಾನ. ಅದೇ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಹೆಚ್ಚಿನ ಕ್ಷೇತ್ರಗಳಿಗೆ ಸಿಕ್ಕಿದ್ದು ರೂ 25 ಕೋಟಿ.",
+"Assembly question 1119, 11 Mar 2025": "ವಿಧಾನಸಭೆ ಪ್ರಶ್ನೆ 1119, 11 ಮಾರ್ಚ್ 2025",
+"Rs 10 cr": "ರೂ 10 ಕೋಟಿ",
+"what an ordinary rural seat was given under the same answer series in 2024-25: an equal share of a rain-relief programme.": "ಅದೇ ಸರಣಿಯ ಉತ್ತರದ ಪ್ರಕಾರ 2024-25ರಲ್ಲಿ ಒಂದು ಸಾಮಾನ್ಯ ಗ್ರಾಮೀಣ ಕ್ಷೇತ್ರಕ್ಕೆ ಸಿಕ್ಕ ಮೊತ್ತ: ಮಳೆ ಹಾನಿ ಪರಿಹಾರ ಕಾರ್ಯಕ್ರಮದ ಸಮಾನ ಪಾಲು.",
+"Question 1502, 8 Dec 2026": "ಪ್ರಶ್ನೆ 1502, 8 ಡಿಸೆಂಬರ್ 2026",
+"orders for these seats found with a date inside the election-code period, 15 October to 13 November 2024.": "ಚುನಾವಣಾ ನೀತಿ ಸಂಹಿತೆಯ ಅವಧಿಯೊಳಗಿನ (15 ಅಕ್ಟೋಬರ್‌ನಿಂದ 13 ನವೆಂಬರ್ 2024) ದಿನಾಂಕವಿರುವ, ಈ ಕ್ಷೇತ್ರಗಳ ಆದೇಶಗಳು ಸಿಕ್ಕಿದ್ದು.",
+"All dated orders read so far": "ಇದುವರೆಗೆ ಓದಿದ ದಿನಾಂಕವಿರುವ ಎಲ್ಲ ಆದೇಶಗಳು",
+"Rs 1.28 cr": "ರೂ 1.28 ಕೋಟಿ",
+"released to Channapatna for rural roads in 2024-25, against Rs 39.80 crore of special road sanctions that year.": "2024-25ರಲ್ಲಿ ಚನ್ನಪಟ್ಟಣಕ್ಕೆ ಗ್ರಾಮೀಣ ರಸ್ತೆಗಳಿಗಾಗಿ ಬಿಡುಗಡೆಯಾದ ಹಣ. ಆ ವರ್ಷ ವಿಶೇಷ ರಸ್ತೆ ಮಂಜೂರಾತಿ ರೂ 39.80 ಕೋಟಿ.",
+"Questions 2844 and 1009": "ಪ್ರಶ್ನೆ 2844 ಮತ್ತು 1009",
+"The three seats got unusually large special sanctions in the year of their by-elections.": "ಉಪಚುನಾವಣೆ ನಡೆದ ವರ್ಷದಲ್ಲಿ ಈ ಮೂರು ಕ್ಷೇತ್ರಗಳಿಗೆ ಅಸಾಮಾನ್ಯವಾಗಿ ದೊಡ್ಡ ವಿಶೇಷ ಮಂಜೂರಾತಿಗಳು ಸಿಕ್ಕವು.",
+"Every dated order found is from May to October 2024, before the election code took effect.": "ಸಿಕ್ಕಿರುವ ದಿನಾಂಕವಿರುವ ಪ್ರತಿ ಆದೇಶವೂ 2024ರ ಮೇ ತಿಂಗಳಿಂದ ಅಕ್ಟೋಬರ್ ಒಳಗಿನದು, ಅಂದರೆ ನೀತಿ ಸಂಹಿತೆ ಜಾರಿಗೆ ಬರುವ ಮೊದಲಿನದು.",
+"Very little of the money was paid out that financial year.": "ಆ ಆರ್ಥಿಕ ವರ್ಷದಲ್ಲಿ ಹಣದ ಬಹಳ ಸಣ್ಣ ಭಾಗ ಮಾತ್ರ ಪಾವತಿಯಾಯಿತು.",
+"An earlier government did much the same for its own by-election seats in 2019.": "2019ರಲ್ಲಿ ಹಿಂದಿನ ಸರ್ಕಾರವೂ ತನ್ನ ಉಪಚುನಾವಣಾ ಕ್ಷೇತ್ರಗಳಿಗೆ ಬಹುತೇಕ ಇದನ್ನೇ ಮಾಡಿತ್ತು.",
+"It does not say any rule was broken. Sanctioning grants before the code takes effect is lawful.": "ಯಾವುದೇ ನಿಯಮ ಉಲ್ಲಂಘನೆಯಾಗಿದೆ ಎಂದು ಈ ಪುಟ ಹೇಳುವುದಿಲ್ಲ. ನೀತಿ ಸಂಹಿತೆ ಜಾರಿಗೆ ಬರುವ ಮೊದಲು ಅನುದಾನ ಮಂಜೂರು ಮಾಡುವುದು ಕಾನೂನುಬದ್ಧ.",
+"It does not say any grant bought a vote. No record seen links a grant to voters.": "ಯಾವುದೇ ಅನುದಾನ ಮತ ಖರೀದಿಸಿತು ಎಂದು ಹೇಳುವುದಿಲ್ಲ. ನಾವು ನೋಡಿದ ಯಾವ ದಾಖಲೆಯೂ ಅನುದಾನವನ್ನು ಮತದಾರರೊಂದಿಗೆ ಜೋಡಿಸುವುದಿಲ್ಲ.",
+"It does not single out one party. The pattern appears under two governments.": "ಒಂದು ಪಕ್ಷವನ್ನು ಮಾತ್ರ ಗುರಿ ಮಾಡುವುದಿಲ್ಲ. ಇದೇ ಮಾದರಿ ಎರಡು ಸರ್ಕಾರಗಳ ಅವಧಿಯಲ್ಲಿ ಕಾಣುತ್ತದೆ.",
+"It is not complete. Most of this money still has no published order date or works list.": "ಇದು ಪೂರ್ಣ ಚಿತ್ರವಲ್ಲ. ಈ ಹಣದ ಹೆಚ್ಚಿನ ಭಾಗಕ್ಕೆ ಆದೇಶದ ದಿನಾಂಕ ಅಥವಾ ಕಾಮಗಾರಿಗಳ ಪಟ್ಟಿ ಇನ್ನೂ ಪ್ರಕಟವಾಗಿಲ್ಲ.",
+"The size": "ಗಾತ್ರ",
+"The calendar": "ಕಾಲಾನುಕ್ರಮ",
+"Seat files": "ಕ್ಷೇತ್ರವಾರು",
+"Sanctioned vs paid": "ಮಂಜೂರು ಮತ್ತು ಪಾವತಿ",
+"After the vote": "ಮತದಾನದ ನಂತರ",
+"Not one party": "ಒಂದು ಪಕ್ಷವಲ್ಲ",
+"The reply": "ಉತ್ತರ",
+"Still unknown": "ಇನ್ನೂ ಗೊತ್ತಿಲ್ಲದ್ದು",
+"Check it yourself": "ನೀವೇ ಪರಿಶೀಲಿಸಿ",
+"1 · The size": "1 · ಗಾತ್ರ",
+"The Finance Department gave the Assembly a list of works sanctioned from the Chief Minister's special grant \"in the last two years\" for 143 seats. Almost every row reads Rs 25 crore. Three rows do not.": "\"ಕಳೆದ ಎರಡು ವರ್ಷಗಳಲ್ಲಿ\" ಮುಖ್ಯಮಂತ್ರಿಗಳ ವಿಶೇಷ ಅನುದಾನದಿಂದ 143 ಕ್ಷೇತ್ರಗಳಿಗೆ ಮಂಜೂರಾದ ಕಾಮಗಾರಿಗಳ ಪಟ್ಟಿಯನ್ನು ಆರ್ಥಿಕ ಇಲಾಖೆ ವಿಧಾನಸಭೆಗೆ ನೀಡಿತು. ಬಹುತೇಕ ಪ್ರತಿ ಸಾಲಿನಲ್ಲೂ ರೂ 25 ಕೋಟಿ ಇದೆ. ಮೂರು ಸಾಲುಗಳಲ್ಲಿ ಇಲ್ಲ.",
+"<i style=\"background:var(--s1)\"><\/i>By-election seat": "<i style=\"background:var(--s1)\"><\/i>ಉಪಚುನಾವಣಾ ಕ್ಷೇತ್ರ",
+"<i style=\"background:var(--ctx)\"><\/i>Other seats, for scale": "<i style=\"background:var(--ctx)\"><\/i>ಹೋಲಿಕೆಗಾಗಿ ಇತರ ಕ್ಷೇತ್ರಗಳು",
+"Rs crore. Two-year totals: Assembly unstarred question 1119 (11.03.2025), pp. 4-7; the same list is in question 515 (12.08.2025). Kollegal by year: question 1502 (08.12.2026), p. 1. The 2023-24 list (question 1448, annexure 1) shows Sandur at Rs 25 crore and does not list Channapatna or Shiggaon, so nearly all of the three seats' money belongs to 2024-25.": "ರೂ ಕೋಟಿಗಳಲ್ಲಿ. ಎರಡು ವರ್ಷಗಳ ಒಟ್ಟು ಮೊತ್ತ: ವಿಧಾನಸಭೆಯ ಚುಕ್ಕೆ ಗುರುತಿಲ್ಲದ ಪ್ರಶ್ನೆ 1119 (11.03.2025), ಪುಟ 4-7; ಇದೇ ಪಟ್ಟಿ ಪ್ರಶ್ನೆ 515 (12.08.2025)ರಲ್ಲೂ ಇದೆ. ಕೊಳ್ಳೇಗಾಲದ ವರ್ಷವಾರು ವಿವರ: ಪ್ರಶ್ನೆ 1502 (08.12.2026), ಪುಟ 1. 2023-24ರ ಪಟ್ಟಿಯಲ್ಲಿ (ಪ್ರಶ್ನೆ 1448, ಅನುಬಂಧ 1) ಸಂಡೂರಿಗೆ ರೂ 25 ಕೋಟಿ ಇದೆ; ಚನ್ನಪಟ್ಟಣ ಮತ್ತು ಶಿಗ್ಗಾಂವಿ ಆ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ. ಹಾಗಾಗಿ ಮೂರು ಕ್ಷೇತ್ರಗಳ ಬಹುತೇಕ ಹಣ 2024-25ಕ್ಕೆ ಸೇರಿದ್ದು.",
+"For scale: in 2024-25 the government shared Rs 1,890 crore of rain-relief road money equally among 189 rural seats, Rs 10 crore each (order quoted in question 1502, p. 3). Each of the three by-election seats was sanctioned ten or more times that in the same year.": "ಹೋಲಿಕೆಗೆ: 2024-25ರಲ್ಲಿ ಸರ್ಕಾರ ಮಳೆ ಹಾನಿ ಪರಿಹಾರದ ರೂ 1,890 ಕೋಟಿ ರಸ್ತೆ ಹಣವನ್ನು 189 ಗ್ರಾಮೀಣ ಕ್ಷೇತ್ರಗಳಿಗೆ ಸಮಾನವಾಗಿ, ತಲಾ ರೂ 10 ಕೋಟಿಯಂತೆ ಹಂಚಿತು (ಪ್ರಶ್ನೆ 1502, ಪುಟ 3ರಲ್ಲಿ ಉಲ್ಲೇಖಿಸಿದ ಆದೇಶ). ಅದೇ ವರ್ಷ ಮೂರು ಉಪಚುನಾವಣಾ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಪ್ರತಿಯೊಂದಕ್ಕೂ ಅದರ ಹತ್ತು ಪಟ್ಟು ಅಥವಾ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚು ಮಂಜೂರಾಯಿತು.",
+"2 · The calendar": "2 · ಕಾಲಾನುಕ್ರಮ",
+"Every dated order and every dated public announcement we could find, in order. Entries tagged Record come from government documents. Entries tagged Reported claim are things a minister or politician was reported to have said; they are claims, not records.": "ನಮಗೆ ಸಿಕ್ಕ ದಿನಾಂಕವಿರುವ ಪ್ರತಿ ಆದೇಶ ಮತ್ತು ಪ್ರತಿ ಸಾರ್ವಜನಿಕ ಘೋಷಣೆ, ಕ್ರಮವಾಗಿ. \"ದಾಖಲೆ\" ಎಂಬ ಗುರುತಿನ ನಮೂದುಗಳು ಸರ್ಕಾರಿ ದಾಖಲೆಗಳಿಂದ ಬಂದವು. \"ವರದಿಯಾದ ಹೇಳಿಕೆ\" ಎಂಬ ಗುರುತಿನ ನಮೂದುಗಳು ಸಚಿವರು ಅಥವಾ ರಾಜಕಾರಣಿಗಳು ಹೇಳಿದರೆಂದು ವರದಿಯಾದ ಮಾತುಗಳು; ಅವು ಹೇಳಿಕೆಗಳು, ದಾಖಲೆಗಳಲ್ಲ.",
+"Everything": "ಎಲ್ಲವೂ",
+"Channapatna": "ಚನ್ನಪಟ್ಟಣ",
+"Shiggaon": "ಶಿಗ್ಗಾಂವಿ",
+"Sandur": "ಸಂಡೂರು",
+"Records only": "ದಾಖಲೆಗಳು ಮಾತ್ರ",
+"One table shows the pattern most clearly": "ಒಂದು ಕೋಷ್ಟಕ ಈ ಮಾದರಿಯನ್ನು ಅತ್ಯಂತ ಸ್ಪಷ್ಟವಾಗಿ ತೋರಿಸುತ್ತದೆ",
+"In Channapatna, the district administration published a table of special-grant works. Only the irrigation corporation's section prints a work-order date for each work. Counted by date, the orders stop on the day the by-elections were announced and start again the day after the results.": "ಚನ್ನಪಟ್ಟಣದಲ್ಲಿ ಜಿಲ್ಲಾಡಳಿತ ವಿಶೇಷ ಅನುದಾನದ ಕಾಮಗಾರಿಗಳ ಕೋಷ್ಟಕವನ್ನು ಪ್ರಕಟಿಸಿತು. ಅದರಲ್ಲಿ ನೀರಾವರಿ ನಿಗಮದ ವಿಭಾಗ ಮಾತ್ರ ಪ್ರತಿ ಕಾಮಗಾರಿಯ ಕಾರ್ಯಾದೇಶದ ದಿನಾಂಕವನ್ನು ಮುದ್ರಿಸಿದೆ. ದಿನಾಂಕವಾರು ಎಣಿಸಿದರೆ, ಉಪಚುನಾವಣೆ ಘೋಷಣೆಯಾದ ದಿನ ಕಾರ್ಯಾದೇಶಗಳು ನಿಲ್ಲುತ್ತವೆ ಮತ್ತು ಫಲಿತಾಂಶದ ಮರುದಿನ ಮತ್ತೆ ಆರಂಭವಾಗುತ್ತವೆ.",
+"Rs crore of work orders by date, Channapatna, irrigation corporation section. 47 dated rows; another 61 rows (Rs 60.98 crore) carry no date and are not shown. One earlier order (Rs 42.80 crore, 5 March 2024, a lift-irrigation scheme) predates the vacancy and is left out. Source: Bengaluru South district website, \"Special Grants for Channapatna\" table, position as on 29 April 2025, pp. 26-34. Issuing work orders before the code and pausing during it is what the rules require.": "ದಿನಾಂಕವಾರು ಕಾರ್ಯಾದೇಶಗಳು, ರೂ ಕೋಟಿಗಳಲ್ಲಿ; ಚನ್ನಪಟ್ಟಣ, ನೀರಾವರಿ ನಿಗಮದ ವಿಭಾಗ. ದಿನಾಂಕವಿರುವ ಸಾಲುಗಳು 47; ಇನ್ನೂ 61 ಸಾಲುಗಳಲ್ಲಿ (ರೂ 60.98 ಕೋಟಿ) ದಿನಾಂಕವಿಲ್ಲ, ಅವನ್ನು ಇಲ್ಲಿ ತೋರಿಸಿಲ್ಲ. ಒಂದು ಹಿಂದಿನ ಆದೇಶ (ರೂ 42.80 ಕೋಟಿ, 5 ಮಾರ್ಚ್ 2024, ಏತ ನೀರಾವರಿ ಯೋಜನೆ) ಕ್ಷೇತ್ರ ತೆರವಾಗುವ ಮೊದಲಿನದು; ಅದನ್ನು ಕೈಬಿಡಲಾಗಿದೆ. ಮೂಲ: ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಜಿಲ್ಲಾ ಜಾಲತಾಣ, \"ಚನ್ನಪಟ್ಟಣಕ್ಕೆ ವಿಶೇಷ ಅನುದಾನ\" ಕೋಷ್ಟಕ, 29 ಏಪ್ರಿಲ್ 2025ರ ಸ್ಥಿತಿ, ಪುಟ 26-34. ನೀತಿ ಸಂಹಿತೆಗೆ ಮೊದಲು ಕಾರ್ಯಾದೇಶ ನೀಡುವುದು ಮತ್ತು ಸಂಹಿತೆಯ ಅವಧಿಯಲ್ಲಿ ನಿಲ್ಲಿಸುವುದು ನಿಯಮಗಳು ಹೇಳುವುದೇ ಆಗಿದೆ.",
+"3 · Seat files": "3 · ಕ್ಷೇತ್ರವಾರು",
+"4 · Sanctioned vs paid": "4 · ಮಂಜೂರು ಮತ್ತು ಪಾವತಿ",
+"A sanction order approves works. Contractors are paid only when the Finance Department releases cash. For rural roads, the two can be compared for 2024-25.": "ಮಂಜೂರಾತಿ ಆದೇಶ ಕಾಮಗಾರಿಗಳಿಗೆ ಒಪ್ಪಿಗೆ ನೀಡುತ್ತದೆ. ಆರ್ಥಿಕ ಇಲಾಖೆ ಹಣ ಬಿಡುಗಡೆ ಮಾಡಿದಾಗ ಮಾತ್ರ ಗುತ್ತಿಗೆದಾರರಿಗೆ ಪಾವತಿಯಾಗುತ್ತದೆ. ಗ್ರಾಮೀಣ ರಸ್ತೆಗಳ ವಿಷಯದಲ್ಲಿ 2024-25ಕ್ಕೆ ಇವೆರಡನ್ನೂ ಹೋಲಿಸಬಹುದು.",
+"<i style=\"background:var(--s1)\"><\/i>Special road sanctions, 2024-25": "<i style=\"background:var(--s1)\"><\/i>ವಿಶೇಷ ರಸ್ತೆ ಮಂಜೂರಾತಿ, 2024-25",
+"<i style=\"background:var(--s2)\"><\/i>Cash released under the rural-roads head, 2024-25": "<i style=\"background:var(--s2)\"><\/i>ಗ್ರಾಮೀಣ ರಸ್ತೆ ಲೆಕ್ಕ ಶೀರ್ಷಿಕೆಯಡಿ ಬಿಡುಗಡೆಯಾದ ಹಣ, 2024-25",
+"Rs crore. Sanctions: question 2844 (18.03.2026), p. 39. Releases: question 1009 (republished 01.04.2026), pp. 84-89. The release figures cover the whole rural-roads head, which is wider than the special works, so this is a rough guide and not an exact match. Hanur had no by-election; its release appears only in a combined Hanur/Kollegal row.": "ರೂ ಕೋಟಿಗಳಲ್ಲಿ. ಮಂಜೂರಾತಿ: ಪ್ರಶ್ನೆ 2844 (18.03.2026), ಪುಟ 39. ಬಿಡುಗಡೆ: ಪ್ರಶ್ನೆ 1009 (01.04.2026ರಂದು ಮರುಪ್ರಕಟ), ಪುಟ 84-89. ಬಿಡುಗಡೆಯ ಅಂಕಿಗಳು ಇಡೀ ಗ್ರಾಮೀಣ ರಸ್ತೆ ಲೆಕ್ಕ ಶೀರ್ಷಿಕೆಗೆ ಸೇರಿದವು; ಅದು ವಿಶೇಷ ಕಾಮಗಾರಿಗಳಿಗಿಂತ ವಿಶಾಲ. ಹಾಗಾಗಿ ಇದು ಸ್ಥೂಲ ಹೋಲಿಕೆ, ನಿಖರ ಹೊಂದಾಣಿಕೆಯಲ್ಲ. ಹನೂರಿನಲ್ಲಿ ಉಪಚುನಾವಣೆ ಇರಲಿಲ್ಲ; ಅದರ ಬಿಡುಗಡೆ ಹನೂರು/ಕೊಳ್ಳೇಗಾಲ ಸಂಯುಕ್ತ ಸಾಲಿನಲ್ಲಿ ಮಾತ್ರ ಇದೆ.",
+"Other departments, same year": "ಇತರ ಇಲಾಖೆಗಳು, ಅದೇ ವರ್ಷ",
+"Minor irrigation \"special grant\" 2024-25: the whole list is two seats, Sandur Rs 14.85 crore and Shiggaon Rs 10 crore. Released by March 2025: nil.": "ಸಣ್ಣ ನೀರಾವರಿ \"ವಿಶೇಷ ಅನುದಾನ\" 2024-25: ಇಡೀ ಪಟ್ಟಿಯಲ್ಲಿ ಎರಡೇ ಕ್ಷೇತ್ರ, ಸಂಡೂರು ರೂ 14.85 ಕೋಟಿ ಮತ್ತು ಶಿಗ್ಗಾಂವಿ ರೂ 10 ಕೋಟಿ. ಮಾರ್ಚ್ 2025ರವರೆಗೆ ಬಿಡುಗಡೆ: ಶೂನ್ಯ.",
+"Town \"SFC special grants\" 2024-25: 27 towns. Channapatna (Rs 31 crore) and Shiggaon (Rs 30 crore) are the two largest; the middle town got Rs 10 crore. Released by March 2025: nil in every row.": "ಪಟ್ಟಣಗಳ \"ಎಸ್‌ಎಫ್‌ಸಿ ವಿಶೇಷ ಅನುದಾನ\" 2024-25: 27 ಪಟ್ಟಣಗಳು. ಚನ್ನಪಟ್ಟಣ (ರೂ 31 ಕೋಟಿ) ಮತ್ತು ಶಿಗ್ಗಾಂವಿ (ರೂ 30 ಕೋಟಿ) ಅತಿ ದೊಡ್ಡ ಎರಡು; ಮಧ್ಯದ ಪಟ್ಟಣಕ್ಕೆ ರೂ 10 ಕೋಟಿ. ಮಾರ್ಚ್ 2025ರವರೆಗೆ ಬಿಡುಗಡೆ: ಪ್ರತಿ ಸಾಲಿನಲ್ಲೂ ಶೂನ್ಯ.",
+"Question 1146 (13.03.2025), pp. 82 and 330.": "ಪ್ರಶ್ನೆ 1146 (13.03.2025), ಪುಟ 82 ಮತ್ತು 330.",
+"A fair warning about this comparison": "ಈ ಹೋಲಿಕೆಯ ಬಗ್ಗೆ ಒಂದು ನ್ಯಾಯಯುತ ಎಚ್ಚರಿಕೆ",
+"Slow release is not special to by-election seats. Hanur, sanctioned Rs 25 crore in the same list with no election, also saw little money that year. And a typical town on the 2024-25 town list, Chikkamagaluru, had three-quarters of its Rs 10 crore released and 8 of 11 works finished two years later.": "ನಿಧಾನ ಬಿಡುಗಡೆ ಉಪಚುನಾವಣಾ ಕ್ಷೇತ್ರಗಳಿಗೆ ಮಾತ್ರ ಸೀಮಿತವಲ್ಲ. ಅದೇ ಪಟ್ಟಿಯಲ್ಲಿ ರೂ 25 ಕೋಟಿ ಮಂಜೂರಾದ, ಚುನಾವಣೆಯೇ ಇಲ್ಲದ ಹನೂರಿಗೂ ಆ ವರ್ಷ ಕಡಿಮೆ ಹಣ ಬಂತು. 2024-25ರ ಪಟ್ಟಣ ಪಟ್ಟಿಯಲ್ಲಿನ ಸಾಮಾನ್ಯ ಪಟ್ಟಣವಾದ ಚಿಕ್ಕಮಗಳೂರಿಗೆ ಎರಡು ವರ್ಷಗಳ ನಂತರ ಅದರ ರೂ 10 ಕೋಟಿಯಲ್ಲಿ ಮುಕ್ಕಾಲು ಭಾಗ ಬಿಡುಗಡೆಯಾಗಿತ್ತು ಮತ್ತು 11ರಲ್ಲಿ 8 ಕಾಮಗಾರಿಗಳು ಮುಗಿದಿದ್ದವು.",
+"Question 2844, p. 39; Council question 148 (03.12.2026).": "ಪ್ರಶ್ನೆ 2844, ಪುಟ 39; ವಿಧಾನ ಪರಿಷತ್ ಪ್ರಶ್ನೆ 148 (03.12.2026).",
+"5 · After the vote": "5 · ಮತದಾನದ ನಂತರ",
+"Programme": "ಕಾರ್ಯಕ್ರಮ",
+"2024-25, by-election year": "2024-25, ಉಪಚುನಾವಣೆಯ ವರ್ಷ",
+"Source": "ಮೂಲ",
+"Town special grants (SFC)": "ಪಟ್ಟಣ ವಿಶೇಷ ಅನುದಾನ (ಎಸ್‌ಎಫ್‌ಸಿ)",
+"27 towns. Channapatna and Shiggaon are the top two.": "27 ಪಟ್ಟಣಗಳು. ಚನ್ನಪಟ್ಟಣ ಮತ್ತು ಶಿಗ್ಗಾಂವಿ ಮೊದಲ ಎರಡು ಸ್ಥಾನದಲ್ಲಿವೆ.",
+"3 towns only: Hubballi-Dharwad, Gadag-Betageri, Bangarpet. Neither by-election town is listed.": "3 ಪಟ್ಟಣಗಳು ಮಾತ್ರ: ಹುಬ್ಬಳ್ಳಿ-ಧಾರವಾಡ, ಗದಗ-ಬೆಟಗೇರಿ, ಬಂಗಾರಪೇಟೆ. ಉಪಚುನಾವಣೆ ನಡೆದ ಎರಡೂ ಪಟ್ಟಣಗಳು ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ.",
+"Q 1146 p. 330; Q 1612 p. 29": "ಪ್ರ. 1146 ಪು. 330; ಪ್ರ. 1612 ಪು. 29",
+"Chief Minister's infrastructure programme (CMIDP)": "ಮುಖ್ಯಮಂತ್ರಿಗಳ ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮ (CMIDP)",
+"No all-seat list has been published for this year.": "ಈ ವರ್ಷಕ್ಕೆ ಎಲ್ಲ ಕ್ಷೇತ್ರಗಳ ಪಟ್ಟಿ ಪ್ರಕಟವಾಗಿಲ್ಲ.",
+"All 224 seats get Rs 50 or 25 crore. All three by-election seats get Rs 50 crore.": "ಎಲ್ಲ 224 ಕ್ಷೇತ್ರಗಳಿಗೂ ರೂ 50 ಅಥವಾ 25 ಕೋಟಿ. ಮೂರೂ ಉಪಚುನಾವಣಾ ಕ್ಷೇತ್ರಗಳಿಗೆ ರೂ 50 ಕೋಟಿ.",
+"Q 1448, annexure 2": "ಪ್ರ. 1448, ಅನುಬಂಧ 2",
+"CMIDP money actually released": "CMIDP ಅಡಿ ನಿಜವಾಗಿ ಬಿಡುಗಡೆಯಾದ ಹಣ",
+"Rs 5,374.68 crore of Rs 9,175 crore, or 58.57%, by December 2026. Not broken down by seat.": "ಡಿಸೆಂಬರ್ 2026ರವರೆಗೆ ರೂ 9,175 ಕೋಟಿಯಲ್ಲಿ ರೂ 5,374.68 ಕೋಟಿ, ಅಂದರೆ 58.57%. ಕ್ಷೇತ್ರವಾರು ವಿವರ ಇಲ್ಲ.",
+"Q 280 (08.12.2026)": "ಪ್ರ. 280 (08.12.2026)",
+"Channapatna works, physical progress": "ಚನ್ನಪಟ್ಟಣದ ಕಾಮಗಾರಿಗಳು, ಭೌತಿಕ ಪ್ರಗತಿ",
+"On 29 April 2025, none of the 287 non-irrigation works in the district's table was marked complete. No later table has been published.": "29 ಏಪ್ರಿಲ್ 2025ರಂದು ಜಿಲ್ಲೆಯ ಕೋಷ್ಟಕದಲ್ಲಿನ ನೀರಾವರಿಯೇತರ 287 ಕಾಮಗಾರಿಗಳಲ್ಲಿ ಒಂದೂ ಪೂರ್ಣಗೊಂಡಿದೆ ಎಂದು ಗುರುತಿಸಿರಲಿಲ್ಲ. ನಂತರದ ಕೋಷ್ಟಕ ಪ್ರಕಟವಾಗಿಲ್ಲ.",
+"District table, 29.04.2025": "ಜಿಲ್ಲಾ ಕೋಷ್ಟಕ, 29.04.2025",
+"6 · The system": "6 · ವ್ಯವಸ್ಥೆ",
+"2019: the previous government, its own by-election seats": "2019: ಹಿಂದಿನ ಸರ್ಕಾರ, ಅದರದೇ ಉಪಚುನಾವಣಾ ಕ್ಷೇತ್ರಗಳು",
+"In 2019-20 the rural-roads special sanctions went heavily to seats that faced by-elections in December 2019, most ordered in September and October 2019: Yeshwanthapura Rs 25 crore, Kagwad Rs 25 crore, Yellapur Rs 18.85 crore, Chikkaballapur Rs 17 crore. The largest single sanction on that list went to the then Chief Minister's own seat.": "2019-20ರಲ್ಲಿ ಗ್ರಾಮೀಣ ರಸ್ತೆಗಳ ವಿಶೇಷ ಮಂಜೂರಾತಿಗಳು ಡಿಸೆಂಬರ್ 2019ರಲ್ಲಿ ಉಪಚುನಾವಣೆ ಎದುರಿಸಿದ ಕ್ಷೇತ್ರಗಳಿಗೆ ದೊಡ್ಡ ಪ್ರಮಾಣದಲ್ಲಿ ಹೋದವು; ಹೆಚ್ಚಿನವು 2019ರ ಸೆಪ್ಟೆಂಬರ್ ಮತ್ತು ಅಕ್ಟೋಬರ್‌ನಲ್ಲಿ ಆದೇಶವಾದವು: ಯಶವಂತಪುರ ರೂ 25 ಕೋಟಿ, ಕಾಗವಾಡ ರೂ 25 ಕೋಟಿ, ಯಲ್ಲಾಪುರ ರೂ 18.85 ಕೋಟಿ, ಚಿಕ್ಕಬಳ್ಳಾಪುರ ರೂ 17 ಕೋಟಿ. ಆ ಪಟ್ಟಿಯಲ್ಲಿನ ಅತಿ ದೊಡ್ಡ ಒಂದೇ ಮಂಜೂರಾತಿ ಆಗಿನ ಮುಖ್ಯಮಂತ್ರಿಗಳ ಸ್ವಂತ ಕ್ಷೇತ್ರಕ್ಕೆ ಹೋಯಿತು.",
+"Assembly question 1394 (22.09.2021), pp. 29-35.": "ವಿಧಾನಸಭೆ ಪ್ರಶ್ನೆ 1394 (22.09.2021), ಪುಟ 29-35.",
+"Each new government freezes the last one's grants": "ಪ್ರತಿ ಹೊಸ ಸರ್ಕಾರವೂ ಹಿಂದಿನ ಸರ್ಕಾರದ ಅನುದಾನಗಳನ್ನು ತಡೆಹಿಡಿಯುತ್ತದೆ",
+"A Finance Department note of 31 July 2023 stopped special-grant works of the previous government that had not yet started. In September 2019 the government of that day was reported to have put Rs 642 crore of town grants on hold. In Shiggaon, four public works sanctioned in 2021-22 were still unfinished, and past their target dates, on 31 March 2025.": "31 ಜುಲೈ 2023ರ ಆರ್ಥಿಕ ಇಲಾಖೆಯ ಟಿಪ್ಪಣಿಯು ಹಿಂದಿನ ಸರ್ಕಾರದ, ಇನ್ನೂ ಆರಂಭವಾಗದ ವಿಶೇಷ ಅನುದಾನದ ಕಾಮಗಾರಿಗಳನ್ನು ನಿಲ್ಲಿಸಿತು. ಸೆಪ್ಟೆಂಬರ್ 2019ರಲ್ಲಿ ಆಗಿನ ಸರ್ಕಾರ ಪಟ್ಟಣಗಳ ರೂ 642 ಕೋಟಿ ಅನುದಾನವನ್ನು ತಡೆಹಿಡಿಯಿತು ಎಂದು ವರದಿಯಾಗಿತ್ತು. ಶಿಗ್ಗಾಂವಿಯಲ್ಲಿ 2021-22ರಲ್ಲಿ ಮಂಜೂರಾದ ನಾಲ್ಕು ಲೋಕೋಪಯೋಗಿ ಕಾಮಗಾರಿಗಳು 31 ಮಾರ್ಚ್ 2025ರಂದು ಇನ್ನೂ ಅಪೂರ್ಣವಾಗಿದ್ದವು ಮತ್ತು ಗುರಿ ದಿನಾಂಕ ಮೀರಿದ್ದವು.",
+"Question 701; Deccan Herald, 20.09.2019 (press report); CAG Finance Accounts 2024-25, Vol. II, Appendix IX.": "ಪ್ರಶ್ನೆ 701; ಡೆಕ್ಕನ್ ಹೆರಾಲ್ಡ್, 20.09.2019 (ಪತ್ರಿಕಾ ವರದಿ); ಸಿಎಜಿ ಹಣಕಾಸು ಲೆಕ್ಕಗಳು 2024-25, ಸಂಪುಟ II, ಅನುಬಂಧ IX.",
+"<b>Our reading:<\/b> taken together, the records describe a habit of the system: discretionary money follows the electoral calendar and the party in office, whoever that is. The fix is not a change of party. It is a rule that every special sanction is published with its date, its works and its releases.": "<b>ನಮ್ಮ ಓದು:<\/b> ಒಟ್ಟಾಗಿ ನೋಡಿದರೆ, ಈ ದಾಖಲೆಗಳು ವ್ಯವಸ್ಥೆಯ ಒಂದು ರೂಢಿಯನ್ನು ತೋರಿಸುತ್ತವೆ: ವಿವೇಚನಾ ಅನುದಾನವು ಚುನಾವಣಾ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಮತ್ತು ಅಧಿಕಾರದಲ್ಲಿರುವ ಪಕ್ಷವನ್ನು ಹಿಂಬಾಲಿಸುತ್ತದೆ, ಆ ಪಕ್ಷ ಯಾವುದೇ ಆಗಿರಲಿ. ಪರಿಹಾರ ಪಕ್ಷ ಬದಲಾವಣೆಯಲ್ಲ. ಪ್ರತಿ ವಿಶೇಷ ಮಂಜೂರಾತಿಯನ್ನು ಅದರ ದಿನಾಂಕ, ಕಾಮಗಾರಿಗಳು ಮತ್ತು ಬಿಡುಗಡೆಯ ವಿವರಗಳೊಂದಿಗೆ ಪ್ರಕಟಿಸಬೇಕೆಂಬ ನಿಯಮವೇ ಪರಿಹಾರ.",
+"7 · Right of reply": "7 · ಉತ್ತರಿಸುವ ಹಕ್ಕು",
+"<b>To be completed before publication.<\/b> The questions put to the Chief Minister's office and the Finance Department, the date they were sent, and the replies in full or fairly summarised. If no reply is received by the date given, this box will say so.": "<b>ಪ್ರಕಟಣೆಗೆ ಮೊದಲು ಭರ್ತಿ ಮಾಡಲಾಗುವುದು.<\/b> ಮುಖ್ಯಮಂತ್ರಿಗಳ ಕಚೇರಿ ಮತ್ತು ಆರ್ಥಿಕ ಇಲಾಖೆಗೆ ಕೇಳಿದ ಪ್ರಶ್ನೆಗಳು, ಕಳುಹಿಸಿದ ದಿನಾಂಕ, ಮತ್ತು ಬಂದ ಉತ್ತರಗಳು ಪೂರ್ಣವಾಗಿ ಅಥವಾ ನ್ಯಾಯಯುತ ಸಾರಾಂಶವಾಗಿ ಇಲ್ಲಿ ಬರುತ್ತವೆ. ನೀಡಿದ ದಿನಾಂಕದೊಳಗೆ ಉತ್ತರ ಬರದಿದ್ದರೆ, ಅದನ್ನೂ ಇಲ್ಲಿ ತಿಳಿಸಲಾಗುವುದು.",
+"8 · Still unknown": "8 · ಇನ್ನೂ ಗೊತ್ತಿಲ್ಲದ್ದು",
+"Open question": "ಉತ್ತರ ಸಿಗದ ಪ್ರಶ್ನೆ",
+"Why it matters": "ಇದು ಏಕೆ ಮುಖ್ಯ",
+"Who holds the answer": "ಉತ್ತರ ಯಾರ ಬಳಿ ಇದೆ",
+"Order dates and works lists for most of the Rs 350 crore sanctioned in 2024-25": "2024-25ರಲ್ಲಿ ಮಂಜೂರಾದ ರೂ 350 ಕೋಟಿಯ ಹೆಚ್ಚಿನ ಭಾಗದ ಆದೇಶ ದಿನಾಂಕಗಳು ಮತ್ತು ಕಾಮಗಾರಿ ಪಟ್ಟಿಗಳು",
+"Only Sandur's Rs 100 crore and the rural-road orders carry dates so far.": "ಇದುವರೆಗೆ ಸಂಡೂರಿನ ರೂ 100 ಕೋಟಿ ಮತ್ತು ಗ್ರಾಮೀಣ ರಸ್ತೆ ಆದೇಶಗಳಿಗೆ ಮಾತ್ರ ದಿನಾಂಕ ಇದೆ.",
+"Finance Department": "ಆರ್ಥಿಕ ಇಲಾಖೆ",
+"What was finally paid against the 2024-25 town grants": "2024-25ರ ಪಟ್ಟಣ ಅನುದಾನಗಳಿಗೆ ಅಂತಿಮವಾಗಿ ಪಾವತಿಯಾದದ್ದು ಎಷ್ಟು",
+"Rs 61 crore for two towns showed nil released in March 2025.": "ಎರಡು ಪಟ್ಟಣಗಳ ರೂ 61 ಕೋಟಿಗೆ ಮಾರ್ಚ್ 2025ರಲ್ಲಿ ಬಿಡುಗಡೆ ಶೂನ್ಯ ಎಂದಿತ್ತು.",
+"Directorate of Municipal Administration": "ಪೌರಾಡಳಿತ ನಿರ್ದೇಶನಾಲಯ",
+"Progress on Shiggaon's 244 road works ordered on 5 October 2024": "5 ಅಕ್ಟೋಬರ್ 2024ರಂದು ಆದೇಶವಾದ ಶಿಗ್ಗಾಂವಿಯ 244 ರಸ್ತೆ ಕಾಮಗಾರಿಗಳ ಪ್ರಗತಿ",
+"One order, one agency, ten days before the code.": "ಒಂದೇ ಆದೇಶ, ಒಂದೇ ಸಂಸ್ಥೆ, ನೀತಿ ಸಂಹಿತೆಗೆ ಹತ್ತು ದಿನ ಮೊದಲು.",
+"KRIDL; Rural Development department": "ಕೆಆರ್‌ಐಡಿಎಲ್; ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಇಲಾಖೆ",
+"Whether any of these works began before polling day": "ಈ ಕಾಮಗಾರಿಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಮತದಾನದ ದಿನಕ್ಕೆ ಮೊದಲು ಆರಂಭವಾಯಿತೇ",
+"No published table gives start dates.": "ಪ್ರಕಟವಾದ ಯಾವ ಕೋಷ್ಟಕದಲ್ಲೂ ಆರಂಭದ ದಿನಾಂಕಗಳಿಲ್ಲ.",
+"District administrations": "ಜಿಲ್ಲಾಡಳಿತಗಳು",
+"What the Rs 131.45 crore tourism executive order of 2024-25 paid for": "2024-25ರ ರೂ 131.45 ಕೋಟಿಯ ಪ್ರವಾಸೋದ್ಯಮ ಕಾರ್ಯಕಾರಿ ಆದೇಶದ ಹಣ ಯಾವುದಕ್ಕೆ ಖರ್ಚಾಯಿತು",
+"The work lists published so far account for a fraction of it. Nothing links it to these seats.": "ಇದುವರೆಗೆ ಪ್ರಕಟವಾದ ಕಾಮಗಾರಿ ಪಟ್ಟಿಗಳು ಅದರ ಸಣ್ಣ ಭಾಗಕ್ಕೆ ಮಾತ್ರ ಲೆಕ್ಕ ಕೊಡುತ್ತವೆ. ಇದನ್ನು ಈ ಕ್ಷೇತ್ರಗಳೊಂದಿಗೆ ಜೋಡಿಸುವ ಯಾವ ದಾಖಲೆಯೂ ಇಲ್ಲ.",
+"Tourism and Finance Departments": "ಪ್ರವಾಸೋದ್ಯಮ ಮತ್ತು ಆರ್ಥಿಕ ಇಲಾಖೆಗಳು",
+"9 · Check it yourself": "9 · ನೀವೇ ಪರಿಶೀಲಿಸಿ",
+"Each answer below is a public document on the Karnataka Legislative Assembly's website. Most are scanned pages in Kannada; the page numbers tell you where to look.": "ಕೆಳಗಿನ ಪ್ರತಿ ಉತ್ತರವೂ ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆಯ ಜಾಲತಾಣದಲ್ಲಿರುವ ಸಾರ್ವಜನಿಕ ದಾಖಲೆ. ಹೆಚ್ಚಿನವು ಕನ್ನಡದ ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ ಪುಟಗಳು; ಎಲ್ಲಿ ನೋಡಬೇಕು ಎಂಬುದನ್ನು ಪುಟ ಸಂಖ್ಯೆಗಳು ತಿಳಿಸುತ್ತವೆ.",
+"Document": "ದಾಖಲೆ",
+"What it shows": "ಅದು ಏನು ತೋರಿಸುತ್ತದೆ",
+"Pages": "ಪುಟಗಳು",
+"Do this for your own constituency": "ನಿಮ್ಮ ಕ್ಷೇತ್ರಕ್ಕೂ ಇದನ್ನು ಮಾಡಿ",
+"Open the Assembly's answers page for any sitting day and search for your seat's name with \"ವಿಶೇಷ ಅನುದಾನ\" (special grant).": "ಯಾವುದೇ ಅಧಿವೇಶನ ದಿನದ ವಿಧಾನಸಭೆಯ ಉತ್ತರಗಳ ಪುಟ ತೆರೆದು, ನಿಮ್ಮ ಕ್ಷೇತ್ರದ ಹೆಸರಿನೊಂದಿಗೆ \"ವಿಶೇಷ ಅನುದಾನ\" ಎಂದು ಹುಡುಕಿ.",
+"Ask three things of any grant you find: the order date, the list of works, and how much has been released.": "ಸಿಕ್ಕ ಯಾವುದೇ ಅನುದಾನದ ಬಗ್ಗೆ ಮೂರು ವಿಷಯ ಕೇಳಿ: ಆದೇಶದ ದಿನಾಂಕ, ಕಾಮಗಾರಿಗಳ ಪಟ್ಟಿ, ಮತ್ತು ಎಷ್ಟು ಹಣ ಬಿಡುಗಡೆಯಾಗಿದೆ.",
+"If the answer is missing, ask for it under the Right to Information Act. <a href=\"rti.html\">Ready-to-send RTI letters are here.<\/a>": "ಉತ್ತರ ಸಿಗದಿದ್ದರೆ ಮಾಹಿತಿ ಹಕ್ಕು ಕಾಯ್ದೆಯಡಿ ಕೇಳಿ. <a href=\"rti.html\">ಕಳುಹಿಸಲು ಸಿದ್ಧವಾದ ಆರ್‌ಟಿಐ ಪತ್ರಗಳು ಇಲ್ಲಿವೆ.<\/a>",
+"Tell us what you find. <a href=\"index.html#join\">Have your say →<\/a>": "ನಿಮಗೆ ಏನು ಸಿಕ್ಕಿತು ಎಂದು ನಮಗೆ ತಿಳಿಸಿ. <a href=\"index.html#join\">ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ತಿಳಿಸಿ →<\/a>",
+"<small>Method<\/small>How this was checked, including where we were wrong": "<small>ವಿಧಾನ<\/small>ಇದನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಿದೆವು, ನಾವು ಎಲ್ಲಿ ತಪ್ಪಿದೆವು ಎಂಬುದೂ ಸೇರಿ",
+"Before opening each document we wrote down what we expected to find and saved it with a timestamp. Then we read the pages by eye and scored ourselves. Of 56 predictions, 13 held, 11 failed and 32 could not be tested because the document did not contain the data.": "ಪ್ರತಿ ದಾಖಲೆ ತೆರೆಯುವ ಮೊದಲು, ಅದರಲ್ಲಿ ಏನು ಸಿಗಬಹುದು ಎಂಬ ನಮ್ಮ ನಿರೀಕ್ಷೆಯನ್ನು ಬರೆದು ಸಮಯದ ಗುರುತಿನೊಂದಿಗೆ ಉಳಿಸಿದೆವು. ನಂತರ ಪುಟಗಳನ್ನು ಕಣ್ಣಾರೆ ಓದಿ ನಮ್ಮನ್ನೇ ಮೌಲ್ಯಮಾಪನ ಮಾಡಿಕೊಂಡೆವು. 56 ಮುನ್ನೋಟಗಳಲ್ಲಿ 13 ಸರಿಯಾದವು, 11 ತಪ್ಪಾದವು, ಮತ್ತು 32 ಅನ್ನು ಪರೀಕ್ಷಿಸಲು ಆಗಲಿಲ್ಲ, ಏಕೆಂದರೆ ದಾಖಲೆಯಲ್ಲಿ ಆ ಮಾಹಿತಿ ಇರಲಿಲ್ಲ.",
+"Two early hunches failed and were dropped: that the grants were \"announced but never built\" (an earlier government released most of its by-election sanctions within two years), and that the by-election seats would top every list (Shiggaon ranked second, not first, in its district's ordinary road money). Totals were reconciled to the printed totals wherever an answer gives one. Officials are referred to by their post.": "ಆರಂಭದ ಎರಡು ಊಹೆಗಳು ತಪ್ಪಾದವು, ಅವನ್ನು ಕೈಬಿಟ್ಟೆವು: ಅನುದಾನಗಳು \"ಘೋಷಣೆಯಾದವು, ಆದರೆ ಕಾಮಗಾರಿ ಆಗಲೇ ಇಲ್ಲ\" ಎಂಬುದು (ಹಿಂದಿನ ಸರ್ಕಾರ ತನ್ನ ಉಪಚುನಾವಣಾ ಮಂಜೂರಾತಿಗಳ ಹೆಚ್ಚಿನ ಭಾಗವನ್ನು ಎರಡು ವರ್ಷಗಳಲ್ಲಿ ಬಿಡುಗಡೆ ಮಾಡಿತ್ತು), ಮತ್ತು ಉಪಚುನಾವಣಾ ಕ್ಷೇತ್ರಗಳು ಪ್ರತಿ ಪಟ್ಟಿಯಲ್ಲೂ ಮೊದಲ ಸ್ಥಾನದಲ್ಲಿರುತ್ತವೆ ಎಂಬುದು (ಜಿಲ್ಲೆಯ ಸಾಮಾನ್ಯ ರಸ್ತೆ ಹಣದಲ್ಲಿ ಶಿಗ್ಗಾಂವಿ ಮೊದಲಲ್ಲ, ಎರಡನೇ ಸ್ಥಾನದಲ್ಲಿತ್ತು). ಉತ್ತರದಲ್ಲಿ ಮುದ್ರಿತ ಒಟ್ಟು ಮೊತ್ತ ಇದ್ದಲ್ಲೆಲ್ಲ ನಮ್ಮ ಮೊತ್ತಗಳನ್ನು ಅದರೊಂದಿಗೆ ತಾಳೆ ನೋಡಿದೆವು. ಅಧಿಕಾರಿಗಳನ್ನು ಅವರ ಹುದ್ದೆಯಿಂದ ಉಲ್ಲೇಖಿಸಲಾಗಿದೆ.",
+"Sources: unstarred questions of the 16th Karnataka Legislative Assembly and the Legislative Council as listed above; CAG Finance Accounts and Appropriation Accounts 2024-25; Election Commission of India results, November 2024; the Bengaluru South district website. Press reports are labelled as such. Corrections: <a href=\"index.html#join\">tell us<\/a> and we will fix the page and log the change.": "ಮೂಲಗಳು: ಮೇಲೆ ಪಟ್ಟಿ ಮಾಡಿದ 16ನೇ ಕರ್ನಾಟಕ ವಿಧಾನಸಭೆ ಮತ್ತು ವಿಧಾನ ಪರಿಷತ್ತಿನ ಚುಕ್ಕೆ ಗುರುತಿಲ್ಲದ ಪ್ರಶ್ನೆಗಳು; ಸಿಎಜಿ ಹಣಕಾಸು ಲೆಕ್ಕಗಳು ಮತ್ತು ಧನವಿನಿಯೋಗ ಲೆಕ್ಕಗಳು 2024-25; ಭಾರತ ಚುನಾವಣಾ ಆಯೋಗದ ಫಲಿತಾಂಶಗಳು, ನವೆಂಬರ್ 2024; ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಜಿಲ್ಲಾ ಜಾಲತಾಣ. ಪತ್ರಿಕಾ ವರದಿಗಳನ್ನು ಹಾಗೆಂದೇ ಗುರುತಿಸಲಾಗಿದೆ. ತಿದ್ದುಪಡಿಗಳಿದ್ದರೆ <a href=\"index.html#join\">ನಮಗೆ ತಿಳಿಸಿ<\/a>; ಪುಟವನ್ನು ಸರಿಪಡಿಸಿ ಬದಲಾವಣೆಯನ್ನು ದಾಖಲಿಸುತ್ತೇವೆ.",
+"Where the state's money gets stuck →": "ರಾಜ್ಯದ ಹಣ ಎಲ್ಲಿ ಸಿಕ್ಕಿಕೊಳ್ಳುತ್ತದೆ →",
+"Gandaberunda · Know your MLA": "ಗಂಡಭೇರುಂಡ · ನಿಮ್ಮ ಶಾಸಕರನ್ನು ತಿಳಿಯಿರಿ",
+"Two-year total, question 1119": "ಎರಡು ವರ್ಷಗಳ ಒಟ್ಟು ಮೊತ್ತ, ಪ್ರಶ್ನೆ 1119",
+"Rs 25 cr in 2023-24 and Rs 100 cr sanctioned on 16.08.2024": "2023-24ರಲ್ಲಿ ರೂ 25 ಕೋಟಿ ಮತ್ತು 16.08.2024ರಂದು ರೂ 100 ಕೋಟಿ ಮಂಜೂರು",
+"Most seats on the list (median of 143)": "ಪಟ್ಟಿಯಲ್ಲಿನ ಹೆಚ್ಚಿನ ಕ್ಷೇತ್ರಗಳು (143ರ ಮಧ್ಯಮ ಮೌಲ್ಯ)",
+"An ordinary rural seat in 2024-25 (Kollegal)": "2024-25ರಲ್ಲಿ ಒಂದು ಸಾಮಾನ್ಯ ಗ್ರಾಮೀಣ ಕ್ಷೇತ್ರ (ಕೊಳ್ಳೇಗಾಲ)",
+"Rain-relief share, question 1502": "ಮಳೆ ಹಾನಿ ಪರಿಹಾರದ ಪಾಲು, ಪ್ರಶ್ನೆ 1502",
+"4 Jul to 16 Sep 2024": "4 ಜುಲೈನಿಂದ 16 ಸೆಪ್ಟೆಂಬರ್ 2024",
+"No dated work orders": "ದಿನಾಂಕವಿರುವ ಕಾರ್ಯಾದೇಶಗಳಿಲ್ಲ",
+"17 Sep to 15 Oct 2024": "17 ಸೆಪ್ಟೆಂಬರ್‌ನಿಂದ 15 ಅಕ್ಟೋಬರ್ 2024",
+"30 work orders in 29 days; the last four dated 15 October": "29 ದಿನಗಳಲ್ಲಿ 30 ಕಾರ್ಯಾದೇಶಗಳು; ಕೊನೆಯ ನಾಲ್ಕು 15 ಅಕ್ಟೋಬರ್ ದಿನಾಂಕದವು",
+"16 Oct to 23 Nov 2024 (code period and count)": "16 ಅಕ್ಟೋಬರ್‌ನಿಂದ 23 ನವೆಂಬರ್ 2024 (ನೀತಿ ಸಂಹಿತೆ ಮತ್ತು ಮತ ಎಣಿಕೆಯ ಅವಧಿ)",
+"24 Nov 2024 to 31 Mar 2025": "24 ನವೆಂಬರ್ 2024ರಿಂದ 31 ಮಾರ್ಚ್ 2025",
+"15 work orders, the first dated 24 November": "15 ಕಾರ್ಯಾದೇಶಗಳು, ಮೊದಲನೆಯದು 24 ನವೆಂಬರ್ ದಿನಾಂಕದ್ದು",
+"Hanur (no by-election)": "ಹನೂರು (ಉಪಚುನಾವಣೆ ಇಲ್ಲ)",
+"combined Hanur/Kollegal row": "ಹನೂರು/ಕೊಳ್ಳೇಗಾಲ ಸಂಯುಕ್ತ ಸಾಲು",
+"May-June 2024": "ಮೇ-ಜೂನ್ 2024",
+"16 May": "16 ಮೇ",
+"Rs 9 cr": "ರೂ 9 ಕೋಟಿ",
+"Sandur: rural-road special sanction": "ಸಂಡೂರು: ಗ್ರಾಮೀಣ ರಸ್ತೆ ವಿಶೇಷ ಮಂಜೂರಾತಿ",
+"Order dated 16.05.2024 in the Rural Development department's 2024-25 special list.": "ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ಇಲಾಖೆಯ 2024-25ರ ವಿಶೇಷ ಪಟ್ಟಿಯಲ್ಲಿ 16.05.2024 ದಿನಾಂಕದ ಆದೇಶ.",
+"Q 2844, p. 39": "ಪ್ರ. 2844, ಪು. 39",
+"4 June": "4 ಜೂನ್",
+"The three MLAs are elected to the Lok Sabha": "ಮೂವರು ಶಾಸಕರು ಲೋಕಸಭೆಗೆ ಆಯ್ಕೆಯಾದರು",
+"Their Assembly seats fall vacant, so by-elections become due within six months.": "ಅವರ ವಿಧಾನಸಭಾ ಕ್ಷೇತ್ರಗಳು ತೆರವಾದವು; ಹಾಗಾಗಿ ಆರು ತಿಂಗಳೊಳಗೆ ಉಪಚುನಾವಣೆ ನಡೆಯಬೇಕಾಯಿತು.",
+"Election Commission of India": "ಭಾರತ ಚುನಾವಣಾ ಆಯೋಗ",
+"July 2024": "ಜುಲೈ 2024",
+"3 July": "3 ಜುಲೈ",
+"claims": "ಹೇಳಿಕೆಗಳು",
+"Channapatna: the Deputy Chief Minister speaks of money for the taluk": "ಚನ್ನಪಟ್ಟಣ: ತಾಲ್ಲೂಕಿಗೆ ಹಣದ ಬಗ್ಗೆ ಉಪ ಮುಖ್ಯಮಂತ್ರಿಗಳ ಮಾತು",
+"Reported as saying, \"ahead of the by-elections\", that Rs 167 crore had been released from Irrigation and that the Chief Minister had agreed to a special grant of Rs 100 crore. The district's later table shows irrigation sanctions, not releases.": "\"ಉಪಚುನಾವಣೆಗೆ ಮುನ್ನ\" ನೀರಾವರಿ ಇಲಾಖೆಯಿಂದ ರೂ 167 ಕೋಟಿ ಬಿಡುಗಡೆಯಾಗಿದೆ ಮತ್ತು ರೂ 100 ಕೋಟಿ ವಿಶೇಷ ಅನುದಾನಕ್ಕೆ ಮುಖ್ಯಮಂತ್ರಿಗಳು ಒಪ್ಪಿದ್ದಾರೆ ಎಂದು ಹೇಳಿದರೆಂದು ವರದಿಯಾಗಿದೆ. ಜಿಲ್ಲೆಯ ನಂತರದ ಕೋಷ್ಟಕ ನೀರಾವರಿ ಮಂಜೂರಾತಿಗಳನ್ನು ತೋರಿಸುತ್ತದೆ, ಬಿಡುಗಡೆಯನ್ನಲ್ಲ.",
+"Deccan Chronicle (ANI), 03.07.2024": "ಡೆಕ್ಕನ್ ಕ್ರಾನಿಕಲ್ (ಎಎನ್‌ಐ), 03.07.2024",
+"August 2024": "ಆಗಸ್ಟ್ 2024",
+"14 Aug to 30 Sep": "14 ಆಗಸ್ಟ್‌ನಿಂದ 30 ಸೆಪ್ಟೆಂಬರ್",
+"Rs 39.80 cr": "ರೂ 39.80 ಕೋಟಿ",
+"Channapatna: rural-road special sanctions": "ಚನ್ನಪಟ್ಟಣ: ಗ್ರಾಮೀಣ ರಸ್ತೆ ವಿಶೇಷ ಮಂಜೂರಾತಿಗಳು",
+"Several orders between these dates. The largest share of the department's Rs 113.80 crore list for the year.": "ಈ ದಿನಾಂಕಗಳ ನಡುವೆ ಹಲವು ಆದೇಶಗಳು. ಇಲಾಖೆಯ ಆ ವರ್ಷದ ರೂ 113.80 ಕೋಟಿ ಪಟ್ಟಿಯಲ್ಲಿ ಅತಿ ದೊಡ್ಡ ಪಾಲು.",
+"16 Aug": "16 ಆಗಸ್ಟ್",
+"Rs 100 cr": "ರೂ 100 ಕೋಟಿ",
+"Sandur: Rs 100 crore sanctioned at the request of the Lok Sabha member for Ballari": "ಸಂಡೂರು: ಬಳ್ಳಾರಿ ಲೋಕಸಭಾ ಸದಸ್ಯರ ಕೋರಿಕೆಯ ಮೇರೆಗೆ ರೂ 100 ಕೋಟಿ ಮಂಜೂರು",
+"Public Works 30, Transport 30, Minor Irrigation 21, Rural Development 11, Temples 6, Social Welfare 1, Tribal Welfare 1. The Ballari member had been Sandur's MLA until June 2024.": "ಲೋಕೋಪಯೋಗಿ 30, ಸಾರಿಗೆ 30, ಸಣ್ಣ ನೀರಾವರಿ 21, ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ 11, ಮುಜರಾಯಿ 6, ಸಮಾಜ ಕಲ್ಯಾಣ 1, ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ಕಲ್ಯಾಣ 1. ಬಳ್ಳಾರಿ ಸದಸ್ಯರು ಜೂನ್ 2024ರವರೆಗೆ ಸಂಡೂರಿನ ಶಾಸಕರಾಗಿದ್ದರು.",
+"Q 1448 (08.12.2026), p. 1": "ಪ್ರ. 1448 (08.12.2026), ಪು. 1",
+"September-October 2024": "ಸೆಪ್ಟೆಂಬರ್-ಅಕ್ಟೋಬರ್ 2024",
+"17 Sep to 15 Oct": "17 ಸೆಪ್ಟೆಂಬರ್‌ನಿಂದ 15 ಅಕ್ಟೋಬರ್",
+"Rs 35.27 cr": "ರೂ 35.27 ಕೋಟಿ",
+"Channapatna: 30 irrigation-corporation work orders in 29 days": "ಚನ್ನಪಟ್ಟಣ: 29 ದಿನಗಳಲ್ಲಿ ನೀರಾವರಿ ನಿಗಮದ 30 ಕಾರ್ಯಾದೇಶಗಳು",
+"Mostly concrete roads and drains in villages. Four are dated 15 October itself.": "ಹೆಚ್ಚಾಗಿ ಹಳ್ಳಿಗಳಲ್ಲಿ ಕಾಂಕ್ರೀಟ್ ರಸ್ತೆ ಮತ್ತು ಚರಂಡಿಗಳು. ನಾಲ್ಕು ಆದೇಶಗಳು 15 ಅಕ್ಟೋಬರ್ ದಿನಾಂಕದವೇ.",
+"District table, pp. 26-34": "ಜಿಲ್ಲಾ ಕೋಷ್ಟಕ, ಪು. 26-34",
+"4 Oct": "4 ಅಕ್ಟೋಬರ್",
+"claim": "ಹೇಳಿಕೆ",
+"Channapatna: \"Rs 300 crore\" development promise reported": "ಚನ್ನಪಟ್ಟಣ: \"ರೂ 300 ಕೋಟಿ\" ಅಭಿವೃದ್ಧಿಯ ಭರವಸೆ ವರದಿಯಾಯಿತು",
+"The Deputy Chief Minister was reported as promising Rs 300 crore of investment, Rs 2 to 5 crore per panchayat and 5,000 houses.": "ಉಪ ಮುಖ್ಯಮಂತ್ರಿಗಳು ರೂ 300 ಕೋಟಿ ಹೂಡಿಕೆ, ಪ್ರತಿ ಪಂಚಾಯಿತಿಗೆ ರೂ 2ರಿಂದ 5 ಕೋಟಿ ಮತ್ತು 5,000 ಮನೆಗಳ ಭರವಸೆ ನೀಡಿದರೆಂದು ವರದಿಯಾಗಿದೆ.",
+"ANI report via Devdiscourse, 04.10.2024": "ಎಎನ್‌ಐ ವರದಿ, ಡೆವ್‌ಡಿಸ್ಕೋರ್ಸ್ ಮೂಲಕ, 04.10.2024",
+"5 Oct": "5 ಅಕ್ಟೋಬರ್",
+"Rs 30 cr": "ರೂ 30 ಕೋಟಿ",
+"Shiggaon: one order for 244 road works through KRIDL": "ಶಿಗ್ಗಾಂವಿ: ಕೆಆರ್‌ಐಡಿಎಲ್ ಮೂಲಕ 244 ರಸ್ತೆ ಕಾಮಗಾರಿಗಳಿಗೆ ಒಂದೇ ಆದೇಶ",
+"A single order ten days before the by-election was announced.": "ಉಪಚುನಾವಣೆ ಘೋಷಣೆಗೆ ಹತ್ತು ದಿನ ಮೊದಲು ಒಂದೇ ಆದೇಶ.",
+"14 Oct": "14 ಅಕ್ಟೋಬರ್",
+"Sandur: the Chief Minister addresses a public meeting": "ಸಂಡೂರು: ಸಾರ್ವಜನಿಕ ಸಭೆಯಲ್ಲಿ ಮುಖ್ಯಮಂತ್ರಿಗಳ ಭಾಷಣ",
+"Reported as dedicating completed projects, laying foundation stones, and asking the crowd to support the ruling party's candidate in the by-election.": "ಪೂರ್ಣಗೊಂಡ ಯೋಜನೆಗಳನ್ನು ಲೋಕಾರ್ಪಣೆ ಮಾಡಿ, ಶಂಕುಸ್ಥಾಪನೆ ನೆರವೇರಿಸಿ, ಉಪಚುನಾವಣೆಯಲ್ಲಿ ಆಡಳಿತ ಪಕ್ಷದ ಅಭ್ಯರ್ಥಿಯನ್ನು ಬೆಂಬಲಿಸುವಂತೆ ಜನರನ್ನು ಕೋರಿದರೆಂದು ವರದಿಯಾಗಿದೆ.",
+"ANI, 14.10.2024": "ಎಎನ್‌ಐ, 14.10.2024",
+"The election": "ಚುನಾವಣೆ",
+"15 Oct": "15 ಅಕ್ಟೋಬರ್",
+"By-elections announced. The model code of conduct takes effect.": "ಉಪಚುನಾವಣೆ ಘೋಷಣೆ. ಮಾದರಿ ನೀತಿ ಸಂಹಿತೆ ಜಾರಿಗೆ ಬಂತು.",
+"From this day new grants and announcements are barred in the three seats. No sanction or work order for these three seats dated between 16 October and 23 November has been found.": "ಈ ದಿನದಿಂದ ಮೂರು ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಹೊಸ ಅನುದಾನ ಮತ್ತು ಘೋಷಣೆಗಳಿಗೆ ನಿರ್ಬಂಧ. 16 ಅಕ್ಟೋಬರ್‌ನಿಂದ 23 ನವೆಂಬರ್ ನಡುವಿನ ದಿನಾಂಕವಿರುವ, ಈ ಮೂರು ಕ್ಷೇತ್ರಗಳ ಯಾವುದೇ ಮಂಜೂರಾತಿ ಅಥವಾ ಕಾರ್ಯಾದೇಶ ಸಿಕ್ಕಿಲ್ಲ.",
+"10 Nov": "10 ನವೆಂಬರ್",
+"Shiggaon: a former Chief Minister says Rs 300 crore was \"taken back\"": "ಶಿಗ್ಗಾಂವಿ: ರೂ 300 ಕೋಟಿ \"ವಾಪಸ್ ಪಡೆಯಲಾಗಿದೆ\" ಎಂದ ಮಾಜಿ ಮುಖ್ಯಮಂತ್ರಿ",
+"The seat's previous MLA said money he had sanctioned for the constituency had been withdrawn by the present government. No record seen names that figure.": "ತಾವು ಕ್ಷೇತ್ರಕ್ಕೆ ಮಂಜೂರು ಮಾಡಿದ್ದ ಹಣವನ್ನು ಈಗಿನ ಸರ್ಕಾರ ಹಿಂಪಡೆದಿದೆ ಎಂದು ಕ್ಷೇತ್ರದ ಹಿಂದಿನ ಶಾಸಕರು ಹೇಳಿದರು. ನಾವು ನೋಡಿದ ಯಾವ ದಾಖಲೆಯಲ್ಲೂ ಆ ಮೊತ್ತದ ಉಲ್ಲೇಖವಿಲ್ಲ.",
+"Press report, 10.11.2024": "ಪತ್ರಿಕಾ ವರದಿ, 10.11.2024",
+"13 Nov": "13 ನವೆಂಬರ್",
+"Polling day": "ಮತದಾನದ ದಿನ",
+"Enforcement squads reported seizing about Rs 29 crore of liquor in Channapatna between 16 October and 11 November. A seizure does not show whose goods they were or what they were for.": "16 ಅಕ್ಟೋಬರ್‌ನಿಂದ 11 ನವೆಂಬರ್ ನಡುವೆ ಚನ್ನಪಟ್ಟಣದಲ್ಲಿ ಸುಮಾರು ರೂ 29 ಕೋಟಿ ಮೌಲ್ಯದ ಮದ್ಯ ವಶಪಡಿಸಿಕೊಂಡಿರುವುದಾಗಿ ಜಾರಿ ತಂಡಗಳು ವರದಿ ಮಾಡಿದವು. ವಶಪಡಿಸಿಕೊಂಡ ವಸ್ತು ಯಾರದ್ದು, ಯಾವ ಉದ್ದೇಶಕ್ಕೆ ಎಂಬುದನ್ನು ಅದು ತೋರಿಸುವುದಿಲ್ಲ.",
+"PTI, 12.11.2024, citing the Chief Electoral Officer": "ಪಿಟಿಐ, 12.11.2024, ಮುಖ್ಯ ಚುನಾವಣಾಧಿಕಾರಿಗಳನ್ನು ಉಲ್ಲೇಖಿಸಿ",
+"23 Nov": "23 ನವೆಂಬರ್",
+"Results: the ruling party wins all three seats": "ಫಲಿತಾಂಶ: ಮೂರೂ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಆಡಳಿತ ಪಕ್ಷದ ಗೆಲುವು",
+"Two of the three had been held by opposition parties.": "ಮೂರರಲ್ಲಿ ಎರಡು ಕ್ಷೇತ್ರಗಳು ಮೊದಲು ವಿರೋಧ ಪಕ್ಷಗಳ ಬಳಿ ಇದ್ದವು.",
+"24 Nov onwards": "24 ನವೆಂಬರ್‌ನಿಂದ",
+"Rs 17.32 cr": "ರೂ 17.32 ಕೋಟಿ",
+"Channapatna: irrigation work orders resume": "ಚನ್ನಪಟ್ಟಣ: ನೀರಾವರಿ ಕಾರ್ಯಾದೇಶಗಳು ಮತ್ತೆ ಆರಂಭ",
+"15 work orders between 24 November 2024 and 31 March 2025.": "24 ನವೆಂಬರ್ 2024ರಿಂದ 31 ಮಾರ್ಚ್ 2025ರ ನಡುವೆ 15 ಕಾರ್ಯಾದೇಶಗಳು.",
+"March 2025": "ಮಾರ್ಚ್ 2025",
+"Year-end: little of the money has been paid": "ವರ್ಷಾಂತ್ಯ: ಹಣದ ಸಣ್ಣ ಭಾಗ ಮಾತ್ರ ಪಾವತಿಯಾಗಿದೆ",
+"Rural-road releases for the year: Channapatna Rs 1.28 crore, Sandur Rs 1.75 crore, Shiggaon Rs 11.90 crore. Town and minor-irrigation special grants: nil released.": "ಆ ವರ್ಷದ ಗ್ರಾಮೀಣ ರಸ್ತೆ ಬಿಡುಗಡೆ: ಚನ್ನಪಟ್ಟಣ ರೂ 1.28 ಕೋಟಿ, ಸಂಡೂರು ರೂ 1.75 ಕೋಟಿ, ಶಿಗ್ಗಾಂವಿ ರೂ 11.90 ಕೋಟಿ. ಪಟ್ಟಣ ಮತ್ತು ಸಣ್ಣ ನೀರಾವರಿ ವಿಶೇಷ ಅನುದಾನ: ಬಿಡುಗಡೆ ಶೂನ್ಯ.",
+"Q 1009, pp. 84-89; Q 1146, pp. 82, 330": "ಪ್ರ. 1009, ಪು. 84-89; ಪ್ರ. 1146, ಪು. 82, 330",
+"Rs 150 cr": "ರೂ 150 ಕೋಟಿ",
+"CM special grant, two years": "ಮುಖ್ಯಮಂತ್ರಿಗಳ ವಿಶೇಷ ಅನುದಾನ, ಎರಡು ವರ್ಷ",
+"rural-road special sanctions, Aug-Sep 2024": "ಗ್ರಾಮೀಣ ರಸ್ತೆ ವಿಶೇಷ ಮಂಜೂರಾತಿ, ಆಗಸ್ಟ್-ಸೆಪ್ಟೆಂಬರ್ 2024",
+"Rs 31 cr": "ರೂ 31 ಕೋಟಿ",
+"town special grant, the largest of 27": "ಪಟ್ಟಣ ವಿಶೇಷ ಅನುದಾನ, 27ರಲ್ಲಿ ಅತಿ ದೊಡ್ಡದು",
+"rural-road cash released, 2024-25": "ಗ್ರಾಮೀಣ ರಸ್ತೆಗೆ ಬಿಡುಗಡೆಯಾದ ಹಣ, 2024-25",
+"Not on the 2023-24 special-grant list, when the seat was held by an opposition party.": "2023-24ರ ವಿಶೇಷ ಅನುದಾನ ಪಟ್ಟಿಯಲ್ಲಿ ಇರಲಿಲ್ಲ; ಆಗ ಕ್ಷೇತ್ರ ವಿರೋಧ ಪಕ್ಷದ ಬಳಿ ಇತ್ತು.",
+"The irrigation corporation issued 30 work orders worth Rs 35.27 crore between 17 September and 15 October 2024, none during the code period, and 15 more from 24 November.": "ನೀರಾವರಿ ನಿಗಮವು 17 ಸೆಪ್ಟೆಂಬರ್‌ನಿಂದ 15 ಅಕ್ಟೋಬರ್ 2024ರ ನಡುವೆ ರೂ 35.27 ಕೋಟಿ ಮೌಲ್ಯದ 30 ಕಾರ್ಯಾದೇಶಗಳನ್ನು ನೀಡಿತು; ನೀತಿ ಸಂಹಿತೆಯ ಅವಧಿಯಲ್ಲಿ ಒಂದೂ ಇಲ್ಲ; 24 ನವೆಂಬರ್‌ನಿಂದ ಇನ್ನೂ 15.",
+"On 29 April 2025 none of the 287 non-irrigation works in the district's table was marked complete.": "29 ಏಪ್ರಿಲ್ 2025ರಂದು ಜಿಲ್ಲೆಯ ಕೋಷ್ಟಕದಲ್ಲಿನ ನೀರಾವರಿಯೇತರ 287 ಕಾಮಗಾರಿಗಳಲ್ಲಿ ಒಂದೂ ಪೂರ್ಣಗೊಂಡಿದೆ ಎಂದು ಗುರುತಿಸಿರಲಿಲ್ಲ.",
+"Its Rs 10 crore of tourism works dates from 2022, under the previous government, and is unrelated to the by-election.": "ಇಲ್ಲಿನ ರೂ 10 ಕೋಟಿಯ ಪ್ರವಾಸೋದ್ಯಮ ಕಾಮಗಾರಿಗಳು 2022ರವು, ಹಿಂದಿನ ಸರ್ಕಾರದ ಅವಧಿಯವು; ಉಪಚುನಾವಣೆಗೆ ಸಂಬಂಧಿಸಿದವಲ್ಲ.",
+"In 2025-26 the seat gets Rs 50 crore under the Chief Minister's infrastructure programme, the higher of the two slabs.": "2025-26ರಲ್ಲಿ ಮುಖ್ಯಮಂತ್ರಿಗಳ ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮದಡಿ ಕ್ಷೇತ್ರಕ್ಕೆ ರೂ 50 ಕೋಟಿ, ಎರಡು ಹಂತಗಳಲ್ಲಿ ಹೆಚ್ಚಿನದು.",
+"Q 1119; Q 2844 p. 39; Q 1146 p. 330; Q 1009; Q 1775; Q 1448; district table 29.04.2025": "ಪ್ರ. 1119; ಪ್ರ. 2844 ಪು. 39; ಪ್ರ. 1146 ಪು. 330; ಪ್ರ. 1009; ಪ್ರ. 1775; ಪ್ರ. 1448; ಜಿಲ್ಲಾ ಕೋಷ್ಟಕ 29.04.2025",
+"one order, 244 road works, 5 Oct 2024": "ಒಂದೇ ಆದೇಶ, 244 ರಸ್ತೆ ಕಾಮಗಾರಿಗಳು, 5 ಅಕ್ಟೋಬರ್ 2024",
+"town special grant, second largest of 27": "ಪಟ್ಟಣ ವಿಶೇಷ ಅನುದಾನ, 27ರಲ್ಲಿ ಎರಡನೇ ದೊಡ್ಡದು",
+"minor-irrigation special grant, 6 works": "ಸಣ್ಣ ನೀರಾವರಿ ವಿಶೇಷ ಅನುದಾನ, 6 ಕಾಮಗಾರಿಗಳು",
+"The 5 October 2024 order was issued ten days before the by-election was announced, with KRIDL as the agency.": "5 ಅಕ್ಟೋಬರ್ 2024ರ ಆದೇಶ ಉಪಚುನಾವಣೆ ಘೋಷಣೆಗೆ ಹತ್ತು ದಿನ ಮೊದಲು ಹೊರಬಿತ್ತು; ಅನುಷ್ಠಾನ ಸಂಸ್ಥೆ ಕೆಆರ್‌ಐಡಿಎಲ್.",
+"Town and minor-irrigation special grants showed nil released in March 2025.": "ಪಟ್ಟಣ ಮತ್ತು ಸಣ್ಣ ನೀರಾವರಿ ವಿಶೇಷ ಅನುದಾನಗಳಿಗೆ ಮಾರ್ಚ್ 2025ರಲ್ಲಿ ಬಿಡುಗಡೆ ಶೂನ್ಯ ಎಂದಿತ್ತು.",
+"In its district's ordinary road money for 2024-25 the seat ranked second of six, at 20% of the total. The unusual figures are confined to the special lists.": "ಜಿಲ್ಲೆಯ 2024-25ರ ಸಾಮಾನ್ಯ ರಸ್ತೆ ಹಣದಲ್ಲಿ ಈ ಕ್ಷೇತ್ರ ಆರರಲ್ಲಿ ಎರಡನೇ ಸ್ಥಾನದಲ್ಲಿತ್ತು, ಒಟ್ಟು ಮೊತ್ತದ 20%. ಅಸಾಮಾನ್ಯ ಅಂಕಿಗಳು ವಿಶೇಷ ಪಟ್ಟಿಗಳಿಗೆ ಮಾತ್ರ ಸೀಮಿತ.",
+"Four public works sanctioned in 2021-22, when the seat's MLA was Chief Minister, were 75 to 86% complete and overdue on 31 March 2025.": "2021-22ರಲ್ಲಿ, ಕ್ಷೇತ್ರದ ಶಾಸಕರು ಮುಖ್ಯಮಂತ್ರಿಯಾಗಿದ್ದಾಗ, ಮಂಜೂರಾದ ನಾಲ್ಕು ಲೋಕೋಪಯೋಗಿ ಕಾಮಗಾರಿಗಳು 31 ಮಾರ್ಚ್ 2025ರಂದು 75ರಿಂದ 86% ಮಾತ್ರ ಮುಗಿದಿದ್ದವು ಮತ್ತು ಗುರಿ ದಿನಾಂಕ ಮೀರಿದ್ದವು.",
+"Q 1119; Q 2844 p. 39; Q 1146 pp. 82, 330; Council Q 336; CAG Finance Accounts 2024-25": "ಪ್ರ. 1119; ಪ್ರ. 2844 ಪು. 39; ಪ್ರ. 1146 ಪು. 82, 330; ಪರಿಷತ್ ಪ್ರ. 336; ಸಿಎಜಿ ಹಣಕಾಸು ಲೆಕ್ಕಗಳು 2024-25",
+"Rs 125 cr": "ರೂ 125 ಕೋಟಿ",
+"sanctioned on 16 Aug 2024": "16 ಆಗಸ್ಟ್ 2024ರಂದು ಮಂಜೂರು",
+"Rs 14.85 cr": "ರೂ 14.85 ಕೋಟಿ",
+"minor-irrigation special grant, 3 tank works": "ಸಣ್ಣ ನೀರಾವರಿ ವಿಶೇಷ ಅನುದಾನ, 3 ಕೆರೆ ಕಾಮಗಾರಿಗಳು",
+"Rs 1.75 cr": "ರೂ 1.75 ಕೋಟಿ",
+"Got the standard Rs 25 crore in 2023-24, when it was already a ruling-party seat.": "2023-24ರಲ್ಲಿ ಸಾಮಾನ್ಯ ಮೊತ್ತವಾದ ರೂ 25 ಕೋಟಿ ಸಿಕ್ಕಿತು; ಆಗಲೇ ಇದು ಆಡಳಿತ ಪಕ್ಷದ ಕ್ಷೇತ್ರವಾಗಿತ್ತು.",
+"The Finance Department says the Rs 100 crore was sanctioned on 16 August 2024 \"on the request of the Lok Sabha member, Ballari\", who had been the seat's MLA until June 2024.": "ರೂ 100 ಕೋಟಿಯನ್ನು 16 ಆಗಸ್ಟ್ 2024ರಂದು \"ಬಳ್ಳಾರಿ ಲೋಕಸಭಾ ಸದಸ್ಯರ ಕೋರಿಕೆಯ ಮೇರೆಗೆ\" ಮಂಜೂರು ಮಾಡಲಾಯಿತು ಎಂದು ಆರ್ಥಿಕ ಇಲಾಖೆ ಹೇಳುತ್ತದೆ; ಆ ಸದಸ್ಯರು ಜೂನ್ 2024ರವರೆಗೆ ಈ ಕ್ಷೇತ್ರದ ಶಾಸಕರಾಗಿದ್ದರು.",
+"By department: Public Works 30, Transport 30, Minor Irrigation 21, Rural Development 11, Temples 6, Social Welfare 1, Tribal Welfare 1.": "ಇಲಾಖಾವಾರು: ಲೋಕೋಪಯೋಗಿ 30, ಸಾರಿಗೆ 30, ಸಣ್ಣ ನೀರಾವರಿ 21, ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ 11, ಮುಜರಾಯಿ 6, ಸಮಾಜ ಕಲ್ಯಾಣ 1, ಪರಿಶಿಷ್ಟ ಪಂಗಡಗಳ ಕಲ್ಯಾಣ 1.",
+"Not on the 2024-25 town special-grant list, and has no tourism works.": "2024-25ರ ಪಟ್ಟಣ ವಿಶೇಷ ಅನುದಾನ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ; ಪ್ರವಾಸೋದ್ಯಮ ಕಾಮಗಾರಿಗಳೂ ಇಲ್ಲ.",
+"In 2025-26 the seat gets Rs 50 crore under the Chief Minister's infrastructure programme.": "2025-26ರಲ್ಲಿ ಮುಖ್ಯಮಂತ್ರಿಗಳ ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮದಡಿ ಕ್ಷೇತ್ರಕ್ಕೆ ರೂ 50 ಕೋಟಿ.",
+"Q 1448 p. 1 and annexures; Q 1119; Q 1146 p. 82; Q 1009": "ಪ್ರ. 1448 ಪು. 1 ಮತ್ತು ಅನುಬಂಧಗಳು; ಪ್ರ. 1119; ಪ್ರ. 1146 ಪು. 82; ಪ್ರ. 1009",
+"Q 1119, 11.03.2025": "ಪ್ರ. 1119, 11.03.2025",
+"CM special grant by seat, two years: 150 / 125 / 100 against 25": "ಕ್ಷೇತ್ರವಾರು ಮುಖ್ಯಮಂತ್ರಿಗಳ ವಿಶೇಷ ಅನುದಾನ, ಎರಡು ವರ್ಷ: 25ರ ಎದುರು 150 / 125 / 100",
+"pp. 4-7": "ಪು. 4-7",
+"Q 1448, 08.12.2026": "ಪ್ರ. 1448, 08.12.2026",
+"Sandur's Rs 100 crore, its date and who asked; 2023-24 list; 2025-26 CMIDP for all seats": "ಸಂಡೂರಿನ ರೂ 100 ಕೋಟಿ, ಅದರ ದಿನಾಂಕ ಮತ್ತು ಕೋರಿದವರು ಯಾರು; 2023-24ರ ಪಟ್ಟಿ; ಎಲ್ಲ ಕ್ಷೇತ್ರಗಳ 2025-26ರ CMIDP",
+"p. 1; annexures 1-2": "ಪು. 1; ಅನುಬಂಧ 1-2",
+"Q 2844, 18.03.2026": "ಪ್ರ. 2844, 18.03.2026",
+"2024-25 rural-road special sanctions with order dates": "ಆದೇಶ ದಿನಾಂಕಗಳೊಂದಿಗೆ 2024-25ರ ಗ್ರಾಮೀಣ ರಸ್ತೆ ವಿಶೇಷ ಮಂಜೂರಾತಿಗಳು",
+"p. 39": "ಪು. 39",
+"Q 1009, 13.08.2025": "ಪ್ರ. 1009, 13.08.2025",
+"Rural-road releases by seat, 2023-24 and 2024-25": "ಕ್ಷೇತ್ರವಾರು ಗ್ರಾಮೀಣ ರಸ್ತೆ ಬಿಡುಗಡೆ, 2023-24 ಮತ್ತು 2024-25",
+"pp. 84-89": "ಪು. 84-89",
+"Q 1146, 13.03.2025": "ಪ್ರ. 1146, 13.03.2025",
+"Minor-irrigation and town special grants, 2024-25, with releases": "ಸಣ್ಣ ನೀರಾವರಿ ಮತ್ತು ಪಟ್ಟಣ ವಿಶೇಷ ಅನುದಾನ, 2024-25, ಬಿಡುಗಡೆ ವಿವರದೊಂದಿಗೆ",
+"pp. 82, 330": "ಪು. 82, 330",
+"Q 1612, 13.03.2026": "ಪ್ರ. 1612, 13.03.2026",
+"Town special grants, 2025-26: three towns": "ಪಟ್ಟಣ ವಿಶೇಷ ಅನುದಾನ, 2025-26: ಮೂರು ಪಟ್ಟಣಗಳು",
+"p. 29": "ಪು. 29",
+"Q 1502, 08.12.2026": "ಪ್ರ. 1502, 08.12.2026",
+"An ordinary seat, year by year: 25 / 10 / 50; the rain-relief order": "ಒಂದು ಸಾಮಾನ್ಯ ಕ್ಷೇತ್ರ, ವರ್ಷವಾರು: 25 / 10 / 50; ಮಳೆ ಹಾನಿ ಪರಿಹಾರದ ಆದೇಶ",
+"pp. 1, 3": "ಪು. 1, 3",
+"Q 280, 08.12.2026": "ಪ್ರ. 280, 08.12.2026",
+"CMIDP 2025-26: Rs 5,374.68 crore of Rs 9,175 crore released": "CMIDP 2025-26: ರೂ 9,175 ಕೋಟಿಯಲ್ಲಿ ರೂ 5,374.68 ಕೋಟಿ ಬಿಡುಗಡೆ",
+"p. 1; annexure 2": "ಪು. 1; ಅನುಬಂಧ 2",
+"Q 1394, 22.09.2021": "ಪ್ರ. 1394, 22.09.2021",
+"2019-20 special sanctions under the previous government": "ಹಿಂದಿನ ಸರ್ಕಾರದ ಅವಧಿಯ 2019-20ರ ವಿಶೇಷ ಮಂಜೂರಾತಿಗಳು",
+"pp. 29-35": "ಪು. 29-35",
+"Bengaluru South district website: \"Special Grants for Channapatna\", works with work-order dates": "ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಜಿಲ್ಲಾ ಜಾಲತಾಣ: \"ಚನ್ನಪಟ್ಟಣಕ್ಕೆ ವಿಶೇಷ ಅನುದಾನ\", ಕಾರ್ಯಾದೇಶ ದಿನಾಂಕಗಳಿರುವ ಕಾಮಗಾರಿಗಳು",
+"pp. 26-34": "ಪು. 26-34",
+"Record": "ದಾಖಲೆ",
+"Reported claim": "ವರದಿಯಾದ ಹೇಳಿಕೆ",
+"Event": "ಘಟನೆ",
+"Election code": "ನೀತಿ ಸಂಹಿತೆ",
+"Rs": "ರೂ",
+"cr": "ಕೋಟಿ",
+"crore": "ಕೋಟಿ",
+"orders": "ಆದೇಶಗಳು",
+"None": "ಇಲ್ಲ",
+"Sanctioned": "ಮಂಜೂರು",
+"Released": "ಬಿಡುಗಡೆ",
+"Sources": "ಮೂಲಗಳು",
+"Special grant by seat, Rs crore": "ಕ್ಷೇತ್ರವಾರು ವಿಶೇಷ ಅನುದಾನ, ರೂ ಕೋಟಿ",
+"Channapatna irrigation work orders by date, Rs crore": "ಚನ್ನಪಟ್ಟಣದ ನೀರಾವರಿ ಕಾರ್ಯಾದೇಶಗಳು ದಿನಾಂಕವಾರು, ರೂ ಕೋಟಿ",
+"Sanctioned against released, rural roads, 2024-25": "ಗ್ರಾಮೀಣ ರಸ್ತೆ: ಮಂಜೂರು ಮತ್ತು ಬಿಡುಗಡೆ, 2024-25"
+};</script>
 <script>
+let LANG = 'en';
+const T = x => (LANG === 'kn' && KN[x]) || x;
 const D = {
   size: [
     { l: 'Channapatna', v: 150, hot: 1, n: 'Two-year total, question 1119' },
@@ -324,7 +607,7 @@ const D = {
     ['Q 1502, 08.12.2026', '16assembly/pdf/08122026/1502.pdf', 'An ordinary seat, year by year: 25 / 10 / 50; the rain-relief order', 'pp. 1, 3'],
     ['Q 280, 08.12.2026', '16assembly/pdf/08122026/280.pdf', 'CMIDP 2025-26: Rs 5,374.68 crore of Rs 9,175 crore released', 'p. 1; annexure 2'],
     ['Q 1394, 22.09.2021', '', '2019-20 special sanctions under the previous government', 'pp. 29-35'],
-    ['District table, 29.04.2025', '', 'Bengaluru South district website: "Special Grants for Channapatna", works with work-order dates', 'pp. 26-34']
+    ['District table, 29.04.2025', 'https://bengalurusouth.nic.in/en/special-grants/', 'Bengaluru South district website: "Special Grants for Channapatna", works with work-order dates', 'pp. 26-34']
   ]
 };
 const NS = 'http://www.w3.org/2000/svg', KLA = 'https://kla.kar.nic.in/assembly/answers/';
@@ -336,49 +619,49 @@ function tipFor(box) {
 }
 // horizontal bars, label above each bar so long names never collide with values
 function bars(id, rows, opt = {}) {
-  const box = document.getElementById(id), W = Math.max(320, Math.min(720, box.clientWidth || 720)), rh = 46, pad = 6, max = opt.max || Math.max(...rows.map(r => r.v)) * 1.12;
-  const svg = el('svg', { viewBox: `0 0 ${W} ${rows.length * rh + pad}`, role: 'img', 'aria-label': opt.label || '' }), tip = tipFor(box);
+  const box = document.getElementById(id); box.innerHTML = ''; const W = Math.max(320, Math.min(720, box.clientWidth || 720)), rh = 46, pad = 6, max = opt.max || Math.max(...rows.map(r => r.v)) * 1.12;
+  const svg = el('svg', { viewBox: `0 0 ${W} ${rows.length * rh + pad}`, role: 'img', 'aria-label': T(opt.label || '') }), tip = tipFor(box);
   rows.forEach((r, i) => {
     const y = i * rh + pad, w = Math.max(r.v / max * (W - 175), 0), g = el('g', { class: 'row', tabindex: 0 });
     if (r.band) g.appendChild(el('rect', { x: 0, y: y - 3, width: W, height: rh - 2, rx: 6, fill: 'var(--band)' }));
-    g.appendChild(el('text', { x: r.band ? 8 : 0, y: y + 13, class: 'm' }, r.l));
+    g.appendChild(el('text', { x: r.band ? 8 : 0, y: y + 13, class: 'm' }, T(r.l)));
     if (r.v > 0) g.appendChild(el('rect', { class: 'bar', x: r.band ? 8 : 0, y: y + 20, width: w, height: 16, rx: 4, fill: r.hot ? 'var(--s1)' : 'var(--ctx)' }));
     else g.appendChild(el('line', { x1: r.band ? 8 : 0, x2: r.band ? 8 : 0, y1: y + 20, y2: y + 36, stroke: 'var(--muted)', 'stroke-width': 2 }));
-    g.appendChild(el('text', { x: (r.band ? 8 : 0) + w + 8, y: y + 33, class: 'v' }, r.v > 0 ? 'Rs ' + fmt(r.v) + ' cr' + (r.c ? ' · ' + r.c + ' orders' : '') : 'None'));
+    g.appendChild(el('text', { x: (r.band ? 8 : 0) + w + 8, y: y + 33, class: 'v' }, r.v > 0 ? T('Rs') + ' ' + fmt(r.v) + ' ' + T('cr') + (r.c ? ' · ' + r.c + ' ' + T('orders') : '') : T('None')));
     const h = el('rect', { x: 0, y: y - 3, width: W, height: rh - 2, fill: 'transparent' }); g.appendChild(h);
-    const html = `<b>${r.l}</b><br>${r.v > 0 ? 'Rs ' + fmt(r.v) + ' crore' : 'None'}${r.n ? '<br>' + r.n : ''}`;
+    const html = `<b>${T(r.l)}</b><br>${r.v > 0 ? T('Rs') + ' ' + fmt(r.v) + ' ' + T('crore') : T('None')}${r.n ? '<br>' + T(r.n) : ''}`;
     g.addEventListener('mousemove', e => tip.show(e, html)); g.addEventListener('mouseleave', tip.hide);
     svg.appendChild(g);
   });
   box.appendChild(svg);
 }
 function pairs(id, rows) {
-  const box = document.getElementById(id), W = Math.max(320, Math.min(720, box.clientWidth || 720)), rh = 66, max = 44, svg = el('svg', { viewBox: `0 0 ${W} ${rows.length * rh}`, role: 'img', 'aria-label': 'Sanctioned against released, rural roads, 2024-25' }), tip = tipFor(box);
+  const box = document.getElementById(id); box.innerHTML = ''; const W = Math.max(320, Math.min(720, box.clientWidth || 720)), rh = 66, max = 44, svg = el('svg', { viewBox: `0 0 ${W} ${rows.length * rh}`, role: 'img', 'aria-label': T('Sanctioned against released, rural roads, 2024-25') }), tip = tipFor(box);
   rows.forEach((r, i) => {
     const y = i * rh, g = el('g', { class: 'row', tabindex: 0 }), sc = v => v / max * (W - 110);
-    g.appendChild(el('text', { x: 0, y: y + 14, class: 'm' }, r.l));
+    g.appendChild(el('text', { x: 0, y: y + 14, class: 'm' }, T(r.l)));
     g.appendChild(el('rect', { class: 'bar', x: 0, y: y + 21, width: sc(r.a), height: 14, rx: 4, fill: 'var(--s1)' }));
-    g.appendChild(el('text', { x: sc(r.a) + 8, y: y + 33, class: 'v' }, 'Rs ' + fmt(r.a) + ' cr'));
+    g.appendChild(el('text', { x: sc(r.a) + 8, y: y + 33, class: 'v' }, T('Rs') + ' ' + fmt(r.a) + ' ' + T('cr')));
     g.appendChild(el('rect', { class: 'bar', x: 0, y: y + 37, width: Math.max(sc(r.b), 2), height: 14, rx: 4, fill: 'var(--s2)' }));
-    g.appendChild(el('text', { x: Math.max(sc(r.b), 2) + 8, y: y + 49, class: 'v' }, 'Rs ' + fmt(r.b) + ' cr' + (r.bn ? ' (' + r.bn + ')' : '')));
-    const html = `<b>${r.l}</b><br>Sanctioned: Rs ${fmt(r.a)} crore<br>Released: Rs ${fmt(r.b)} crore (${Math.round(r.b / r.a * 100)}%)`;
+    g.appendChild(el('text', { x: Math.max(sc(r.b), 2) + 8, y: y + 49, class: 'v' }, T('Rs') + ' ' + fmt(r.b) + ' ' + T('cr') + (r.bn ? ' (' + T(r.bn) + ')' : '')));
+    const html = `<b>${T(r.l)}</b><br>${T('Sanctioned')}: ${T('Rs')} ${fmt(r.a)} ${T('crore')}<br>${T('Released')}: ${T('Rs')} ${fmt(r.b)} ${T('crore')} (${Math.round(r.b / r.a * 100)}%)`;
     g.appendChild(el('rect', { x: 0, y, width: W, height: rh - 4, fill: 'transparent' }));
     g.addEventListener('mousemove', e => tip.show(e, html)); g.addEventListener('mouseleave', tip.hide);
     svg.appendChild(g);
   });
   box.appendChild(svg);
 }
-bars('c-size', D.size, { label: 'Special grant by seat, Rs crore' });
-bars('c-wo', D.wo, { label: 'Channapatna irrigation work orders by date, Rs crore' });
-pairs('c-rel', D.rel);
+function charts() { bars('c-size', D.size, { label: 'Special grant by seat, Rs crore' }); bars('c-wo', D.wo, { label: 'Channapatna irrigation work orders by date, Rs crore' }); pairs('c-rel', D.rel) }
+charts();
 
 // timeline
 const TAG = { rec: ['Record', 't-rec'], claim: ['Reported claim', 't-claim'], mark: ['Event', 't-gap'], code: ['Election code', 't-claim'] };
+let TLF = 'all';
 function drawTl(f) {
-  let mo = '', h = '';
+  TLF = f; let mo = '', h = '';
   D.tl.filter(e => f === 'all' || (f === 'rec' ? e.k !== 'claim' : e.s.includes(f))).forEach(e => {
-    if (e.mo !== mo) { mo = e.mo; h += `<div class="mo">${mo}</div>` }
-    h += `<div class="ev ${e.k}">${e.amt ? `<span class="amt">${e.amt}</span>` : ''}<span class="d">${e.d}</span><span class="tag ${TAG[e.k][1]}">${TAG[e.k][0]}</span><br><b class="t">${e.t}</b><p>${e.x} <span class="src" style="display:inline">Source: ${e.src}.</span></p></div>`;
+    if (e.mo !== mo) { mo = e.mo; h += `<div class="mo">${T(mo)}</div>` }
+    h += `<div class="ev ${e.k}">${e.amt ? `<span class="amt">${T(e.amt)}</span>` : ''}<span class="d">${T(e.d)}</span><span class="tag ${TAG[e.k][1]}">${T(TAG[e.k][0])}</span><br><b class="t">${T(e.t)}</b><p>${T(e.x)} <span class="src" style="display:inline">${T('Source')}: ${T(e.src)}.</span></p></div>`;
   });
   document.getElementById('tl').innerHTML = h;
 }
@@ -389,27 +672,55 @@ drawTl('all');
 
 // seat files
 const tabs = document.getElementById('seat-tabs'), pane = document.getElementById('seat-pane');
+let SEAT = 'Channapatna';
 function seat(n) {
-  const s = D.seats[n];
-  pane.innerHTML = `<h3>${n}</h3><div class="file">${s.f.map(x => `<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div><ul>${s.li.map(x => `<li>${x}</li>`).join('')}</ul><p class="src">Sources: ${s.src}.</p>`;
-  tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', String(b.textContent === n)));
+  SEAT = n; const s = D.seats[n];
+  pane.innerHTML = `<h3>${T(n)}</h3><div class="file">${s.f.map(x => `<div><b>${T(x[0])}</b><span>${T(x[1])}</span></div>`).join('')}</div><ul>${s.li.map(x => `<li>${T(x)}</li>`).join('')}</ul><p class="src">${T('Sources')}: ${T(s.src)}.</p>`;
+  tabs.querySelectorAll('button').forEach(b => { b.setAttribute('aria-selected', String(b.dataset.n === n)); b.textContent = T(b.dataset.n) });
 }
-Object.keys(D.seats).forEach(n => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.textContent = n; b.addEventListener('click', () => seat(n)); tabs.appendChild(b) });
+Object.keys(D.seats).forEach(n => { const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.n = n; b.textContent = n; b.addEventListener('click', () => seat(n)); tabs.appendChild(b) });
 seat('Channapatna');
 
-document.querySelector('#src-tab tbody').innerHTML = D.src.map(s => `<tr><td>${s[1] ? `<a href="${KLA + s[1]}" target="_blank" rel="noopener">${s[0]}</a>` : s[0]}</td><td>${s[2]}</td><td>${s[3]}</td></tr>`).join('');
+function srcTab() { document.querySelector('#src-tab tbody').innerHTML = D.src.map(s => `<tr><td>${s[1] ? `<a href="${/^http/.test(s[1]) ? s[1] : KLA + s[1]}" target="_blank" rel="noopener">${T(s[0])}</a>` : T(s[0])}</td><td>${T(s[2])}</td><td>${T(s[3])}</td></tr>`).join('') }
+srcTab();
 
+// static text: any element whose own text is a key of KN is switched with the language
+const SKIP = '#tl, #seat-pane, #seat-tabs, #src-tab tbody, .chart, .lang, script, style';
+function statics() {
+  const out = [], taken = new Set();
+  document.querySelectorAll('.wrap *').forEach(e => {
+    if (e.closest(SKIP) || e.hasAttribute('data-kn')) return;
+    for (let a = e.parentElement; a; a = a.parentElement) if (taken.has(a)) return;
+    const own = [...e.childNodes].some(n => n.nodeType === 3 && /[A-Za-z]/.test(n.textContent));
+    if (!own) return;
+    taken.add(e); out.push(e);
+  });
+  return out;
+}
 (function () {
-  const els = [...document.querySelectorAll('[data-kn]')];
+  const els = [...document.querySelectorAll('[data-kn]')], st = statics();
   els.forEach(e => { e.dataset.en = e.innerHTML });
+  st.forEach(e => { e._en = e.innerHTML; e._k = e.innerHTML.trim() });
+  if (location.hash === '#audit') {
+    const keys = [], add = x => { if (typeof x === 'string' && /[A-Za-z]/.test(x) && !keys.includes(x)) keys.push(x) };
+    st.forEach(e => add(e._k));
+    const walk = o => { if (typeof o === 'string') add(o); else if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') Object.values(o).forEach(walk) };
+    walk(D.size); walk(D.wo); walk(D.rel); walk(D.tl.map(e => [e.mo, e.d, e.amt, e.t, e.x, e.src])); Object.keys(D.seats).forEach(add); walk(Object.values(D.seats)); D.src.forEach(r => { add(r[0]); add(r[2]); add(r[3]) });
+    Object.values(TAG).forEach(t => add(t[0]));
+    ['Rs', 'cr', 'crore', 'orders', 'None', 'Sanctioned', 'Released', 'Source', 'Sources', 'Special grant by seat, Rs crore', 'Channapatna irrigation work orders by date, Rs crore', 'Sanctioned against released, rural roads, 2024-25'].forEach(add);
+    const pre = document.createElement('textarea'); pre.id = 'audit'; pre.value = JSON.stringify({ all: keys, missing: keys.filter(k => !KN[k]) }); pre.textContent = pre.value; document.body.innerHTML = ''; document.body.appendChild(pre); return;
+  }
   function set(l) {
-    document.documentElement.lang = l;
+    LANG = l; document.documentElement.lang = l;
     els.forEach(e => { e.innerHTML = l === 'kn' ? e.dataset.kn : e.dataset.en; e.classList.toggle('kn', l === 'kn') });
+    st.forEach(e => { const k = KN[e._k]; e.innerHTML = l === 'kn' && k ? k : e._en; e.classList.toggle('kn', l === 'kn' && !!k) });
+    charts(); drawTl(TLF); seat(SEAT); srcTab();
     document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
     try { localStorage.setItem('lang', l) } catch (e) {}
   }
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => set(b.dataset.l)));
   let saved = 'en'; try { saved = localStorage.getItem('lang') || 'en' } catch (e) {}
+  if (/[?&]lang=kn/.test(location.search)) saved = 'kn';
   if (saved === 'kn') set('kn');
 })();
 </script>
