@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="On the record: what Karnataka's auditors and legislature committees have found about public money and public land, with every figure linked to the document.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="On the record · Gandaberunda">
+<meta property="og:description" content="Findings of Karnataka's own auditors and legislature committees on public money and land, figure by figure, with links.">
+<meta property="og:url" content="https://jarvisss007.github.io/know-your-mla/record.html">
+<meta property="og:image" content="https://jarvisss007.github.io/know-your-mla/brand/gandaberunda-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>On the record · Gandaberunda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --fg: #161a22; --muted: #5b6474; --line: #dde1e8;
+  --red: #c21f30; --redbg: #fbe9eb; --yellow: #f2b705; --chip: #eef0f4; --ok: #1a8f4c; --amber: #b45309; --amberbg: #fff4cc;
+  --display: "Space Grotesk", "Noto Sans Kannada", system-ui, sans-serif;
+  --body: "Noto Sans Kannada", system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11141a; --surface: #1a1e27; --fg: #eceef2; --muted: #9aa3b2; --line: #2b313d;
+  --red: #ef5261; --redbg: #3a1d22; --yellow: #f5c93a; --chip: #232835; --ok: #4fcf86; --amber: #f0a04b; --amberbg: #3a2f14; color-scheme: dark } }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6 }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 20px 16px 60px }
+header.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 28px }
+header.top a.home { color: var(--fg); text-decoration: none; font-family: var(--display); font-weight: 700 }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden }
+.lang button { font: inherit; font-size: .9rem; padding: 6px 14px; border: 0; background: var(--surface); color: var(--fg); cursor: pointer }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg) }
+h1, h2, h3 { font-family: var(--display); line-height: 1.25; margin: 0; text-wrap: balance }
+h1 { font-size: clamp(30px, 6vw, 44px) }
+h2 { font-size: 24px; margin: 48px 0 10px }
+h3 { font-size: 17px }
+a { color: inherit }
+.lede { color: var(--muted); max-width: 66ch; margin: 12px 0 0 }
+.note { color: var(--muted); font-size: 14.5px; max-width: 70ch; margin: 0 0 14px }
+.keyfig { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 24px 0 0 }
+.keyfig div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px }
+.keyfig b { display: block; font-family: var(--display); font-size: 26px }
+.keyfig span { color: var(--muted); font-size: 14px }
+.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px }
+.card p { margin: 4px 0 0; color: var(--muted); font-size: 14.5px }
+.card .n { font-family: var(--display); font-weight: 700; color: var(--red) }
+.ctl { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px }
+.ctl input, .ctl select { font: inherit; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--fg); min-width: 0 }
+.ctl input { flex: 1 1 220px }
+.row { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 0 0 8px }
+.row.flag { border-left: 4px solid var(--red) }
+.rh { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap }
+.rh b { font-family: var(--display); font-size: 17px }
+.rh span { color: var(--muted); font-size: 13.5px }
+.nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 8px 0 }
+.nums div { font-size: 13px; color: var(--muted) }
+.nums div b { display: block; font-family: var(--display); font-size: 17px; color: var(--fg) }
+.bar { height: 10px; border-radius: 5px; background: var(--chip); overflow: hidden }
+.bar i { display: block; height: 100%; background: var(--ok) }
+.bar.low i { background: var(--red) } .bar.mid i { background: var(--yellow) }
+.barl { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); margin-top: 3px }
+.tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin: 6px 6px 0 0 }
+.tag.g { background: rgba(26,143,76,.15); color: var(--ok) } table.wl td, table.wl th { text-align: left; white-space: normal; vertical-align: top } table.wl .num { white-space: nowrap; text-align: right } table.wl .tag { margin: 0; white-space: nowrap } .tag.r { background: var(--redbg); color: var(--red) } .tag.a { background: var(--amberbg); color: var(--amber) }
+details.yr { margin-top: 8px; font-size: 13.5px } details.yr summary { cursor: pointer; color: var(--muted) }
+.tw { overflow-x: auto } table { border-collapse: collapse; width: 100%; font-size: 13.5px }
+th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--line); white-space: nowrap } th:first-child, td:first-child { text-align: left }
+th { color: var(--muted); font-weight: 600 }
+.more { font: inherit; padding: 10px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--fg); cursor: pointer; margin-top: 6px }
+.seatbox { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; min-height: 60px }
+.seatbox h3 { margin-bottom: 6px } .seatbox p { margin: 6px 0 0; font-size: 15px }
+.case { border-left: 4px solid var(--red); background: var(--redbg); border-radius: 10px; padding: 10px 12px; margin: 0 0 8px; font-size: 14.5px }
+.case b { font-family: var(--display); font-size: 17px; color: var(--red) }
+.case .st { display: block; color: var(--muted); font-size: 13px; margin-top: 2px }
+ol.do { padding-left: 20px; max-width: 70ch } ol.do li { margin: 0 0 8px }
+.src { color: var(--muted); font-size: 13.5px } .src li { margin: 0 0 4px }
+.cta { display: inline-block; background: var(--fg); color: var(--bg); text-decoration: none; padding: 10px 16px; border-radius: 10px; font-weight: 600; margin: 6px 8px 0 0 }
+@media (max-width: 520px) { .nums { grid-template-columns: 1fr 1fr } }
+</style>
+<style>.src{color:var(--muted);font-size:14px;margin:-4px 0 8px}.wrap ul{padding-left:20px}.wrap li{margin:0 0 8px;max-width:75ch}table.wl td:first-child{white-space:nowrap}.srcl li{margin:0 0 4px}</style>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="home" href="./">← Gandaberunda</a>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="kn" aria-pressed="false">ಕನ್ನಡ</button></div>
+</header>
+<p class="kick" data-kn="ಅಧಿಕೃತ ವರದಿಗಳು">Official findings</p>
+<h1 data-kn="ಅಧಿಕೃತ &lt;em&gt;ದಾಖಲೆ&lt;/em&gt;">On the <em>record</em></h1>
+<p class="lede" data-kn="ಸಾರ್ವಜನಿಕ ಹಣ ಮತ್ತು ಸರ್ಕಾರಿ ಜಮೀನಿನ ಬಗ್ಗೆ ರಾಜ್ಯದ ಲೆಕ್ಕಪರಿಶೋಧಕರು ಮತ್ತು ವಿಧಾನಮಂಡಲದ ಸಮಿತಿಗಳು ಬರೆದಿಟ್ಟಿರುವುದು ಇಲ್ಲಿದೆ. ಕೆಳಗಿನ ಪ್ರತಿ ಅಂಕಿಯೂ ಅವರದೇ; ನಾವು ಅದನ್ನು ದಾಖಲೆಯ ಪುಟದಲ್ಲಿ ಓದಿ, ದಾಖಲೆಯ ಕೊಂಡಿಯೊಂದಿಗೆ ಕೊಟ್ಟಿದ್ದೇವೆ.">What the State's own auditors and its legislature's committees have put in writing about public money and public land. Every figure below is theirs, read by us on the page, with a link to the document.</p>
+<p class="note" data-kn="ಸಮಿತಿಯ ಅಭಿಪ್ರಾಯ ಅಥವಾ ಲೆಕ್ಕಪರಿಶೋಧನಾ ಕಂಡಿಕೆ ನ್ಯಾಯಾಲಯದ ತೀರ್ಪಲ್ಲ. ಯಾವುದೇ ವ್ಯಕ್ತಿ ತಪ್ಪು ಮಾಡಿದ್ದಾರೆ ಎಂದು ಈ ಪುಟ ಹೇಳುವುದಿಲ್ಲ. ಯಾವುದೇ ಅಧಿಕಾರಿ, ಗುತ್ತಿಗೆದಾರ ಅಥವಾ ಖಾಸಗಿ ವ್ಯಕ್ತಿಯ ಹೆಸರು ಈ ಪುಟದಲ್ಲಿಲ್ಲ.">A committee finding or an audit paragraph is not a court verdict. Nothing here says any person did wrong. No officer, contractor or private person is named on this page.</p>
+
+<h2 id="company" data-kn="1. ಟೆಂಡರ್ ಇಲ್ಲದೆ ಕಾಮಗಾರಿ ಪಡೆಯುವ ಸಂಸ್ಥೆ: ದಿನಾಂಕವಾರು ಆರು ಹಂತಗಳು">1. The no-tender works company: six dated steps</h2>
+<p data-kn="ಕರ್ನಾಟಕ ಗ್ರಾಮೀಣ ಮೂಲಭೂತ ಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿ ನಿಯಮಿತ (ಕೆಆರ್‌ಐಡಿಎಲ್) ಟೆಂಡರ್ ಇಲ್ಲದೆ ಸರ್ಕಾರಿ ಕಾಮಗಾರಿಗಳನ್ನು ಪಡೆಯುತ್ತದೆ. ಅದರ ಬಗ್ಗೆ ರಾಜ್ಯದ ದಾಖಲೆಗಳೇ ಹೇಳಿರುವುದು ಕ್ರಮವಾಗಿ ಇಲ್ಲಿದೆ.">Karnataka Rural Infrastructure Development Limited takes public works without tender. This is what the State's own documents said about it, in order.</p>
+<table class="wl">
+<thead><tr><th data-kn="ಯಾವಾಗ">When</th><th data-kn="ಯಾರು">Who</th><th data-kn="ದಾಖಲೆ ಏನು ಹೇಳುತ್ತದೆ">What the document says</th></tr></thead>
+<tbody>
+<tr><td data-kn="ಫೆಬ್ರವರಿ 2023">February 2023</td><td data-kn="ಭಾರತದ ಮಹಾಲೆಕ್ಕಪರಿಶೋಧಕರು (ಸಿಎಜಿ)">Comptroller and Auditor General</td><td data-kn="2016ರಿಂದ 2021ರ ಅವಧಿಯ ಕಾರ್ಯನಿರ್ವಹಣಾ ಲೆಕ್ಕಪರಿಶೋಧನೆ ವಿಧಾನಮಂಡಲದಲ್ಲಿ ಮಂಡನೆಯಾಯಿತು. ಟೆಂಡರ್ ಇಲ್ಲದೆ ಸಂಸ್ಥೆಗೆ ಕೊಟ್ಟ ಕಾಮಗಾರಿಗಳನ್ನು ವಾಸ್ತವದಲ್ಲಿ ನೋಂದಾಯಿತ ಗುತ್ತಿಗೆದಾರರೇ ಮಾಡುತ್ತಾರೆ ಎಂದೂ, ಸಂಸ್ಥೆಯಲ್ಲಿ ಗುಣಮಟ್ಟ ನಿಯಂತ್ರಣ ವ್ಯವಸ್ಥೆಯೇ ಇಲ್ಲ ಎಂದೂ ಅದು ಹೇಳುತ್ತದೆ.">A performance audit for 2016 to 2021 is laid before the legislature. It says works given to the company without tender are in practice done by registered contractors, and that the company's quality control system "is non-existent".</td></tr>
+<tr><td data-kn="ಡಿಸೆಂಬರ್ 2023">December 2023</td><td data-kn="ವಿಧಾನಮಂಡಲದ ಸಾರ್ವಜನಿಕ ಉದ್ಯಮಗಳ ಸಮಿತಿ">Legislature's Committee on Public Undertakings</td><td data-kn="ಸಮಿತಿಯ 136ನೇ ವರದಿ ಈ ಲೆಕ್ಕಪರಿಶೋಧನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ, ಸಂಸ್ಥೆಯ ಬಳಿ ಇರುವ ₹238.89 ಕೋಟಿ ಬಡ್ಡಿಯನ್ನು ಸರ್ಕಾರಕ್ಕೆ ಪಾವತಿಸಬೇಕು ಎಂದು ಕೇಳಿತು.">Its 136th report takes up the audit and asks for ₹238.89 crore of interest held by the company to be paid to the Government.</td></tr>
+<tr><td data-kn="ಫೆಬ್ರವರಿ 2024">February 2024</td><td data-kn="ಸರ್ಕಾರ, ವಿಧಾನ ಪರಿಷತ್ತಿನಲ್ಲಿ">Government, in the Legislative Council</td><td data-kn="₹2 ಕೋಟಿವರೆಗಿನ ಕಾಮಗಾರಿಗಳನ್ನು ಪ್ರತಿಯೊಂದಕ್ಕೂ ಅನುಮೋದನೆ ಪಡೆದು ಕೊಡಲಾಗುತ್ತದೆ; ಆದ್ದರಿಂದ ಟೆಂಡರ್ ವಿನಾಯಿತಿಯಡಿ ನಿಯಮ ಉಲ್ಲಂಘನೆಯ ಪ್ರಕರಣಗಳು ಇಲ್ಲ ಎಂದು ಸರ್ಕಾರ ಉತ್ತರಿಸಿತು.">Works up to ₹2 crore are given with approval for each, so "there are no cases of rules being flouted" under the tender exemption.</td></tr>
+<tr><td data-kn="ಜನವರಿ 2026">January 2026</td><td data-kn="ಸಾರ್ವಜನಿಕ ಉದ್ಯಮಗಳ ಸಮಿತಿ">Committee on Public Undertakings</td><td data-kn="136ನೇ ವರದಿಯ ಶಿಫಾರಸುಗಳ ಮೇಲೆ ಕೈಗೊಂಡ ಕ್ರಮದ ಬಗ್ಗೆ ಚರ್ಚಿಸಲು ಸಮಿತಿ ಸಭೆ ಸೇರಿತು. ಸಭೆಯ ಫಲಿತಾಂಶ ಪ್ರಕಟವಾಗಿಲ್ಲ.">The committee meets to discuss action taken on the recommendations of its 136th report. No outcome is published.</td></tr>
+<tr><td data-kn="ಆಗಸ್ಟ್ 2026">August 2026</td><td data-kn="ಸರ್ಕಾರ, ವಿಧಾನ ಪರಿಷತ್ತಿನಲ್ಲಿ">Government, in the Legislative Council</td><td data-kn="ಮೂರು ವರ್ಷಗಳಲ್ಲಿ, ಕಾಮಗಾರಿ ಮಾಡದೆ ನಕಲಿ ಬಿಲ್ಲುಗಳ ಮೇಲೆ ಹಣ ಡ್ರಾ ಮಾಡಿದ, ಸಂಸ್ಥೆಯ ಅಧಿಕಾರಿಗಳು ಭಾಗಿಯಾದ ಐದು ಪ್ರಕರಣಗಳು ಗಮನಕ್ಕೆ ಬಂದಿವೆ: ಕಲಬುರಗಿ, ಕೊಪ್ಪಳ, ಬೆಂಗಳೂರು ನಗರ, ದಾವಣಗೆರೆ ಮತ್ತು ವಿಜಯನಗರ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಒಟ್ಟು ₹31.40 ಕೋಟಿ. ವಸೂಲಾತಿಗೆ ಕ್ರಮ ವಹಿಸಲಾಗುತ್ತಿದೆ ಎಂದು ಉತ್ತರ ಹೇಳುತ್ತದೆ; ವಸೂಲಾದ ಮೊತ್ತವನ್ನು ಹೇಳಿಲ್ಲ.">In three years, five cases have come to notice where money was drawn on fake bills without works being carried out, with the company's officers involved: ₹31.40 crore across Kalaburagi, Koppal, Bengaluru Urban, Davanagere and Vijayanagara. Recovery "is being pursued"; no amount recovered is stated.</td></tr>
+<tr><td data-kn="ಡಿಸೆಂಬರ್ 2026">December 2026</td><td data-kn="ಸರ್ಕಾರ, ವಿಧಾನ ಪರಿಷತ್ತಿನಲ್ಲಿ">Government, in the Legislative Council</td><td data-kn="ಆರನೇ ಪ್ರಕರಣ, ಕೊಡಗಿನಲ್ಲಿ: ಲೆಕ್ಕ ಒಪ್ಪಿಸದೆ ಮತ್ತು ಕಾಮಗಾರಿ ಮಾಡದೆ ₹2.23 ಕೋಟಿ ಖರ್ಚು ತೋರಿಸಲಾಗಿದೆ ಎಂಬ ವರದಿಯನ್ನು ಸಂಸ್ಥೆಯದೇ ಆದೇಶ ದಾಖಲಿಸಿದೆ. ವಿಚಾರಣೆ ನಡೆಯುತ್ತಿದೆ.">A sixth case, in Kodagu: the company's own order records a report of ₹2.23 crore shown as spent "without rendering accounts and without carrying out works". An inquiry is in progress.</td></tr>
+</tbody></table>
+<p class="note" data-kn="ಈ ಉತ್ತರಗಳಲ್ಲಿ ಆರೋಪ ಸಾಬೀತಾಗಿದೆ ಎಂದರೆ ಇಲಾಖಾ ವಿಚಾರಣೆಯಲ್ಲಿ, ನ್ಯಾಯಾಲಯದಲ್ಲಲ್ಲ. ₹31.40 ಕೋಟಿ ಎಂಬುದು ಉತ್ತರದಲ್ಲಿರುವ ಐದು ಜಿಲ್ಲೆಗಳ ಅಂಕಿಗಳನ್ನು ನಾವು ಕೂಡಿಸಿದ ಮೊತ್ತ. ಕಚೇರಿವಾರು ಅಂಕಿಗಳು &lt;a href=&quot;works.html&quot;&gt;ಕಾಮಗಾರಿ ಪರಿಶೀಲನೆ&lt;/a&gt; ಪುಟದಲ್ಲಿವೆ.">"Held proved" in these replies means a departmental inquiry, not a court. The ₹31.40 crore is our sum of the five district figures in the reply. Office-by-office figures are on the <a href="works.html">Works check</a> page.</p>
+
+<h2 id="quarry" data-kn="2. ಕಲ್ಲು ಮತ್ತು ಮರಳು ಗಣಿಗಾರಿಕೆ">2. Stone and sand quarrying</h2>
+<p class="src" data-kn="ಸಾರ್ವಜನಿಕ ಲೆಕ್ಕಪತ್ರಗಳ ಸಮಿತಿ, 15ನೇ ವಿಧಾನಸಭೆಯ 11ನೇ ವರದಿ, 21 ಫೆಬ್ರವರಿ 2023ರಂದು ಮಂಡನೆ. ಮಾದರಿಯಾಗಿ ಆಯ್ದ ಒಂಬತ್ತು ಜಿಲ್ಲೆಗಳಲ್ಲಿ 2014ರಿಂದ 2018ರವರೆಗಿನ ಗಣಿ ಗುತ್ತಿಗೆಗಳ ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ಮೇಲೆ.">Public Accounts Committee, 11th report of the 15th Assembly, laid 21 February 2023, on an audit of quarry leases from 2014 to 2018 in nine sampled districts.</p>
+<ul>
+<li data-kn="&lt;b&gt;₹191.96 ಕೋಟಿ ಬಾಕಿ, ₹5.60 ಕೋಟಿ ವಸೂಲಿ.&lt;/b&gt; ಇಲಾಖೆ ಪತ್ತೆ ಮಾಡದಿದ್ದ 85 ಅನಧಿಕೃತ ಗಣಿಗಾರಿಕೆ ಪ್ರಕರಣಗಳು ಜಂಟಿ ತಪಾಸಣೆಯಲ್ಲಿ ಕಂಡುಬಂದವು. ರಾಜಧನ, ಖನಿಜದ ಮೌಲ್ಯ ಮತ್ತು ದಂಡ ಸೇರಿ ₹191.96 ಕೋಟಿ. ಸುಮಾರು ನಾಲ್ಕು ವರ್ಷಗಳ ನಂತರ ಇಲಾಖೆ ವಸೂಲಿ ಮಾಡಿದ್ದು ₹5.60 ಕೋಟಿ. ಸಮಿತಿ ತೀವ್ರ ಅಸಮಾಧಾನ ದಾಖಲಿಸಿತು, ಕ್ರಮ ಕೈಗೊಳ್ಳುವಲ್ಲಿ ಇಲಾಖೆ ಸಂಪೂರ್ಣ ವಿಫಲವಾಗಿದೆ ಎಂದಿತು, ಮತ್ತು ಬಾಕಿ ₹186.35 ಕೋಟಿಯನ್ನು ಬಡ್ಡಿ ಸಹಿತ ಮೂರು ತಿಂಗಳಲ್ಲಿ ವಸೂಲಿ ಮಾಡಲು ಸೂಚಿಸಿತು."><b>₹191.96 crore due, ₹5.60 crore recovered.</b> Joint inspections found 85 cases of unauthorised quarrying the department had not detected. Royalty, value and penalty came to ₹191.96 crore. About four years later the department had recovered ₹5.60 crore. The committee recorded "deep dissatisfaction", said the department "has completely failed" to act, and ordered the balance of ₹186.35 crore recovered with interest within three months.</li>
+<li data-kn="&lt;b&gt;ಆಕಾಶದಿಂದ ಒಂದು ತಾಲ್ಲೂಕು.&lt;/b&gt; ಲೆಕ್ಕಪರಿಶೋಧಕರು ನೇಮಿಸಿದ ರಾಷ್ಟ್ರೀಯ ವಿಜ್ಞಾನ ಸಂಸ್ಥೆ ಚಿಕ್ಕಬಳ್ಳಾಪುರ ತಾಲ್ಲೂಕನ್ನು ಅಧ್ಯಯನ ಮಾಡಿ, 115 ಹೆಕ್ಟೇರ್‌ನಲ್ಲಿ ಪರವಾನಗಿ ಇಲ್ಲದ 532 ಗಣಿ ಸ್ಥಳಗಳನ್ನು ಗುರುತಿಸಿತು. ಆ ಕಲ್ಲನ್ನು ಸಾಗಿಸಲು ಸುಮಾರು 65 ಲಕ್ಷ ಲಾರಿ ಲೋಡ್ ಬೇಕಾಗುತ್ತಿತ್ತು. ಹತ್ತು ವರ್ಷಗಳಲ್ಲಿ ಇಲಾಖೆ 250 ವಾಹನಗಳಿಗೆ ದಂಡ ಹಾಕಿ ₹42.92 ಲಕ್ಷ ಸಂಗ್ರಹಿಸಿತು."><b>One taluk from the air.</b> A national science institute engaged by the auditors studied Chikkaballapur taluk and found 532 unlicensed quarry sites over 115 hectares. Moving that stone would have needed about 65 lakh truck-loads. In ten years the department penalised 250 vehicles and collected ₹42.92 lakh.</li>
+<li data-kn="&lt;b&gt;ಬಫರ್ ವಲಯ.&lt;/b&gt; ತಪಾಸಣೆ ಮಾಡಿದ 260 ಗಣಿಗಳಲ್ಲಿ 244 ಗಣಿಗಳು ಬಫರ್ ವಲಯ ಬಿಟ್ಟಿರಲಿಲ್ಲ. ಆ ವಲಯದಿಂದ ತೆಗೆದ ಕಲ್ಲಿನ ರಾಜಧನ: ₹50.83 ಕೋಟಿ."><b>Buffer strips.</b> Of 260 quarries inspected, 244 kept no buffer strip. Royalty on the stone in those strips: ₹50.83 crore.</li>
+<li data-kn="&lt;b&gt;ಗದಗದಲ್ಲಿ ಮರಳು.&lt;/b&gt; ನಾಲ್ವರು ಪರವಾನಗಿದಾರರಿಂದ ₹12.33 ಕೋಟಿಯನ್ನು ಕೇಳಲೇ ಇಲ್ಲ; ಅನುಮತಿ 1.5 ಮೀಟರ್ ಇದ್ದಲ್ಲಿ ಅವರು 10 ಮೀಟರ್‌ವರೆಗೂ ಅಗೆದಿದ್ದರು."><b>Sand in Gadag.</b> ₹12.33 crore was never demanded from four permit-holders, who dug to as much as 10 metres where 1.5 was permitted.</li>
+<li data-kn="&lt;b&gt;ಸ್ಫೋಟಕಗಳು.&lt;/b&gt; 250 ಗಣಿಗಳಲ್ಲಿ 209ಕ್ಕೆ ಸ್ಫೋಟಕ್ಕೆ ಅನುಮತಿ ಇರಲಿಲ್ಲ, ಮತ್ತು ಬಳಸಿದ ಸ್ಫೋಟಕಗಳ ದಾಖಲೆ ಯಾವ ಕಚೇರಿಯಲ್ಲೂ ಇರಲಿಲ್ಲ. ಮೂರು ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಕಾರ್ಮಿಕರು ಮೃತಪಟ್ಟ ಬಗ್ಗೆ ಸಮಿತಿ ತೀವ್ರ ವಿಷಾದ ದಾಖಲಿಸಿತು."><b>Explosives.</b> 209 of 250 quarries had no clearance for blasting, and no office held any record of the explosives used. The committee recorded "deep sorrow" at the deaths of labourers in three districts.</li>
+</ul>
+<p class="note" data-kn="ರಾಜ್ಯಾದ್ಯಂತ ನಷ್ಟ ವರ್ಷಕ್ಕೆ ₹18,000ರಿಂದ 20,000 ಕೋಟಿ ಇರಬಹುದು ಎಂದು ಸಮಿತಿ ತನ್ನ ಅಭಿಪ್ರಾಯವನ್ನೂ ಹೇಳಿದೆ. ಅದು ಒಂದು ತಾಲ್ಲೂಕಿನ ಆಧಾರದ ಮೇಲೆ ಮಾಡಿದ ಅಂದಾಜು, ಅಳೆದ ಅಂಕಿಯಲ್ಲ. ಫೆಬ್ರವರಿ 2023ರ ನಂತರ ₹186.35 ಕೋಟಿಯಲ್ಲಿ ಎಷ್ಟು ವಸೂಲಾಯಿತು ಎಂಬ ಯಾವ ಪ್ರಕಟಿತ ಅಂಕಿಯೂ ನಮಗೆ ಸಿಕ್ಕಿಲ್ಲ. ಕಲ್ಲು ಗಣಿಗಳ ದಂಡ ಮತ್ತು ಬಾಕಿ ರಾಜಧನಕ್ಕೆ ಒಂದು ಬಾರಿಯ ಇತ್ಯರ್ಥ ಯೋಜನೆ 9 ಮಾರ್ಚ್ 2026ರಿಂದ ಜಾರಿಗೆ ಬಂದಿದೆ ಎಂದು ಸರ್ಕಾರ ಮಾರ್ಚ್ 2026ರಲ್ಲಿ ವಿಧಾನಸಭೆಗೆ ತಿಳಿಸಿತು.">The committee also gave its own opinion that the statewide loss could be ₹18,000 to 20,000 crore a year. That is an estimate scaled up from one taluk, not a measured figure. We found no published figure for how much of the ₹186.35 crore was recovered after February 2023. In March 2026 the Government told the Assembly that a one-time settlement scheme for penalties and unpaid royalty on stone quarries had come into force on 9 March 2026.</p>
+
+<h2 id="land" data-kn="3. ಸರ್ಕಾರಿ ಜಮೀನು">3. Government land</h2>
+<p class="src" data-kn="ಸಾರ್ವಜನಿಕ ಲೆಕ್ಕಪತ್ರಗಳ ಸಮಿತಿ, 16ನೇ ವಿಧಾನಸಭೆಯ 2ನೇ ವರದಿ, 24 ಆಗಸ್ಟ್ 2026ರಂದು ಮಂಡನೆ. 11 ಜಿಲ್ಲೆಗಳಲ್ಲಿ 2012ರಿಂದ 2017ರವರೆಗಿನ 320 ಭೂ ಮಂಜೂರಾತಿ ಮತ್ತು ಗುತ್ತಿಗೆ ಕಡತಗಳ ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ಮೇಲೆ; ಕಂದಾಯ ಇಲಾಖೆಯ ಮಾರ್ಚ್ 2026ರವರೆಗಿನ ಅಂಕಿಗಳೊಂದಿಗೆ.">Public Accounts Committee, 2nd report of the 16th Assembly, laid 24 August 2026, on an audit of 320 land grant and lease files from 2012 to 2017 in 11 districts, with the Revenue Department's figures to March 2026.</p>
+<ul>
+<li data-kn="&lt;b&gt;ಒತ್ತುವರಿ.&lt;/b&gt; 62,56,345 ಎಕರೆ ಸರ್ಕಾರಿ ಜಮೀನಿನಲ್ಲಿ 15,06,338 ಎಕರೆ ಒತ್ತುವರಿಯಾಗಿದೆ. ಅದರಲ್ಲಿ 11,21,271 ಎಕರೆ ಸಕ್ರಮ ಅರ್ಜಿಗಳು, ನ್ಯಾಯಾಲಯ ಪ್ರಕರಣಗಳು ಅಥವಾ ಸಾರ್ವಜನಿಕ ಬಳಕೆಯಡಿ ಇದೆ. ಉಳಿದ 3,85,067 ಎಕರೆಯಲ್ಲಿ 1,16,355 ಎಕರೆ ಇನ್ನೂ ತೆರವಾಗಬೇಕಿದೆ."><b>Encroachment.</b> Of 62,56,345 acres of Government land, 15,06,338 acres is encroached. Of that, 11,21,271 acres sits under regularisation applications, court cases or public use. Of the remaining 3,85,067 acres, 1,16,355 acres is still to be cleared.</li>
+<li data-kn="&lt;b&gt;ತೆರವಾಗಿದೆ ಎಂದು ತೋರಿಸಿದ ಜಮೀನು.&lt;/b&gt; ತೆರವಾಗಿದೆ ಎಂದು ವರದಿ ಮಾಡಿದ್ದ 43 ಒತ್ತುವರಿಗಳ ಜಂಟಿ ತಪಾಸಣೆಯಲ್ಲಿ 22 ಇನ್ನೂ ಮುಂದುವರಿದಿರುವುದು ಕಂಡುಬಂತು; ವಿಸ್ತೀರ್ಣ 219 ಎಕರೆ."><b>"Cleared" land.</b> A joint inspection of 43 encroachments reported as cleared found 22 still continuing, over 219 acres.</li>
+<li data-kn="&lt;b&gt;ಅರ್ಜಿದಾರರೇ ಜಮೀನು ಆಯ್ದರು.&lt;/b&gt; 11 ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಒಂಬತ್ತರಲ್ಲಿ ಮಂಜೂರಾತಿಗೆ ಲಭ್ಯವಿರುವ ಜಮೀನಿನ ಪಟ್ಟಿಯೇ ಇರಲಿಲ್ಲ. ಎಲ್ಲ 320 ಕಡತಗಳಲ್ಲೂ ಫಲಾನುಭವಿಯೇ ಜಮೀನನ್ನು ಆಯ್ಕೆ ಮಾಡಿದ್ದರು."><b>Applicants chose the land.</b> Nine of the 11 districts kept no list of land available for grant. In all 320 files the beneficiary picked the land.</li>
+<li data-kn="&lt;b&gt;ನಿಯಮಗಳು ಮಂಜೂರಾತಿ ನಿಷೇಧಿಸಿರುವ ಜಮೀನು.&lt;/b&gt; ಕೆರೆ ಅಂಗಳ, ಗೋಮಾಳ ಮತ್ತು ಅಂತಹ ಜಮೀನಿನ 96 ಮಂಜೂರಾತಿ ಅಥವಾ ಗುತ್ತಿಗೆಗಳು; ಒಟ್ಟು 657 ಎಕರೆ."><b>Land the rules bar from grant.</b> 96 grants or leases of tank-bed, grazing and similar land, 657 acres in all.</li>
+<li data-kn="&lt;b&gt;ಹಣ.&lt;/b&gt; 51 ಪ್ರಕರಣಗಳಲ್ಲಿ ನಿಯಮ ಮೀರಿದ ರಿಯಾಯಿತಿ: ₹176.01 ಕೋಟಿ. 29 ಪ್ರಕರಣಗಳಲ್ಲಿ ಮೌಲ್ಯ ನಿರ್ಧಾರದ ನಿಯಮ ಅನ್ವಯಿಸಿಲ್ಲ: ₹35.40 ಕೋಟಿ. ಸರ್ಕಾರದ ಆದೇಶಗಳಿಗಿಂತ ಕಡಿಮೆ ಮೌಲ್ಯ ನಿಗದಿ: ₹17.83 ಕೋಟಿ. ಮಾದರಿ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ವಿಧಿಸದ ಒತ್ತುವರಿ ದಂಡ: ಸುಮಾರು ₹32.96 ಕೋಟಿ. 510 ಪ್ರಕರಣಗಳಲ್ಲಿ ನಿಯಮಕ್ಕೆ ವಿರುದ್ಧವಾಗಿ ಸಕ್ರಮಗೊಳಿಸಿದ 1,055 ಎಕರೆ: ₹31.57 ಕೋಟಿ."><b>Money.</b> Concessions beyond the rules in 51 cases: ₹176.01 crore. A valuation rule not applied in 29 cases: ₹35.40 crore. Value fixed below the Government's own orders: ₹17.83 crore. Encroachment penalty not levied in the sampled districts: about ₹32.96 crore. Land regularised against the rules in 510 cases, 1,055 acres: ₹31.57 crore.</li>
+<li data-kn="&lt;b&gt;ಬಳಸದ ಜಮೀನು ವಾಪಸ್ ಪಡೆದಿಲ್ಲ.&lt;/b&gt; ಎಂಟು ಪ್ರಕರಣಗಳಲ್ಲಿ ₹101.40 ಕೋಟಿ ಮೌಲ್ಯದ ಜಮೀನು 5ರಿಂದ 14 ವರ್ಷ ಬಳಕೆಯಾಗದೆ ಅಥವಾ ಭಾಗಶಃ ಮಾತ್ರ ಬಳಕೆಯಾಗಿ ಉಳಿದಿತ್ತು."><b>Unused land not taken back.</b> Land valued at ₹101.40 crore lay unused or part-used for 5 to 14 years in eight cases.</li>
+<li data-kn="&lt;b&gt;ಬಾಕಿ ಪ್ರಕರಣಗಳು.&lt;/b&gt; 10,91,415 ಸಕ್ರಮ ಪ್ರಕರಣಗಳು ವಿಲೇವಾರಿಯಾಗದೆ ಉಳಿದಿರುವುದನ್ನು ಸಮಿತಿ ತೀವ್ರವಾಗಿ ಖಂಡಿಸಿದೆ."><b>Backlog.</b> The committee "strongly condemns" that 10,91,415 regularisation cases were undisposed.</li>
+</ul>
+<p class="note" data-kn="ಈ ವರದಿಯ ಎರಡು ವಿಷಯಗಳು ಹೈಕೋರ್ಟ್ ಮುಂದಿವೆ. ಇತ್ತೀಚಿನ ಆದೇಶಗಳನ್ನು ನಾವು ಓದಿಲ್ಲ; ಆದ್ದರಿಂದ ಅವನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಿಲ್ಲ.">Two matters in this report are before the High Court. We have not read the latest orders, so they are left out.</p>
+
+<h2 id="hassan" data-kn="4. ಜಲಾಶಯಗಳಿಂದ ಸ್ಥಳಾಂತರಗೊಂಡ ಕುಟುಂಬಗಳಿಗೆ ಮೀಸಲಿಟ್ಟ ಜಮೀನು, ಹಾಸನ">4. Land meant for families displaced by reservoirs, Hassan</h2>
+<p class="src" data-kn="ಸಾರ್ವಜನಿಕ ಲೆಕ್ಕಪತ್ರಗಳ ಸಮಿತಿ, 15ನೇ ವಿಧಾನಸಭೆಯ 7ನೇ ವರದಿ (ಮಧ್ಯಂತರ ವರದಿ), 9 ನವೆಂಬರ್ 2021ರಂದು ಅಂಗೀಕಾರ; ವಿಧಾನಮಂಡಲಕ್ಕೆ ಕಂದಾಯ ಸಚಿವರ ಎರಡು ಉತ್ತರಗಳು; ಮತ್ತು ಜುಲೈ 2024ರಿಂದ ಏಪ್ರಿಲ್ 2026ರವರೆಗಿನ ಕರ್ನಾಟಕ ಹೈಕೋರ್ಟ್‌ನ ಒಂಬತ್ತು ಆದೇಶಗಳು.">Public Accounts Committee, 7th report of the 15th Assembly (an interim report), approved 9 November 2021; two replies of the Revenue Minister to the legislature; and nine Karnataka High Court orders from July 2024 to April 2026.</p>
+<ul>
+<li data-kn="&lt;b&gt;ಜಮೀನು ಯಾರಿಗಾಗಿ.&lt;/b&gt; ಮೂರು ಜಲಾಶಯಗಳಿಂದ ಸ್ಥಳಾಂತರಗೊಂಡ ಕುಟುಂಬಗಳಿಗಾಗಿ 1970ರ ದಶಕದಲ್ಲಿ ಹತ್ತು ತಾಲ್ಲೂಕುಗಳಲ್ಲಿ ಸುಮಾರು 95,359 ಎಕರೆ ಸರ್ಕಾರಿ ಜಮೀನನ್ನು ಮೀಸಲಿಡಲಾಗಿತ್ತು."><b>What the land was for.</b> About 95,359 acres of Government land in ten taluks was reserved in the 1970s for families displaced by three reservoirs.</li>
+<li data-kn="&lt;b&gt;ಸಮಿತಿ ದಾಖಲಿಸಿದ್ದು.&lt;/b&gt; 2015-16ರ ನಂತರದ 979 ಮಂಜೂರಾತಿಗಳಲ್ಲಿ 569 ಭೂಸ್ವಾಧೀನಾಧಿಕಾರಿಯ ಆದೇಶದಿಂದ ಆಗಿದ್ದವು; ಉಳಿದ 410 ಮಂಜೂರಾತಿಗಳು ಅಧಿಕಾರಿಗಳ ಸಹಿ ನಕಲು ಮಾಡಿ, ಸೃಷ್ಟಿಸಿದ ದಾಖಲೆಗಳ ಮೇಲೆ ಆಗಿವೆ ಎಂದು ಸಮಿತಿ ಹೇಳಿದೆ. 1,654 ಎಕರೆ ಅಕ್ರಮವಾಗಿ ಮಂಜೂರಾಗಿದೆ ಎಂದು ಜಿಲ್ಲಾ ತಂಡ ವರದಿ ಮಾಡಿತ್ತು."><b>What the committee recorded.</b> Of 979 grants made after 2015-16, 569 were by the land-acquisition officer's orders and the remaining 410 were, in the committee's words, made "by forging the officers' signatures and on created records". A district team had reported 1,654 acres granted irregularly.</li>
+<li data-kn="&lt;b&gt;ಹಳೆಯ ಎಚ್ಚರಿಕೆ.&lt;/b&gt; ನಕಲಿ ದಾಖಲೆಗಳು ಮತ್ತು ಸ್ಥಳಾಂತರಗೊಳ್ಳದವರಿಗೆ ಮಂಜೂರಾತಿ ಆಗಿರುವುದನ್ನು 1979ರ ವಿಚಾರಣೆಯೇ ಕಂಡುಹಿಡಿದಿತ್ತು. ನಂತರ ಯಾವುದೇ ಕಠಿಣ ಕ್ರಮ ಆಗಲಿಲ್ಲ ಎಂದು ಸಮಿತಿ ಹೇಳುತ್ತದೆ. ಬೇಲಿಯೇ ಎದ್ದು ಹೊಲ ಮೇಯ್ದರೆ ಕಾಯುವವರು ಯಾರು ಎಂಬ ಅರ್ಥದ ಮಾತನ್ನು ಅದು ದಾಖಲಿಸಿದೆ."><b>An old warning.</b> A 1979 enquiry had already found forged records and grants to people who were not displaced. The committee says no stringent action followed. Its words: "if the fence itself eats the crop, who will protect it".</li>
+<li data-kn="&lt;b&gt;ಸಮಿತಿ ಸೂಚಿಸಿದ್ದು.&lt;/b&gt; ಪ್ರತಿಯೊಂದು ಮಂಜೂರಾತಿಯ ವಿಶೇಷ ತನಿಖೆ, ಭಾಗಿಯಾದ ಅಧಿಕಾರಿ ಮತ್ತು ಸಿಬ್ಬಂದಿಯ ವಿರುದ್ಧ ಕ್ರಿಮಿನಲ್ ಪ್ರಕರಣ, ಮತ್ತು ಅಕ್ರಮ ವರ್ಗಾವಣೆಗಳ ರದ್ದತಿ; ಆರು ತಿಂಗಳೊಳಗೆ."><b>What it ordered.</b> A special investigation of every grant, criminal cases against the officials and staff involved, and cancellation of irregular transfers, within six months.</li>
+<li data-kn="&lt;b&gt;ಸರ್ಕಾರದ್ದೇ ಲೆಕ್ಕ, ಆಗಸ್ಟ್ 2025.&lt;/b&gt; ಎಲ್ಲ ಮಂಜೂರಾತಿಗಳೂ ನಕಲಿ ದಾಖಲೆಗಳ ಮೇಲೆ ಆಗಿಲ್ಲ ಎಂದು ಉತ್ತರ ಹೇಳುತ್ತದೆ. ನಂತರ ಅದು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ: ಡಿಸೆಂಬರ್ 2018ರಿಂದ ಅಕ್ಟೋಬರ್ 2019ರ ನಡುವೆ ನಕಲಿ ದಾಖಲೆಗಳ ಮೇಲೆ ಆದ 591 ಮಂಜೂರಾತಿಗಳು; ಸ್ಥಳಾಂತರಗೊಳ್ಳದವರಿಗೆ ಆದ 32 ಮಂಜೂರಾತಿಗಳು; ಮತ್ತು ಮಂಜೂರಾತಿ ನಡಾವಳಿಯೇ ಇಲ್ಲದೆ, ನಕಲಿ ಸಹಿಗಳ ಮೇಲೆ ತಾಲ್ಲೂಕು ಕಚೇರಿಗಳಲ್ಲಿ ಭೂ ದಾಖಲೆ ಬದಲಿಸಿದ 414 ಪ್ರಕರಣಗಳು."><b>The Government's own count, August 2025.</b> The reply says not every grant was made on fake records. It then lists: 591 grants made on fake documents between December 2018 and October 2019; 32 grants to people who were not displaced; and 414 cases where land records were changed at taluk offices on forged signatures with no grant proceedings at all.</li>
+<li data-kn="&lt;b&gt;ರದ್ದತಿ, ಜನವರಿ 2026.&lt;/b&gt; 2005ರಿಂದ 2019ರವರೆಗಿನ 1,842 ಅನಧಿಕೃತ ಮಂಜೂರಾತಿಗಳನ್ನು ತನಿಖಾ ಸಮಿತಿ ಪತ್ತೆ ಮಾಡಿದ್ದು, ಅವನ್ನು ರದ್ದುಪಡಿಸಲಾಗಿದೆ ಎಂದು ಕಂದಾಯ ಸಚಿವರು ವಿಧಾನ ಪರಿಷತ್ತಿಗೆ ತಿಳಿಸಿದರು. 168 ಸಿಬ್ಬಂದಿಯ ವಿರುದ್ಧ ದೋಷಾರೋಪಣಾ ಪಟ್ಟಿ ಸಿದ್ಧಪಡಿಸಲಾಗಿದೆ; ನಾಲ್ವರು ಭೂಸ್ವಾಧೀನಾಧಿಕಾರಿಗಳು ಮತ್ತು 30 ತಹಶೀಲ್ದಾರರ ವಿವರಗಳನ್ನು ಕ್ರಮಕ್ಕಾಗಿ ಸರ್ಕಾರಕ್ಕೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಸಿಐಡಿ ತನಿಖೆ ಮತ್ತು ಏಪ್ರಿಲ್ 2025ರಲ್ಲಿ ರಚಿಸಿದ ಎರಡನೇ ತನಿಖಾ ಸಮಿತಿ, ಎರಡೂ ಪ್ರಗತಿಯಲ್ಲಿವೆ ಎಂದು ಉತ್ತರ ಹೇಳುತ್ತದೆ."><b>Cancellations, January 2026.</b> The Revenue Minister told the Legislative Council that 1,842 unauthorised grants made from 2005 to 2019 had been identified by an inquiry committee and cancelled. Charge sheets had been prepared against 168 staff, and details of four land-acquisition officers and 30 tahsildars sent to the Government for action. A CID investigation and a second inquiry committee, set up in April 2025, were both "in progress".</li>
+<li data-kn="&lt;b&gt;ನ್ಯಾಯಾಲಯದಲ್ಲಿ.&lt;/b&gt; 417 ಪ್ರಕರಣಗಳಲ್ಲಿ ಮರುಸ್ಥಾಪಿಸಲು ಹೈಕೋರ್ಟ್ ಆದೇಶಿಸಿದೆ, ಮೇಲ್ಮನವಿ ಸಲ್ಲಿಸಲಾಗುತ್ತಿದೆ, ಮತ್ತು ಯಾವ ಮಂಜೂರಾತಿಯನ್ನೂ ಮರುಸ್ಥಾಪಿಸಿಲ್ಲ ಎಂದು ಸರ್ಕಾರ ಹೇಳುತ್ತದೆ. ನಾವು ಓದಿದ ಎಲ್ಲ ಒಂಬತ್ತು ಹೈಕೋರ್ಟ್ ಆದೇಶಗಳಲ್ಲೂ, ಮಂಜೂರಾತಿ ಪಡೆದವರ ಅಹವಾಲು ಕೇಳಿಲ್ಲ ಎಂಬ ಕಾರಣಕ್ಕೆ ರದ್ದತಿಯನ್ನು ವಜಾ ಮಾಡಲಾಗಿದೆ. ಒಂದು ಪ್ರಕರಣದಲ್ಲಿ ರಾಜ್ಯದ ಮೇಲ್ಮನವಿ 468 ದಿನ ತಡವಾಗಿ ಸಲ್ಲಿಕೆಯಾಗಿತ್ತು."><b>In court.</b> The Government says the High Court has ordered restoration in 417 cases, that it is appealing, and that no grant has been restored. In all nine High Court orders we read, the cancellation was set aside because the grantee had not been heard. The State's own appeal in one case was filed 468 days late.</li>
+</ul>
+<p class="note" data-kn="ಯಾವುದೇ ಮಂಜೂರಾತಿ ನಕಲಿ ಎಂದು ಯಾವ ನ್ಯಾಯಾಲಯವೂ ತೀರ್ಪು ನೀಡಿಲ್ಲ; ನ್ಯಾಯಾಲಯದಲ್ಲಿ ಸಲ್ಲಿಸಿದ ಯಾವ ದೋಷಾರೋಪಣಾ ಪಟ್ಟಿಯೂ ನಮಗೆ ಸಿಕ್ಕಿಲ್ಲ. ಒಂಬತ್ತು ಆದೇಶಗಳು ಎಂದರೆ ನಾವು ಓದಿದ್ದು; ಅಂತಹ ಎಲ್ಲ ಪ್ರಕರಣಗಳ ಎಣಿಕೆಯಲ್ಲ. ಉತ್ತರಗಳು ಸಮಿತಿಯ ವರದಿಯನ್ನು ಹೆಸರಿಸಿ ಉಲ್ಲೇಖಿಸುವುದಿಲ್ಲ.">No court has ruled on whether any grant was forged, and we found no charge sheet filed in a court. Nine orders is what we read, not a count of all such cases. The replies do not mention the committee's report by name.</p>
+
+<h2 id="covid" data-kn="5. ಕೋವಿಡ್ ಖರೀದಿಗಳು">5. Covid purchases</h2>
+<p class="src" data-kn="ಸಾರ್ವಜನಿಕ ಲೆಕ್ಕಪತ್ರಗಳ ಸಮಿತಿ, 15ನೇ ವಿಧಾನಸಭೆಯ 12ನೇ (ವಿಶೇಷ) ವರದಿ, 9 ನವೆಂಬರ್ 2021ರಂದು ಅಂಗೀಕಾರ, ಜುಲೈ 2023ರಲ್ಲಿ ಮಂಡನೆ.">Public Accounts Committee, 12th (special) report of the 15th Assembly, approved 9 November 2021 and laid in July 2023.</p>
+<ul>
+<li data-kn="&lt;b&gt;ದಾಖಲೆ ಕೊಡಲಿಲ್ಲ.&lt;/b&gt; ಕೇಳಿದ ದಾಖಲೆಗಳನ್ನು ಆರೋಗ್ಯ ಇಲಾಖೆ ಕೊಡಲಿಲ್ಲ ಎಂದು ಸಮಿತಿ ಹೇಳುತ್ತದೆ. ಆದ್ದರಿಂದ ಅದರ ಅಂಕಿಗಳು ಬೆಲೆಗಳ ಹೋಲಿಕೆ, ಲೆಕ್ಕಪರಿಶೋಧನೆಯಲ್ಲಿ ದೃಢಪಟ್ಟ ನಷ್ಟವಲ್ಲ."><b>Records withheld.</b> The committee says the Health Department did not give it the records it asked for. Its figures are therefore price comparisons, not audited losses.</li>
+<li data-kn="&lt;b&gt;ರಕ್ತ ಪರೀಕ್ಷಾ ಯಂತ್ರಗಳು.&lt;/b&gt; 1,195 ಯಂತ್ರಗಳನ್ನು ತಲಾ ₹2,96,180ಕ್ಕೆ ಖರೀದಿಸಲಾಯಿತು; ಅದೇ ಅವಧಿಯಲ್ಲಿ ಮತ್ತೊಂದು ರಾಜ್ಯ ₹1,30,000 ಪಾವತಿಸಿತ್ತು. ವ್ಯತ್ಯಾಸ ₹19.86 ಕೋಟಿ. ಸಮಿತಿ ಇಲಾಖೆಯ ವಿವರಣೆಯನ್ನು ತಿರಸ್ಕರಿಸಿ, ಇಲಾಖೆ ಸತ್ಯ ಮರೆಮಾಚಿ ತಪ್ಪು ಉತ್ತರ ನೀಡಿದೆ ಎಂದು ದಾಖಲಿಸಿತು."><b>Blood analysers.</b> 1,195 machines were bought at ₹2,96,180 each when another State paid ₹1,30,000 in the same period, a difference of ₹19.86 crore. The committee rejected the department's explanation and recorded that it "hid the truth and gave a wrong answer".</li>
+<li data-kn="&lt;b&gt;ರೆಮ್‌ಡೆಸಿವಿರ್.&lt;/b&gt; ತಲಾ ₹900ರಂತೆ 80,000 ಚುಚ್ಚುಮದ್ದುಗಳಿಗೆ (₹7.20 ಕೋಟಿ) ಅನುಮೋದನೆ ಇತ್ತು. ಆದೇಶಗಳನ್ನು ₹1,568 ಮತ್ತು ₹1,230.90 ದರದಲ್ಲಿ ನೀಡಲಾಯಿತು; ವೆಚ್ಚ ₹12.20 ಕೋಟಿಗೆ ಏರಿತು."><b>Remdesivir.</b> Approval was for 80,000 injections at ₹900 each (₹7.20 crore). Orders were placed at ₹1,568 and ₹1,230.90, and the cost rose to ₹12.20 crore.</li>
+<li data-kn="&lt;b&gt;ಪರೀಕ್ಷಾ ಕಿಟ್‌ಗಳು.&lt;/b&gt; ₹699ರಿಂದ ₹29.50ರವರೆಗಿನ ಬೆಲೆಗಳಲ್ಲಿ 13 ಬಾರಿ ಖರೀದಿಸಲಾಯಿತು. ಆದೇಶದ ಸ್ವಲ್ಪ ಭಾಗವನ್ನಷ್ಟೇ ಪೂರೈಸಿದ ಇಬ್ಬರು ಸರಬರಾಜುದಾರರನ್ನು ಕಪ್ಪು ಪಟ್ಟಿಗೆ ಸೇರಿಸಲಿಲ್ಲ."><b>Test kits.</b> Bought 13 times at prices from ₹699 down to ₹29.50. Two suppliers who delivered a fraction of their orders were not blacklisted.</li>
+<li data-kn="&lt;b&gt;ಸಹಾಯವಾಣಿ.&lt;/b&gt; ₹7.92 ಕೋಟಿ ಮತ್ತು ₹11.88 ಕೋಟಿಯ ಆರು ತಿಂಗಳ ಎರಡು ಆದೇಶಗಳನ್ನು ಸ್ಪರ್ಧಾತ್ಮಕ ಟೆಂಡರ್ ಇಲ್ಲದೆ ಕಾಲ್ ಸೆಂಟರ್ ಸಂಸ್ಥೆಗಳಿಗೆ ನೀಡಲಾಯಿತು."><b>Helpline.</b> Two six-month orders, ₹7.92 crore and ₹11.88 crore, went to call-centre firms without competitive tender.</li>
+<li data-kn="&lt;b&gt;ವೆಂಟಿಲೇಟರ್‌ಗಳು.&lt;/b&gt; ಕೇಂದ್ರ ಪರಿಹಾರ ನಿಧಿಯಿಂದ ಬಂದ 165 ವೆಂಟಿಲೇಟರ್‌ಗಳನ್ನು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳಿಗೆ ಕೊಡಲಾಗಿತ್ತು. ಅವನ್ನು ವಾಪಸ್ ಪಡೆಯಲು ಸಮಿತಿ ಕೇಳಿತು."><b>Ventilators.</b> 165 ventilators received from the central relief fund were given to private hospitals. The committee asked for them to be taken back.</li>
+<li data-kn="&lt;b&gt;ಸಮಿತಿ ಕೇಳಿದ್ದು.&lt;/b&gt; ಇಡೀ ವಿಷಯವನ್ನು ಹೆಸರಾಂತ ಸ್ವತಂತ್ರ ಸಂಸ್ಥೆಯಿಂದ ತನಿಖೆ ಮಾಡಿಸಬೇಕು."><b>What it asked for.</b> An investigation of the whole matter by a reputed independent agency.</li>
+</ul>
+<p class="note" data-kn="ಆಗಸ್ಟ್ 2023ರಲ್ಲಿ ನಿವೃತ್ತ ನ್ಯಾಯಮೂರ್ತಿಗಳ ಆಯೋಗ ನೇಮಕವಾಯಿತು. ಅದರ ವರದಿಯ ಎರಡು ಸಂಪುಟಗಳ ಮೇಲೆ ಕ್ರಮ ಕೈಗೊಳ್ಳಲಾಗಿದೆ ಎಂದು ಸರ್ಕಾರ ಮಾರ್ಚ್ 2025ರಲ್ಲಿ ವಿಧಾನಮಂಡಲಕ್ಕೆ ತಿಳಿಸಿತು. ಡಿಸೆಂಬರ್ 2025ರಲ್ಲಿ ವರದಿ ಸ್ವೀಕೃತವಾಗಿಲ್ಲ ಎಂದು ಹೇಳಿತು.">A retired-judge commission was appointed in August 2023. In March 2025 the Government told the legislature that two volumes of its report had been acted on. In December 2025 it said the report was "not received".</p>
+
+<h2 id="ambulance" data-kn="6. 108 ಆಂಬ್ಯುಲೆನ್ಸ್ ಸೇವೆ">6. The 108 ambulance service</h2>
+<p class="src" data-kn="ಸಾರ್ವಜನಿಕ ಲೆಕ್ಕಪತ್ರಗಳ ಸಮಿತಿ, 15ನೇ ವಿಧಾನಸಭೆಯ 8ನೇ ವರದಿ; 2014ರಿಂದ 2019ರ ಅವಧಿಯ ಲೆಕ್ಕಪರಿಶೋಧನೆಯ ಮೇಲೆ.">Public Accounts Committee, 8th report of the 15th Assembly, on an audit covering 2014 to 2019.</p>
+<ul>
+<li data-kn="&lt;b&gt;ಆಸ್ಪತ್ರೆ ತಲುಪಲು ವಿಳಂಬ.&lt;/b&gt; 41.94 ಲಕ್ಷ ಪ್ರಯಾಣಗಳಲ್ಲಿ 26.14 ಲಕ್ಷದಲ್ಲಿ ರೋಗಿಯನ್ನು ಆಸ್ಪತ್ರೆಗೆ ಒಪ್ಪಿಸಲು 60 ನಿಮಿಷಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಮಯ ಹಿಡಿಯಿತು."><b>Slow to reach hospital.</b> Of 41.94 lakh trips, 26.14 lakh took more than 60 minutes to hand the patient over.</li>
+<li data-kn="&lt;b&gt;ವಾಹನ ನಿಯೋಜನೆಯಲ್ಲಿ ವಿಳಂಬ.&lt;/b&gt; 47% ಪ್ರಕರಣಗಳಲ್ಲಿ ಆಂಬ್ಯುಲೆನ್ಸ್ ನಿಯೋಜಿಸಲು ಮೂರು ನಿಮಿಷದ ಮಾನದಂಡಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಮಯ ಹಿಡಿಯಿತು."><b>Slow dispatch.</b> In 47% of cases, assigning an ambulance took longer than the three-minute norm.</li>
+<li data-kn="&lt;b&gt;ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗಳು.&lt;/b&gt; 972 ಪ್ರಕರಣಗಳಲ್ಲಿ ಸಿಬ್ಬಂದಿ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ ಎಂದು ವರದಿ ಮಾಡಿ ರೋಗಿಯನ್ನು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಗೆ ಕರೆದೊಯ್ದರು. ಇಲಾಖೆ ಇದನ್ನು ಒಪ್ಪಿಕೊಂಡಿತು."><b>Private hospitals.</b> In 972 cases crews reported a government hospital but took the patient to a private one. The department admitted it.</li>
+<li data-kn="&lt;b&gt;ಸಿಬ್ಬಂದಿ ಮತ್ತು ವಾಹನಗಳು.&lt;/b&gt; ಒಪ್ಪಂದದಂತೆ ಪ್ರತಿ ಆಂಬ್ಯುಲೆನ್ಸ್‌ಗೆ 2.75 ಸಿಬ್ಬಂದಿ ಇರಬೇಕಿತ್ತು; ಸೇವಾ ಸಂಸ್ಥೆ ಇಟ್ಟಿದ್ದು 1.6ರಿಂದ 1.7. ಐದು ವರ್ಷಗಳಲ್ಲಿ ಆಂಬ್ಯುಲೆನ್ಸ್‌ಗಳು ಒಟ್ಟು 41,342 ದಿನ ರಸ್ತೆಗಿಳಿಯಲಿಲ್ಲ. ತಪಾಸಣೆ ಮಾಡಿದ 90ರಲ್ಲಿ 28 ವಾಹನಗಳಲ್ಲಿ ಹವಾನಿಯಂತ್ರಣ ಕೆಲಸ ಮಾಡುತ್ತಿರಲಿಲ್ಲ."><b>Staff and vehicles.</b> The contract required 2.75 staff per ambulance; the operator kept 1.6 to 1.7. Ambulances were off the road for 41,342 days in five years. Of 90 inspected, air-conditioning was not working in 28.</li>
+<li data-kn="&lt;b&gt;ಹಣ.&lt;/b&gt; ಸೇವಾ ಸಂಸ್ಥೆಯೇ ಭರಿಸಬೇಕಿದ್ದ ₹77.93 ಲಕ್ಷ ಸಿಬ್ಬಂದಿ ವೆಚ್ಚವನ್ನು ಇಲಾಖೆ ಪಾವತಿಸಿತ್ತು; ಅದನ್ನು ವಸೂಲಿ ಮಾಡಿರಲಿಲ್ಲ. ನಾಲ್ಕು ವರ್ಷ ಲೆಕ್ಕಪರಿಶೋಧನಾ ಪ್ರಮಾಣಪತ್ರ ನೀಡಿರಲಿಲ್ಲ; ಆದರೂ ಅನುದಾನ ಬಿಡುಗಡೆಯಾಯಿತು."><b>Money.</b> The department paid ₹77.93 lakh of the operator's own staff costs and had not recovered it. No audit certificate was issued for four years, and grants were released anyway.</li>
+<li data-kn="&lt;b&gt;ಒಪ್ಪಂದ.&lt;/b&gt; ಮರು ಟೆಂಡರ್ ಕರೆಯುವ ನಿರ್ಧಾರ 2017ರಲ್ಲಿ ಆಗಿತ್ತು. ಟೆಂಡರ್ ಇನ್ನೂ ಪೂರ್ಣವಾಗದೆ ಹಳೆಯ ಒಪ್ಪಂದವನ್ನೇ ವಿಸ್ತರಿಸುತ್ತಿರುವ ಬಗ್ಗೆ ಸಮಿತಿ ತೀವ್ರ ಆಕ್ರೋಶ ದಾಖಲಿಸಿತು."><b>The contract.</b> The decision to re-tender was taken in 2017. The committee recorded "strong outrage" that the tender was still not complete and the old contract kept being extended.</li>
+</ul>
+<p class="note" data-kn="ಸೇವಾ ಸಂಸ್ಥೆಗೆ ಪಾವತಿಸಿದ ಒಟ್ಟು ಮೊತ್ತವನ್ನು ವರದಿ ಕೊಟ್ಟಿಲ್ಲ. ವರದಿಯ ನಂತರ ಏನಾಯಿತು ಎಂಬುದನ್ನು ನಾವು ಪರಿಶೀಲಿಸಿಲ್ಲ.">The report does not give the total paid to the operator. We have not checked what happened after the report.</p>
+
+<h2 id="read" data-kn="ಈ ಪುಟವನ್ನು ಓದುವ ಬಗೆ">How to read this page</h2>
+<ul>
+<li data-kn="&lt;b&gt;ಯಾರ ಮಾತು.&lt;/b&gt; ಇಂಗ್ಲಿಷ್ ಪುಟದಲ್ಲಿ ಉದ್ಧರಣ ಚಿಹ್ನೆಯಲ್ಲಿರುವ ಮಾತುಗಳು ಸಮಿತಿ ಅಥವಾ ಸರ್ಕಾರದ ಕನ್ನಡ ಪಠ್ಯದ ನಮ್ಮ ಅನುವಾದ. ಈ ಕನ್ನಡ ಪುಟದಲ್ಲಿ ಆ ಮಾತುಗಳ ಸಾರಾಂಶ ಮಾತ್ರ ಇದೆ; ನಿಖರ ಪದಗಳಿಗೆ ಮೂಲ ದಾಖಲೆ ನೋಡಿ."><b>Whose words.</b> Words in quotation marks are our translation of the committee's or the Government's Kannada text, or the auditor's English.</li>
+<li data-kn="&lt;b&gt;ಇಲ್ಲಿ ಇಲ್ಲದಿರುವುದು.&lt;/b&gt; ಪುಟದಲ್ಲಿ ನಮಗೆ ಓದಲಾಗದ್ದು, ಇತ್ತೀಚಿನ ಆದೇಶವನ್ನು ನಾವು ಓದದ ನ್ಯಾಯಾಲಯದ ಮುಂದಿರುವ ವಿಷಯಗಳು, ಮತ್ತು ಪ್ರತಿಯೊಬ್ಬ ವ್ಯಕ್ತಿಯ ಹೆಸರು."><b>What is not here.</b> Anything we could not read on the page, anything still before a court whose latest order we have not read, and every individual's name.</li>
+<li data-kn="&lt;b&gt;ಹಳೆಯ ಅವಧಿಗಳು.&lt;/b&gt; ಹೆಚ್ಚಿನ ಲೆಕ್ಕಪರಿಶೋಧನೆಗಳು ಈಗಿನ ಸರ್ಕಾರಕ್ಕಿಂತ ಹಿಂದಿನ ವರ್ಷಗಳಿಗೆ ಸಂಬಂಧಿಸಿವೆ. ಸಮಿತಿಗಳು ನಂತರ ವರದಿ ನೀಡಿವೆ; ಅವು ಸೂಚಿಸಿದ ವಸೂಲಾತಿಗಳು ಏನಾದವು ಎಂಬುದು ಇನ್ನೂ ಉತ್ತರ ಸಿಗದ ಪ್ರಶ್ನೆ."><b>Old periods.</b> Most audits cover years before the present Government. The committees reported later, and the recoveries they ordered are still open questions.</li>
+<li data-kn="&lt;b&gt;ತಿದ್ದುಪಡಿ.&lt;/b&gt; ಇಲ್ಲಿನ ಯಾವುದೇ ಅಂಕಿ ತಪ್ಪಿದ್ದರೆ ನಮಗೆ ತಿಳಿಸಿ; ನಾವು ಅದನ್ನು ಸರಿಪಡಿಸಿ, ಸರಿಪಡಿಸಿದ್ದನ್ನು ಇಲ್ಲಿಯೇ ಹೇಳುತ್ತೇವೆ."><b>Corrections.</b> If any figure here is wrong, tell us and we will correct it and say so.</li>
+</ul>
+
+<h2 id="sources" data-kn="ಮೂಲಗಳು">Sources</h2>
+<ul class="srcl">
+<li><a href="https://cag.gov.in/en/audit-report/details/118012" target="_blank" rel="noopener">CAG Report No. 9 of 2022: performance audit of Karnataka Rural Infrastructure Development Limited</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/commpuc/puc136th_report.pdf" target="_blank" rel="noopener">Committee on Public Undertakings, 136th report</a></li>
+<li><a href="https://kla.kar.nic.in/council/Replies/unstarred/23022024/usq1122(23022024).pdf" target="_blank" rel="noopener">Legislative Council reply of 23 February 2024</a></li>
+<li><a href="https://kla.kar.nic.in/council/Replies/unstarred/19082026/usq364(19082026).pdf" target="_blank" rel="noopener">Legislative Council reply of 19 August 2026</a></li>
+<li><a href="https://kla.kar.nic.in/council/Replies/unstarred/04122026/usq373(04122026).pdf" target="_blank" rel="noopener">Legislative Council reply of 4 December 2026</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/commpac/pac_report_15_11.pdf" target="_blank" rel="noopener">Public Accounts Committee, 11th report (quarrying)</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/answers/16assembly/pdf/13032026/1155.pdf" target="_blank" rel="noopener">Assembly question 1155, answered 13 March 2026 (quarry settlement scheme)</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/commpuc/16assembly/meeting_puc_14012026.pdf" target="_blank" rel="noopener">Committee on Public Undertakings, meeting notice for 14 January 2026</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/commpac/pac_report_16_2.pdf" target="_blank" rel="noopener">Public Accounts Committee, 2nd report of the 16th Assembly (Government land)</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/commpac/pac_report_15_7.pdf" target="_blank" rel="noopener">Public Accounts Committee, 7th report (land for reservoir-displaced families)</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/answers/16assembly/pdf/18082025/1648.pdf" target="_blank" rel="noopener">Assembly question 1648, answered 18 August 2025 (Hassan land grants)</a></li>
+<li><a href="https://kla.kar.nic.in/council/Replies/unstarred/28012026/28012026usq.htm" target="_blank" rel="noopener">Legislative Council question 148, answered 28 January 2026 (linked from this index page)</a></li>
+<li><a href="https://www.latestlaws.com/judgements/karnataka-high-court/2025/december/2025-latest-caselaw-11236-kant" target="_blank" rel="noopener">Karnataka High Court, Writ Appeal 1374/2025, 12 December 2025</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/commpac/pac_report_15_12.pdf" target="_blank" rel="noopener">Public Accounts Committee, special report on Covid purchases</a></li>
+<li><a href="https://kla.kar.nic.in/assembly/commpac/pac_report_15_8.pdf" target="_blank" rel="noopener">Public Accounts Committee, 8th report (108 ambulance service)</a></li>
+</ul>
+<p class="note">Last updated 14 December 2026.</p>
+</div>
+
+<script>
+(function () {
+  const els = [...document.querySelectorAll('[data-kn]')];
+  els.forEach(el => { el.dataset.en = el.innerHTML });
+  function set(l) {
+    document.documentElement.lang = l;
+    els.forEach(el => { el.innerHTML = l === 'kn' ? el.dataset.kn : el.dataset.en; el.classList.toggle('kn', l === 'kn') });
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+    try { localStorage.setItem('lang', l) } catch (e) {}
+  }
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => set(b.dataset.l)));
+  let saved = 'en'; try { saved = localStorage.getItem('lang') || 'en' } catch (e) {}
+  if (saved === 'kn') set('kn');
+})();
+</script>
+<script data-goatcounter="https://gandaberunda.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

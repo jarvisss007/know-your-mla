@@ -8,13 +8,15 @@
     ['members.html', 'MLCs and MPs', 'ಪರಿಷತ್ ಸದಸ್ಯರು ಮತ್ತು ಸಂಸದರು'],
     ['money.html', 'What if?', 'ಹೀಗಾಗಿದ್ದರೆ?'],
     ['works.html', 'Works check', 'ಕಾಮಗಾರಿ ಪರಿಶೀಲನೆ'],
+    ['record.html', 'On the record', 'ಅಧಿಕೃತ ದಾಖಲೆ'],
     ['farmers.html', 'Farmers', 'ರೈತರು'],
     ['rti.html', 'File an RTI', 'ಮಾಹಿತಿ ಹಕ್ಕು'],
     ['findings.html', 'What we checked', 'ನಾವು ಪರಿಶೀಲಿಸಿದ್ದು']
   ];
+  var BASE = /\/reports\//.test(location.pathname) ? '../' : '';
   var here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   function link(l) {
-    return '<a href="' + l[0] + '"' + (l[0].toLowerCase() === here ? ' class="cur" aria-current="page"' : '') +
+    return '<a href="' + BASE + l[0] + '"' + (l[0].toLowerCase() === here ? ' class="cur" aria-current="page"' : '') +
       ' data-en="' + l[1] + '" data-knl="' + l[2] + '">' + l[1] + '</a>';
   }
 
@@ -22,7 +24,7 @@
   var nav = document.createElement('nav');
   nav.className = 'gbnav';
   nav.setAttribute('aria-label', 'Site');
-  nav.innerHTML = '<div class="gbnav-in"><a class="gbbrand" href="./">' + MARK + '<span>Gandaberunda</span></a>' +
+  nav.innerHTML = '<div class="gbnav-in"><a class="gbbrand" href="' + (BASE || './') + '">' + MARK + '<span>Gandaberunda</span></a>' +
     '<button type="button" class="gbmenu" aria-expanded="false" data-en="Menu" data-knl="ಮೆನು">Menu</button>' +
     '<div class="gblinks">' + LINKS.map(link).join('') + '</div><div class="gbtools"></div></div>';
   document.body.insertBefore(nav, document.body.firstChild);
