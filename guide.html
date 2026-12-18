@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A citizen's guide to Karnataka: who runs the state, how public money is approved and paid, where the national auditor found it leaking, why the north is poorer than the south, and how to check it yourself.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Karnataka works · Gandaberunda">
+<meta property="og:description" content="A citizen's guide to Karnataka: who runs the state, how public money is approved and paid, where the national auditor found it leaking, why the north is poorer than the south, and how to check it yourself.">
+<meta property="og:url" content="https://jarvisss007.github.io/know-your-mla/guide.html">
+<meta property="og:image" content="https://jarvisss007.github.io/know-your-mla/brand/gandaberunda-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>How Karnataka works · Gandaberunda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root {
+  --bg: #f5f6f8; --surface: #ffffff; --fg: #161a22; --muted: #5b6474; --line: #dde1e8;
+  --red: #c21f30; --redbg: #fbe9eb; --yellow: #f2b705; --chip: #eef0f4; --ok: #1a8f4c; --amber: #b45309;
+  --s1: #c21f30; --s2: #2f6fb5; --ctx: #a3abb8; --band: #fff4cc;
+  --display: "Space Grotesk", "Noto Sans Kannada", system-ui, sans-serif;
+  --body: "Noto Sans Kannada", system-ui, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11141a; --surface: #1a1e27; --fg: #eceef2; --muted: #9aa3b2; --line: #2b313d;
+  --red: #ef5261; --redbg: #3a1d22; --yellow: #f5c93a; --chip: #232835; --ok: #4fcf86; --amber: #f0a04b;
+  --s1: #ef5261; --s2: #5b9fe0; --ctx: #5d6676; --band: #3a3214; color-scheme: dark } }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6 }
+.wrap { max-width: 960px; margin: 0 auto; padding: 20px 16px 60px }
+header.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 28px }
+header.top a.home { color: var(--fg); text-decoration: none; font-family: var(--display); font-weight: 700 }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden }
+.lang button { font: inherit; font-size: .9rem; padding: 6px 14px; border: 0; background: var(--surface); color: var(--fg); cursor: pointer }
+.lang button[aria-pressed="true"] { background: var(--fg); color: var(--bg) }
+h1, h2, h3 { font-family: var(--display); line-height: 1.25; margin: 0; text-wrap: balance }
+h1 { font-size: clamp(30px, 6vw, 46px) }
+h2 { font-size: 24px; margin: 52px 0 6px; scroll-margin-top: 60px }
+h2 small { display: block; font: 600 12px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--red); margin-bottom: 4px }
+h3 { font-size: 17px }
+p { margin: 10px 0; max-width: 70ch }
+a { color: var(--red) }
+.eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px }
+.lede { color: var(--muted); font-size: 18px; max-width: 62ch; margin: 14px 0 0 }
+.hold { border: 1px dashed var(--amber); color: var(--amber); border-radius: 10px; padding: 8px 12px; font-size: 13.5px; margin-bottom: 22px }
+.keyfig { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin: 26px 0 0 }
+.keyfig div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px }
+.keyfig b { display: block; font-family: var(--display); font-size: 28px; line-height: 1.15 }
+.keyfig span { color: var(--muted); font-size: 14px }
+.keyfig cite { display: block; font-style: normal; font-size: 12px; color: var(--muted); margin-top: 6px; opacity: .85 }
+.says { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 26px }
+.says > div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px }
+.says > div:first-child { border-top: 4px solid var(--ok) } .says > div:last-child { border-top: 4px solid var(--amber) }
+.says ul { margin: 8px 0 0; padding-left: 18px; font-size: 15px } .says li { margin: 4px 0 }
+nav.toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin: 30px -16px 0; padding: 8px 16px; display: flex; gap: 6px; overflow-x: auto; white-space: nowrap; scrollbar-width: none }
+nav.toc a { font-size: 13.5px; font-weight: 600; text-decoration: none; color: var(--muted); padding: 5px 10px; border-radius: 999px; background: var(--chip) }
+nav.toc a:hover { color: var(--fg) }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 14px 0 }
+.src { color: var(--muted); font-size: 13px; margin: 8px 0 0; max-width: none }
+.note { color: var(--muted); font-size: 14.5px }
+.tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap }
+.t-rec { background: #e3f4ea; color: #146c3a } .t-claim { background: #fff4cc; color: #7a5b00 } .t-gap { background: var(--chip); color: var(--muted) }
+@media (prefers-color-scheme: dark) { .t-rec { background: #173726; color: #7fe0a6 } .t-claim { background: #3a3214; color: #f5c93a } }
+/* charts */
+.chart { position: relative }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible }
+.chart text { font-family: var(--body); font-size: 13px; fill: var(--fg) }
+.chart .m { fill: var(--muted) } .chart .v { font-family: var(--display); font-weight: 700 }
+.chart .grid { stroke: var(--line); stroke-width: 1 }
+.chart rect.bar { transition: opacity .15s } .chart g.row:hover rect.bar, .chart g.row:focus rect.bar { opacity: .8 }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13.5px; color: var(--muted); margin: 0 0 8px }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px }
+.tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg); font-size: 13px; line-height: 1.4; padding: 6px 10px; border-radius: 8px; max-width: 260px; opacity: 0; transition: opacity .12s; z-index: 3 }
+details.tbl { margin-top: 8px; font-size: 14px } details.tbl summary { cursor: pointer; color: var(--muted) }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin-top: 8px }
+th { text-align: left; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 9px 12px; border-bottom: 1px solid var(--line) }
+td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top }
+tr:last-child td { border-bottom: 0 } td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap }
+.tw { overflow-x: auto }
+/* timeline */
+.tl { position: relative; margin: 14px 0 0; padding-left: 26px }
+.tl::before { content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 3px; border-radius: 2px; background: var(--line) }
+.tl .mo { font: 700 12px var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 18px 0 6px }
+.ev { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 0 0 8px }
+.ev::before { content: ""; position: absolute; left: -23px; top: 15px; width: 11px; height: 11px; border-radius: 50%; background: var(--s2); border: 2px solid var(--bg) }
+.ev.claim::before { background: var(--yellow) } .ev.mark::before { background: var(--fg) }
+.ev.code { background: var(--band); border-color: var(--yellow) } .ev.code::before { background: var(--red) }
+.ev .d { font: 700 13px var(--display); color: var(--muted); margin-right: 8px }
+.ev b.t { font-family: var(--display) } .ev p { margin: 4px 0 0; font-size: 14.5px; color: var(--muted); max-width: none }
+.ev .amt { float: right; font: 700 15px var(--display); margin-left: 10px }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0 }
+.filters button, .tabs button { font: 600 14px var(--body); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); cursor: pointer }
+.filters button[aria-pressed="true"], .tabs button[aria-selected="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg) }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0 }
+.file { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 }
+.file div { background: var(--chip); border-radius: 10px; padding: 10px 12px } .file b { display: block; font: 700 21px var(--display) } .file span { font-size: 13px; color: var(--muted) }
+.seat ul { padding-left: 18px; margin: 8px 0 0; font-size: 15px } .seat li { margin: 5px 0 }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px }
+.score { display: flex; height: 16px; border-radius: 8px; overflow: hidden; gap: 2px; margin: 10px 0 6px }
+.score i { display: block }
+.ask { border-left: 4px solid var(--yellow) }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 10px 0 0 }
+.steps li { counter-increment: s; position: relative; padding: 0 0 12px 40px; font-size: 15px }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--yellow); color: #161a22; font: 700 14px/28px var(--display); text-align: center }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px }
+.kn { font-family: "Noto Sans Kannada", var(--body) }
+@media (max-width: 700px) { .says, .two { grid-template-columns: 1fr } .ev .amt { float: none; display: block; margin: 2px 0 0 } }
+@media print { nav.toc, .lang, .filters, .hold { display: none } body { background: #fff; color: #000 } }
+</style>
+<link rel="stylesheet" href="theme.css">
+<style>nav.toc { top: 52px } @media (max-width: 480px) { nav.toc { top: 44px } }</style>
+<!--gb-site-codes--><!--/gb-site-codes-->
+<style>
+.skip { position: absolute; left: -9999px } .skip:focus { left: 12px; top: 12px; z-index: 99; background: var(--fg); color: var(--bg); padding: 8px 12px; border-radius: 8px }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; border-radius: 4px }
+main ul { max-width: 72ch; padding-left: 20px } main li { margin: 6px 0 }
+h2.h3 { font-size: 17px; margin: 0 } h3.sub { margin-top: 24px }
+tbody th { text-align: left; font-size: 14.5px; letter-spacing: 0; text-transform: none; color: var(--fg); font-weight: 600; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; min-width: 150px }
+tr:last-child th { border-bottom: 0 }
+.bars { list-style: none; padding: 0 !important; margin: 12px 0 0; max-width: none !important }
+.bars li { display: grid; grid-template-columns: 110px 1fr 84px; align-items: center; gap: 10px; margin: 6px 0; font-size: 14.5px }
+.bars i { display: block; height: 18px; border-radius: 0 4px 4px 0; background: var(--s2) } .bars i.ctx { background: var(--ctx) }
+.bars b { font-family: var(--display); text-align: right; font-variant-numeric: tabular-nums }
+.srclist { padding-left: 20px; font-size: 14.5px } .srclist li { margin: 6px 0 }
+.tl p.mo { max-width: none }
+@media (max-width: 480px) { .bars li { grid-template-columns: 84px 1fr 76px } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the guide</a>
+<div class="wrap">
+<header class="top">
+  <a class="home" href="./">← Gandaberunda</a>
+</header>
+<main id="main">
+<p class="eyebrow">Citizen's guide · Karnataka</p>
+<h1>How Karnataka works, and where its money goes</h1>
+<p class="lede">Who runs the state, how a rupee travels from the budget to a road, where the auditor has found it going missing, why the north is poorer than the south, and how you can check any of it yourself. Every figure has its source beside it.</p>
+
+<div class="keyfig">
+  <div><b>Rs 4.13 lakh crore</b><span>the state plans to spend in 2026-27, not counting loan repayments.</span><cite>PRS budget analysis 2026-27</cite></div>
+  <div><b>59%</b><span>of the state's revenue is already committed to salaries, pensions and interest before anything else is decided.</span><cite>PRS budget analysis 2026-27</cite></div>
+  <div><b>6 times</b><span>the income per person in Bengaluru (Rs 8,55,960) compared with Kalaburagi (Rs 1,44,449) in 2024-25.</span><cite>Economic Survey 2025-26, as reported by ThePrint</cite></div>
+  <div><b>177 of 236</b><span>taluks counted as backward by the state's own committee in January 2026.</span><cite>Govinda Rao committee, as reported by Deccan Herald</cite></div>
+</div>
+
+<div class="says">
+  <div><h2 class="h3">What this page says</h2>
+    <ul>
+      <li>How the state is organised and who answers for what.</li>
+      <li>How public money is approved, released, paid and audited.</li>
+      <li>Where India's national auditor has found money leaking in Karnataka, in the auditor's own words.</li>
+      <li>What the records say about the gap between north and south.</li>
+    </ul></div>
+  <div><h2 class="h3">What it does not say</h2>
+    <ul>
+      <li>It does not say any named person stole money. An audit finding is about a system or a department.</li>
+      <li>It does not blame one party. The findings run across several governments.</li>
+      <li>It is not complete. Where we could not find a record, we say so.</li>
+      <li>It is not in Kannada yet. A Kannada version is to follow.</li>
+    </ul></div>
+</div>
+
+<nav class="toc" aria-label="On this page">
+  <a href="#who">Who runs it</a><a href="#budget">The budget</a><a href="#rupee">Path of a rupee</a><a href="#leaks">Where it leaks</a><a href="#trace">Trace it yourself</a><a href="#gap">North and south</a><a href="#history">The history</a><a href="#do">What you can do</a><a href="#help">Help us dig</a><a href="#sources">Sources</a>
+</nav>
+
+<h2 id="who"><small>1 · Who runs it</small><span>The state in one table</span></h2>
+<p>Karnataka is run by three sets of people: those you elect, the officers who carry out their decisions, and the bodies that check both.</p>
+<div class="tw"><table>
+<caption class="vh">Who does what in Karnataka's government</caption>
+<thead><tr><th scope="col">Body</th><th scope="col">Who they are</th><th scope="col">What they do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Legislative Assembly</th><td>224 MLAs, one per constituency, elected for five years</td><td>Passes laws and the budget. No money can leave the state's main account without its vote.</td></tr>
+<tr><th scope="row">Legislative Council</th><td>75 MLCs, chosen by MLAs, local bodies, graduates and teachers, plus some nominated</td><td>Reviews laws. It can delay but not block the budget.</td></tr>
+<tr><th scope="row">Chief Minister and Cabinet</th><td>Up to 34 ministers, all of them legislators</td><td>Decide policy and run the departments. They answer to the Assembly.</td></tr>
+<tr><th scope="row">Governor</th><td>Appointed by the President of India</td><td>Signs laws and orders. Acts on the Cabinet's advice in almost everything.</td></tr>
+<tr><th scope="row">Secretariat and departments</th><td>Career officers, headed by the Chief Secretary</td><td>Turn decisions into orders, tenders and payments. The Finance Department controls every release of money.</td></tr>
+<tr><th scope="row">Districts</th><td>31 districts in 4 divisions, each under a Deputy Commissioner</td><td>Land, law and order, elections, disaster relief and coordination.</td></tr>
+<tr><th scope="row">Panchayats</th><td>Zilla (district), taluk and gram panchayats, elected</td><td>Village roads, water, sanitation, the rural jobs scheme and local works.</td></tr>
+<tr><th scope="row">City bodies</th><td>City corporations, municipal councils and town panchayats, elected</td><td>Roads, drains, waste, building permission and property tax in towns.</td></tr>
+<tr><th scope="row">In Parliament</th><td>28 Lok Sabha and 12 Rajya Sabha members</td><td>Speak for the state in Delhi, where the state's share of central taxes is decided.</td></tr>
+</tbody></table></div>
+<h3 class="sub">Who checks them</h3>
+<div class="tw"><table>
+<caption class="vh">Bodies that check the government</caption>
+<thead><tr><th scope="col">Checker</th><th scope="col">What it can do</th></tr></thead>
+<tbody>
+<tr><th scope="row">Comptroller and Auditor General (CAG)</th><td>The national auditor. Audits every department and reports to the Assembly. Its reports are public.</td></tr>
+<tr><th scope="row">Public Accounts Committee</th><td>A committee of legislators that questions officers on the CAG's reports.</td></tr>
+<tr><th scope="row">Lokayukta</th><td>Investigates complaints of corruption and maladministration against public servants.</td></tr>
+<tr><th scope="row">Information Commission</th><td>Hears appeals when an office refuses a Right to Information request.</td></tr>
+<tr><th scope="row">High Court</th><td>Can strike down an order and direct an inquiry.</td></tr>
+<tr><th scope="row">You</th><td>Questions in the gram sabha or ward meeting, Right to Information requests, and your vote.</td></tr>
+</tbody></table></div>
+<p class="src">Constitution of India: Articles 164(1A) (size of the Cabinet), 168-171 (the two Houses), 202-207 (the budget), 243 onwards (panchayats and city bodies). Seat numbers: Karnataka Legislature and Election Commission of India.</p>
+
+<h2 id="budget"><small>2 · The budget</small><span>Where the money comes from and where it is already promised</span></h2>
+<div class="file">
+  <div><b>Rs 4,12,688 cr</b><span>planned spending in 2026-27, apart from repaying old loans</span></div>
+  <div><b>Rs 3,15,240 cr</b><span>expected income, apart from borrowing</span></div>
+  <div><b>Rs 97,448 cr</b><span>the gap, to be met by borrowing (2.9% of the state's economy)</span></div>
+  <div><b>Rs 2,20,000 cr</b><span>the state's own taxes, its largest source</span></div>
+  <div><b>Rs 1,85,025 cr</b><span>salaries, pensions and interest, fixed before the year begins</span></div>
+</div>
+<p>Put simply: of every Rs 100 the state spends, about Rs 76 comes from taxes and central transfers and about Rs 24 is borrowed. Well over half of its revenue is spoken for before a single new road or school is planned. That is why the contest over the remaining, flexible money is so sharp, and why special grants matter so much to an MLA.</p>
+<p class="src">PRS Legislative Research, Karnataka Budget Analysis 2026-27, from the state's budget documents. The Rs 76 and Rs 24 are our arithmetic from the first three figures.</p>
+
+<h2 id="rupee"><small>3 · Path of a rupee</small><span>From the budget speech to a finished road</span></h2>
+<p>Each step leaves a document. If you know the steps, you know what to ask for.</p>
+<ol class="steps">
+  <li><b>The Assembly votes the budget.</b> Spending is split into numbered grants and "heads of account", codes that say what the money is for.</li>
+  <li><b>The Finance Department releases the money</b> to a department, in instalments, by a written release order.</li>
+  <li><b>The department approves a work.</b> An "administrative approval" names the work, its cost and its head of account. An engineer then signs a "technical sanction" on the estimate.</li>
+  <li><b>A contractor is chosen.</b> Usually by tender on the state's procurement portal. Small works, and works given to government agencies under an exemption in the procurement law, can skip the tender.</li>
+  <li><b>The work is done and measured.</b> An engineer records quantities in a "measurement book". This is the single most important document for checking a work.</li>
+  <li><b>A bill is raised and paid</b> through Khajane-II, the state's online treasury, straight to the contractor's bank account.</li>
+  <li><b>The accounts are compiled</b> by the Accountant General and published each year as the Finance Accounts and Appropriation Accounts.</li>
+  <li><b>The CAG audits</b> and reports to the Assembly. The Public Accounts Committee then calls the officers.</li>
+</ol>
+<p class="note">Not all money takes this road. Welfare money goes straight to bank accounts. Central scheme money passes through special bank accounts. Some is handed to boards and corporations, where it counts as "spent" the day it is transferred, even if nothing has been built. Each of those routes is followed step by step on <a href="money.html">Where the money goes</a>.</p>
+<p class="src">Constitution Articles 204 and 266(3); Karnataka Transparency in Public Procurements Act 1999; CAG State Finances Audit Reports for 2023-24 and 2024-25.</p>
+
+<h2 id="leaks"><small>4 · Where it leaks</small><span>Ten weak points, in the auditor's own words</span></h2>
+<div class="card ask"><p><b>Read this first.</b> These are failures of control that the CAG documented in Karnataka. The rupee figure is the amount the auditor says was affected. It is not an amount stolen, and no named person is accused, unless the auditor's own words say so, and those words are quoted. We checked each quotation against the original report on 18 December 2026.</p></div>
+<div class="tw"><table>
+<caption class="vh">Ten documented weak points in Karnataka's public spending</caption>
+<thead><tr><th scope="col">Weak point</th><th scope="col">What the auditor found</th><th scope="col" class="n">Rs crore</th></tr></thead>
+<tbody>
+<tr><th scope="row">Spending before the Assembly approves</th><td>Orders for spending were "issued prior to Legislative approval", through 118 executive orders across 21 grants, and approved afterwards.<br><span class="note">State Finances 2024-25, para 2.5.1.1</span></td><td class="n">10,035</td></tr>
+<tr><th scope="row">The March rush</th><td>18.94% of the whole year's spending happened in March 2025. On the last day alone, 31 March, the state spent the figure shown.<br><span class="note">State Finances 2024-25, para 2.5.8</span></td><td class="n">10,093</td></tr>
+<tr><th scope="row">Money parked outside the budget</th><td>Balance in "personal deposit" accounts at year end. Most of it (Rs 22,115 crore) is one mining-restoration fund. Of the rest, the auditor says keeping "such large sums of money was against principle of Legislative financial control".<br><span class="note">State Finances 2024-25, paras 3.5 and 3.14</span></td><td class="n">29,770</td></tr>
+<tr><th scope="row">"Spent" but sitting in a bank</th><td>Grants to welfare corporations "remained in the bank accounts of the Corporations outside the Government Account in-spite of being shown as expended".<br><span class="note">State Finances 2024-25, para 2.7.1.2</span></td><td class="n">412</td></tr>
+<tr><th scope="row">The catch-all account head</th><td>Spending booked under "Other Expenditure" (minor head 800), a practice the auditor says "renders the accounts opaque".<br><span class="note">State Finances 2024-25, para 3.6</span></td><td class="n">7,588</td></tr>
+<tr><th scope="row">Splitting one work into many</th><td>In the rural jobs scheme, 13 gram panchayats "had split 65 works" into 463 smaller ones, spending the figure shown "without obtaining the sanction of competent authority".<br><span class="note">Rural jobs scheme audit, Report 13 of 2025, para 5.6</span></td><td class="n">28</td></tr>
+<tr><th scope="row">Paying on doubtful records</th><td>Wages paid on muster rolls made outside the official system in 39 gram panchayats. Separately, under the heading "Fraudulent payment for housing works", Rs 1.19 crore was paid in 653 cases.<br><span class="note">Report 13 of 2025, paras 5.14.7 and 5.2.2</span></td><td class="n">4.2</td></tr>
+<tr><th scope="row">Found, but never recovered</th><td>Village social audits recorded 79,284 issues of "financial misappropriation" in the rural jobs scheme over five years. Where action was reported, 80% of the amount "was settled without any recovery". The claimed 94% recovery "was incorrect and misleading".<br><span class="note">Report 13 of 2025, para 6.4.8</span></td><td class="n">187</td></tr>
+<tr><th scope="row">Overpaying the contractor</th><td>On one drinking-water project, a recovery was not made, "resulting in excess benefit to the contractors". The report also prints the government's reply. The project's approved cost rose from Rs 8,323 crore to Rs 23,252 crore.<br><span class="note">Yettinahole audit, Report 10 of 2025, paras 2.1 and 3.2.2.2</span></td><td class="n">181</td></tr>
+<tr><th scope="row">Known losses left open</th><td>"41 cases of misappropriation, losses, theft, etc." were pending at 31 March 2025. In the same report: 4,328 projects unfinished, with Rs 5,066 crore already spent on them.<br><span class="note">State Finances 2024-25, paras 3.12 and 1.6.2</span></td><td class="n">150</td></tr>
+</tbody></table></div>
+<p class="note">Two patterns recur. Money is moved so that it counts as spent before anything is built. And when a loss is found, very little is recovered. More official findings, each with its own source, are on <a href="record.html">On the record</a>; works given without a tender are on the <a href="works.html">Works check</a>; large grants before by-elections are on <a href="byelection.html">Three seats, one by-election</a>.</p>
+
+<h2 id="trace"><small>5 · Trace it yourself</small><span>Start with what you can see, then climb back</span></h2>
+<p>Pick one thing: a road, a borewell, a payment that should have come. Find its number (work ID, tender ID, job card number). Then ask for the document each step creates.</p>
+<div class="tw"><table>
+<caption class="vh">Which records are public and which need a Right to Information request</caption>
+<thead><tr><th scope="col">Record</th><th scope="col">How to get it</th><th scope="col">Where</th></tr></thead>
+<tbody>
+<tr><th scope="row">Budget books</th><td><span class="tag t-rec">Public</span></td><td><a href="https://finance.karnataka.gov.in" rel="noopener">Finance Department</a></td></tr>
+<tr><th scope="row">Yearly accounts and audit reports</th><td><span class="tag t-rec">Public</span></td><td><a href="https://cag.gov.in/en/audit-report" rel="noopener">cag.gov.in</a></td></tr>
+<tr><th scope="row">Answers given to MLAs and MLCs</th><td><span class="tag t-rec">Public</span></td><td><a href="https://kla.kar.nic.in" rel="noopener">Karnataka Legislature</a></td></tr>
+<tr><th scope="row">Tenders and who won them</th><td><span class="tag t-rec">Public</span> for tendered works only</td><td><a href="https://kppp.karnataka.gov.in" rel="noopener">Procurement portal</a></td></tr>
+<tr><th scope="row">Rural jobs scheme: muster rolls, payments, photos</th><td><span class="tag t-rec">Public</span>, down to each job card</td><td><a href="https://nrega.nic.in" rel="noopener">nrega.nic.in</a></td></tr>
+<tr><th scope="row">Panchayat plans and vouchers</th><td><span class="tag t-rec">Public</span> where paid through the portal</td><td><a href="https://egramswaraj.gov.in" rel="noopener">eGramSwaraj</a></td></tr>
+<tr><th scope="row">Approval order, estimate, agreement</th><td><span class="tag t-claim">RTI</span></td><td>The engineer's division office</td></tr>
+<tr><th scope="row">Measurement book and bills</th><td><span class="tag t-claim">RTI</span></td><td>The engineer's division office</td></tr>
+<tr><th scope="row">Date and amount paid to a contractor</th><td><span class="tag t-claim">RTI</span></td><td>The drawing officer or district treasury</td></tr>
+<tr><th scope="row">A corporation's bank and deposit balances</th><td><span class="tag t-claim">RTI</span></td><td>The corporation</td></tr>
+<tr><th scope="row">Audit inspection reports on one office</th><td><span class="tag t-gap">Not public as a rule</span></td><td>Accountant General, Bengaluru</td></tr>
+</tbody></table></div>
+<div class="card"><h3>A road or a building, step by step</h3>
+<ol class="steps">
+  <li>Read the board at the site: work name, agency, cost, contractor.</li>
+  <li>Search the procurement portal for the tender. If it is not there, the work was probably under the tender limit or given directly to an agency.</li>
+  <li>File a Right to Information request with the division office for the approval order, estimate, agreement, measurement book pages, bills and payment dates.</li>
+  <li>The approval order names the head of account. Look that head up in the budget book and the year's Appropriation Accounts.</li>
+  <li>Go and look. Compare what was measured and paid for with what is on the ground.</li>
+</ol>
+<p class="note">Ready-made request letters are on <a href="rti.html">File an RTI</a>.</p></div>
+
+<h2 id="gap"><small>6 · North and south</small><span>The gap is real, it is old, and it has grown</span></h2>
+<p>People in the north of the state often say development never reached them. The records support the first half of that plainly: the gap exists and has widened. They are less simple about why.</p>
+<div class="card">
+  <h3>Income per person in 2019-20: six north-eastern districts against the state average</h3>
+  <ul class="bars">
+    <li><span>State average</span><i style="width:100%" class="ctx"></i><b>2,22,002</b></li>
+    <li><span>Ballari</span><i style="width:78%"></i><b>1,73,529</b></li>
+    <li><span>Raichur</span><i style="width:52%"></i><b>1,16,389</b></li>
+    <li><span>Yadgir</span><i style="width:51%"></i><b>1,12,937</b></li>
+    <li><span>Bidar</span><i style="width:50%"></i><b>1,11,750</b></li>
+    <li><span>Koppal</span><i style="width:50%"></i><b>1,10,886</b></li>
+    <li><span>Kalaburagi</span><i style="width:45%"></i><b>1,00,446</b></li>
+  </ul>
+  <p class="src">Rupees per person per year. CAG performance audit of the Kalyana Karnataka Region Development Board (2022), Chapter 2, Table 2.2, from the Economic Survey of Karnataka.</p>
+</div>
+<h3 class="sub">What the records show</h3>
+<ul>
+  <li><b>The gap widened after special status.</b> In 2013 the Constitution gave the north-eastern districts special status (Article 371J) and a development board. Between 2013-14 and 2019-20 the state's income per person grew 74.84%. In every one of the six districts it grew more slowly, from 47.96% in Kalaburagi to 63.64% in Yadgir. Kalaburagi was 46.54% below the state average in 2013-14 and 54.75% below it in 2019-20. <span class="note">CAG, same chapter, Table 2.2 and Chart 2.4.</span></li>
+  <li><b>The most backward taluks did not move.</b> In 2002 a state committee under D M Nanjundappa found 114 of 175 taluks backward, 39 of them "most backward". Of those 39, 21 were in the north-east. The auditor re-ran the same index with 2019-20 data: 38 most backward taluks, and again 21 in the north-east. <span class="note">CAG, same chapter, para 2.4 and Table 2.3.</span></li>
+  <li><b>It shows from space.</b> Night-time light grew 19% across the state between 2015 and 2020, and 14.20% in the north-east, the lowest of the four regions. <span class="note">CAG, same chapter, Table 2.4, from a study by ISRO's remote sensing centre.</span></li>
+  <li><b>The latest numbers are wider still.</b> For 2024-25 the state's Economic Survey puts income per person at Rs 1,44,449 in Kalaburagi and Rs 8,55,960 in Bengaluru. Bengaluru Urban district alone produced 40.4% of the state's economy. A separate budget analysis reads the same Survey the same way: Bengaluru highest, the Kalaburagi region lowest. <span class="note">Economic Survey 2025-26, as reported by ThePrint, 10 March 2026, and by PRS Legislative Research. We could not open the Survey's own table.</span></li>
+  <li><b>The state's own committee agrees.</b> In January 2026 a committee under economist M Govinda Rao reported 177 of 236 taluks as backward and said backwardness is "predominantly a North Karnataka phenomenon". A member said not one taluk in the north-east is in the "developed" group. The committee sorts taluks into four equal groups, so the 177 partly reflects its method. <span class="note">Deccan Herald, 3 and 22 February 2026. We have not read the committee's report itself.</span></li>
+</ul>
+<h3 class="sub">Was money sent? Yes. What happened to it?</h3>
+<p>Money was allotted. A press report of the 2026 committee puts spending on regional imbalance at Rs 32,000 crore over a decade and a half. The 2026-27 budget sets aside a further Rs 3,000 crore for the north-east's development plan, which now covers seven districts since Vijayanagara was carved out of Ballari (PRS budget analysis). The question is what it bought. The auditor's 2022 report on the north-east's development board found:</p>
+<ul>
+  <li>The board "did not collect the required data", so it could not show whether its work reduced the gap.</li>
+  <li>It did not draw up a long-term plan, and its yearly plans "did not specify any targets".</li>
+  <li>It "focused more on providing road connectivity", while education, agriculture, health and skill development "did not receive adequate coverage".</li>
+  <li>"Works were declared completed with nil or partial expenditure indicating inaccurate reporting of completion".</li>
+  <li>In five years the board spent 74% of the money released to it.</li>
+</ul>
+<p class="src">CAG performance audit of the Kalyana Karnataka Region Development Board (2022): Executive Summary and Chapter 2.</p>
+<div class="card ask"><p><b>What we can and cannot say.</b> The records show that money was allotted, that much of it went into roads, that nobody measured the results, and that the gap grew. They do not show that MLAs took the money. That would need evidence about named people, such as a court, Lokayukta or audit finding, and we have not seen one that says so. What the records do support is a failure of planning and checking that lasted through several governments.</p></div>
+
+<h2 id="history"><small>7 · The history</small><span>One state, stitched together from five</span></h2>
+<p>Before 1956 there was no single Kannada-speaking state. Its people lived under five different administrations, which invested very differently. That head start still shows.</p>
+<div class="tw"><table>
+<caption class="vh">The five areas that became Karnataka</caption>
+<thead><tr><th scope="col">Area before 1956</th><th scope="col">Ruled by</th><th scope="col">Districts today (roughly)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Old Mysore</th><td>The Maharajas of Mysore, a princely state under British oversight</td><td>Bengaluru, Mysuru, Mandya, Tumakuru, Hassan, Kolar, Shivamogga, Chitradurga and neighbours</td></tr>
+<tr><th scope="row">Bombay Karnataka (now Kittur Karnataka)</th><td>The British, as part of Bombay Presidency</td><td>Belagavi, Dharwad, Vijayapura, Bagalkot, Gadag, Haveri, Uttara Kannada</td></tr>
+<tr><th scope="row">Hyderabad Karnataka (now Kalyana Karnataka)</th><td>The Nizam of Hyderabad, until 1948</td><td>Kalaburagi, Bidar, Raichur, Koppal, Yadgir</td></tr>
+<tr><th scope="row">Madras Karnataka</th><td>The British, as part of Madras Presidency</td><td>Ballari, Dakshina Kannada, Udupi, Kollegal</td></tr>
+<tr><th scope="row">Coorg</th><td>The British, as a small separate province</td><td>Kodagu</td></tr>
+</tbody></table></div>
+<div class="tl">
+  <p class="mo">Old Mysore builds early</p>
+  <div class="ev"><span class="d">1881</span><b class="t">A Representative Assembly meets in Mysore</b><p>The princely state is handed back to its Maharaja, and an assembly of citizens is set up to hear the government's yearly account.</p></div>
+  <div class="ev"><span class="d">1902</span><b class="t">Hydro-electric power from Shivanasamudra</b><p>Built to power the Kolar gold mines. Bengaluru gets electric street lights in 1905.</p></div>
+  <div class="ev"><span class="d">1909-1923</span><b class="t">Institutions follow</b><p>The Indian Institute of Science (1909), the Bank of Mysore (1913), the University of Mysore (1916), the Bhadravati iron works (1923) and the Krishnarajasagara dam on the Kaveri.</p></div>
+  <p class="mo">The north joins later</p>
+  <div class="ev mark"><span class="d">1948</span><b class="t">Hyderabad state joins India</b><p>Its Kannada districts lay far from the Nizam's capital. Histories of the region describe little investment there in schools, irrigation or industry.</p></div>
+  <div class="ev mark"><span class="d">1 Nov 1956</span><b class="t">One state</b><p>The States Reorganisation Act joins the five areas into Mysore State. It is renamed Karnataka in 1973.</p></div>
+  <div class="ev claim"><span class="d">1970-71</span><b class="t">Incomes were still close</b><p>Income per person was reported as Rs 622 in Kalaburagi and Rs 699 in Bengaluru Urban. Most of today's gap opened after this.</p></div>
+  <p class="mo">Trying to close the gap</p>
+  <div class="ev"><span class="d">2002</span><b class="t">The Nanjundappa committee</b><p>Finds 114 of 175 taluks backward. It is reported to have recommended a special plan of Rs 31,000 crore over eight years.</p></div>
+  <div class="ev"><span class="d">2013</span><b class="t">Article 371J</b><p>The Constitution gives the north-eastern districts special status and a development board. The region is renamed Kalyana Karnataka in 2019.</p></div>
+  <div class="ev"><span class="d">2022</span><b class="t">The auditor reports</b><p>The region "continued to remain backward" even after the board was set up.</p></div>
+  <div class="ev"><span class="d">Jan 2026</span><b class="t">A second committee</b><p>The Govinda Rao committee counts 177 of 236 taluks as backward and estimates Rs 43,914 crore of spending over five years.</p></div>
+</div>
+<p class="src">History before 1956: standard reference histories and the institutions' own accounts; it is background, not a finding of ours. 1956: States Reorganisation Act 1956. 1970-71 incomes: ThePrint, 10 March 2026, citing state data. 2002, 2013 and 2022: CAG audit of the Kalyana Karnataka board, Executive Summary and Chapter 2. Plan size and 2026: Deccan Herald, 3 and 22 February 2026, and press summaries.</p>
+<p class="note">History explains where the gap began. It does not explain why it grew after 1970, or after 2013. Those are choices made since, and they are what sections 4 and 6 are about.</p>
+
+<h2 id="do"><small>8 · What you can do</small><span>Six things that take an hour or less</span></h2>
+<ol class="steps">
+  <li><b>Look up your MLA</b> on the <a href="./">home page</a>.</li>
+  <li><b>Check one work near you</b> against the procurement portal or the rural jobs website. Take a dated photo.</li>
+  <li><b>Go to your gram sabha or ward meeting</b> and ask to see the list of works and payments.</li>
+  <li><b>File one RTI.</b> The application fee is Rs 10. Use a letter from <a href="rti.html">File an RTI</a>.</li>
+  <li><b>Read one audit summary.</b> Each CAG report opens with a short overview.</li>
+  <li><b>Tell us what you find</b>, using the link in the next section.</li>
+</ol>
+
+<h2 id="help"><small>9 · Help us dig</small><span>What we are still looking for</span></h2>
+<div class="card ask">
+<ul>
+  <li>The full report of the Govinda Rao committee on regional imbalances (January 2026). We have only press accounts.</li>
+  <li>Year-by-year spending under the Special Development Plan, by taluk.</li>
+  <li>The Kalyana Karnataka board's works list with payments, and any audit of its accounts.</li>
+  <li>District income per person, year by year, from the Economic Survey tables.</li>
+  <li>Corrections. If a figure here is wrong or out of date, we want to know.</li>
+</ul>
+<p>Send a document or a correction by <a href="https://github.com/jarvisss007/know-your-mla/issues/new" rel="noopener">opening an issue on GitHub</a>. Say where the document came from. We publish only what we can trace to a public record.</p>
+</div>
+
+<h2 id="sources"><small>10 · Sources</small><span>Every document used on this page</span></h2>
+<ul class="srclist">
+  <li><a href="https://cag.gov.in/uploads/download_audit_report/2026/Report-of-the-Comptroller-and-Auditor-General-of-India-on-State-Finances-for-the-year-2024-25---English-(1)-069c4e127015905.57315868.pdf" rel="noopener">CAG, State Finances Audit Report 2024-25 (Report 2 of 2026)</a></li>
+  <li><a href="https://cag.gov.in/webroot/uploads/download_audit_report/2025/English-final-pdf-MGNREGS-with-signature-069c27a99698a17.10858290.pdf" rel="noopener">CAG, performance audit of the rural jobs scheme in Karnataka (Report 13 of 2025)</a></li>
+  <li><a href="https://cag.gov.in/uploads/download_audit_report/2025/1.-FINAL-PRINTABLE-BOND-COPY-24.12.2025-(ENGLISH)-0697c9e632f2512.57145486.pdf" rel="noopener">CAG, performance audit of the Yettinahole drinking water project (Report 10 of 2025)</a></li>
+  <li>CAG, performance audit of the Kalyana Karnataka Region Development Board (2022): <a href="https://cag.gov.in/uploads/download_audit_report/2022/Executive-summary-063f74dd849f3e5.57928385.pdf" rel="noopener">Executive Summary</a> and <a href="https://cag.gov.in/uploads/download_audit_report/2022/Chapter-2-Status-of-the-Region-063f74dd85655a8.95243966.pdf" rel="noopener">Chapter 2</a></li>
+  <li><a href="https://prsindia.org/budgets/states/Karnataka-budget-analysis-2026-27" rel="noopener">PRS Legislative Research, Karnataka Budget Analysis 2026-27</a></li>
+  <li><a href="https://theprint.in/india/karnatakas-economic-survey-lays-bare-a-500-income-gulf-between-its-richest-and-poorest-districts/2874071" rel="noopener">ThePrint, 10 March 2026, on the Economic Survey of Karnataka 2025-26</a></li>
+  <li><a href="https://www.deccanherald.com/india/karnataka/state-of-contrasts-backward-taluks-rise-to-177-as-north-karnataka-drives-problem-3884799" rel="noopener">Deccan Herald, 3 February 2026, on the Govinda Rao committee report</a></li>
+  <li><a href="https://www.deccanherald.com/india/karnataka/spending-without-results-karnataka-warned-of-widening-regional-inequality-3907266" rel="noopener">Deccan Herald, 22 February 2026, on the committee's spending estimate</a></li>
+</ul>
+<p class="note">Press reports are used only where we could not open the original document, and each is labelled. Checked on 18 December 2026.</p>
+</main>
+<footer>
+  <p><a href="byelection.html">Three seats, one by-election →</a> · <a href="record.html">On the record →</a> · <a href="works.html">Works check →</a></p>
+  <p><a href="./">Gandaberunda · Know your MLA</a></p>
+</footer>
+</div>
+<script src="site.js"></script>
+</body>
+</html>
