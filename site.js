@@ -6,6 +6,7 @@
   var LINKS = [
     ['index.html#find', 'Find your MLA', 'ನಿಮ್ಮ ಶಾಸಕರು'],
     ['members.html', 'MLCs and MPs', 'ಪರಿಷತ್ ಸದಸ್ಯರು ಮತ್ತು ಸಂಸದರು'],
+    ['guide.html', 'How Karnataka works', 'ಕರ್ನಾಟಕ ಹೇಗೆ ನಡೆಯುತ್ತದೆ'],
     ['money.html', 'What if?', 'ಹೀಗಾಗಿದ್ದರೆ?'],
     ['works.html', 'Works check', 'ಕಾಮಗಾರಿ ಪರಿಶೀಲನೆ'],
     ['record.html', 'On the record', 'ಅಧಿಕೃತ ದಾಖಲೆ'],
