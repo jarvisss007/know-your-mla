@@ -126,6 +126,24 @@ tr:last-child th { border-bottom: 0 }
 .tl p.mo { max-width: none }
 @media (max-width: 480px) { .bars li { grid-template-columns: 84px 1fr 76px } }
 </style>
+<style>
+.viz { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 14px 0 }
+.viz h3 { font-size: 15.5px; margin: 0 0 2px } .viz p.cap { color: var(--muted); font-size: 13.5px; margin: 0 0 8px; max-width: none }
+.bars.wide li { grid-template-columns: 200px 1fr 92px }
+.bars i.law { background: var(--ctx) } .bars i.hot { background: var(--s1) }
+.paid { display: flex; height: 22px; border-radius: 6px; overflow: hidden; gap: 2px; margin: 10px 0 6px; background: var(--line) }
+.paid i { display: block; height: 100% } .paid i.y { background: var(--s2) } .paid i.n { background: var(--s1) }
+.key { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13.5px; color: var(--muted) } .key b { color: var(--fg) }
+.key span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; background: var(--s2) } .key span.n::before { background: var(--s1) }
+.four { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 10px 0 4px }
+.four div { border-radius: 10px; padding: 10px 12px; background: var(--chip); border-top: 4px solid var(--ctx) }
+.four div.stop { border-top-color: var(--s1) } .four b { display: block; font: 700 22px var(--display) } .four span { font-size: 13px; color: var(--muted); display: block }
+.four em { font-style: normal; font-weight: 600; font-size: 13px; display: block; margin-top: 4px }
+.min { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; margin: 14px 0 0 }
+.min a { display: block; text-decoration: none; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--yellow); border-radius: 10px; padding: 12px 14px; font-size: 15px }
+.min a:hover { border-color: var(--fg) } .min a b { display: block; font-family: var(--display) } .min a span { color: var(--muted); font-size: 14px }
+@media (max-width: 700px) { .four { grid-template-columns: 1fr 1fr } .bars.wide li { grid-template-columns: 120px 1fr 80px } }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
@@ -146,6 +164,16 @@ tr:last-child th { border-bottom: 0 }
   <div><b>3 of 4</b><span>Cabinet decisions to drop criminal cases, under two governments, stayed or set aside by the High Court</span><cite>Court reports</cite></div>
 </div>
 
+<h2 class="h3" style="margin-top:30px">The page in one minute</h2>
+<div class="min">
+  <a href="#own"><b>They set their own pay and skip their own rules</b><span>Pay doubled in 2025. The House has missed its 60-day law every year since 2002.</span></a>
+  <a href="#cases"><b>Cabinets drop criminal cases against their own side</b><span>Both governments did it. The High Court stopped three of four attempts.</span></a>
+  <a href="#fines"><b>The State does not pay its own fines</b><span>About 2% of traffic fines on government vehicles were paid.</span></a>
+  <a href="#land"><b>Land went to the ineligible while others waited 18 years</b><span>The national auditor's finding on committees chaired by legislators.</span></a>
+  <a href="#answer"><b>After a disaster, officials are suspended</b><span>Ministers stayed, or resigned and were later cleared.</span></a>
+  <a href="#do"><b>What you can do about it</b><span>Six things that take an hour or less.</span></a>
+</div>
+
 <div class="says">
   <div><h2 class="h3">How this page works</h2>
   <ul>
@@ -164,10 +192,29 @@ tr:last-child th { border-bottom: 0 }
 </div>
 
 <nav class="toc" aria-label="Sections">
-  <a href="#own">Their own rules</a><a href="#cases">Dropped cases</a><a href="#fines">Fines and banners</a><a href="#land">Land</a><a href="#answer">Who answered</a><a href="#road">On the road</a><a href="#uniform">In uniform</a><a href="#house">House and watchdogs</a><a href="#other">The other side</a><a href="#help">Help us dig</a><a href="#sources">Sources</a>
+  <a href="#own">Their own rules</a><a href="#cases">Dropped cases</a><a href="#fines">Fines and banners</a><a href="#land">Land</a><a href="#answer">Who answered</a><a href="#road">On the road</a><a href="#uniform">In uniform</a><a href="#house">House and watchdogs</a><a href="#other">The other side</a><a href="#do">What you can do</a><a href="#help">Help us dig</a><a href="#sources">Sources</a>
 </nav>
 
 <h2 id="own"><small>1 · Their own rules</small><span>What the legislature asks of itself</span></h2>
+<div class="viz" role="img" aria-label="Sitting days of the Karnataka Assembly against the 60 days the law requires: average 33 a year in 2018 to 2023, 39 in 2023, 34 in 2025.">
+  <h3>Days the Assembly sat, against the 60 its own law requires</h3>
+  <p class="cap">Days per year. Source: PRS Legislative Research.</p>
+  <ul class="bars wide">
+    <li><span>The law (2005 Act)</span><i class="law" style="width:100%"></i><b>60 days</b></li>
+    <li><span>Average, 2018 to 2023</span><i class="hot" style="width:55%"></i><b>33</b></li>
+    <li><span>2023</span><i class="hot" style="width:65%"></i><b>39</b></li>
+    <li><span>2025</span><i class="hot" style="width:56.7%"></i><b>34</b></li>
+  </ul>
+</div>
+<div class="viz" role="img" aria-label="Chief Minister's monthly salary: 50,000 rupees before February 2022, 75,000 after, and 1,50,000 after March 2025.">
+  <h3>The Chief Minister's monthly salary, set by the legislature</h3>
+  <p class="cap">Rupees a month, salary only, before allowances. Sources: the 2022 report and the 2025 Bill.</p>
+  <ul class="bars wide">
+    <li><span>Before February 2022</span><i style="width:33.3%"></i><b>50,000</b></li>
+    <li><span>After February 2022</span><i style="width:50%"></i><b>75,000</b></li>
+    <li><span>After March 2025</span><i style="width:100%"></i><b>1,50,000</b></li>
+  </ul>
+</div>
 <div class="tw"><table>
 <thead><tr><th>The rule</th><th>What happened</th><th>What followed</th></tr></thead>
 <tbody>
@@ -182,6 +229,16 @@ tr:last-child th { border-bottom: 0 }
 
 <h2 id="cases"><small>2 · Dropped cases</small><span>Two governments withdrew prosecutions. The court stopped both.</span></h2>
 <p>A Cabinet can ask prosecutors to withdraw a criminal case. Both the previous and the present government used that power for cases involving their own side or their supporters, among others.</p>
+<div class="viz">
+  <h3>Four attempts to drop cases, and what the High Court did</h3>
+  <div class="four">
+    <div class="stop"><b>61</b><span>2020 · previous government</span><em>Stayed</em></div>
+    <div class="stop"><b>43</b><span>2024 · present ruling party</span><em>Set aside</em></div>
+    <div><b>60</b><span>2025 · present ruling party</span><em>No court order found</em></div>
+    <div class="stop"><b>52</b><span>2026 · present ruling party</span><em>Stayed</em></div>
+  </div>
+  <p class="cap">Number of criminal cases in each Cabinet decision. Red marks a decision the court stopped.</p>
+</div>
 <div class="tw"><table>
 <thead><tr><th>Government and date</th><th class="n">Cases</th><th>Whose cases</th><th>What the High Court did</th></tr></thead>
 <tbody>
@@ -194,6 +251,11 @@ tr:last-child th { border-bottom: 0 }
 <p class="note">Withdrawing a prosecution is a lawful power, used with the court's consent. An ordinary accused person has no Cabinet to ask.</p>
 
 <h2 id="fines"><small>3 · Fines and banners</small><span>When the State is the one being fined</span></h2>
+<div class="viz" role="img" aria-label="Traffic fines on government vehicles: 47.72 lakh rupees paid, about 2 percent, and 19.55 crore rupees unpaid, about 98 percent.">
+  <h3>Traffic fines on government vehicles: Rs 20.03 crore</h3>
+  <div class="paid"><i class="y" style="width:2.4%"></i><i class="n" style="width:97.6%"></i></div>
+  <div class="key"><span><b>Rs 47.72 lakh</b> paid, about 2%</span><span class="n"><b>Rs 19.55 crore</b> unpaid, about 98%</span></div>
+</div>
 <ul>
   <li><b>Government vehicles.</b> A member of the Legislative Council asked whether the Government knew that its vehicles had more than 85,000 traffic cases in three and a half years, with fines of Rs 20.03 crore, of which Rs 47.72 lakh, about 2%, had been paid. The Home Minister's written answer on 11 December 2026 was one word: yes, it has come to notice. The figures are the member's; the answer gives no table of its own. It says notices and reminders are being sent to department heads. We found no like-for-like payment rate for the public.</li>
   <li><b>Illegal banners.</b> In August 2023 the High Court was told the Bengaluru city corporation had identified 59,413 unauthorised banners and flexes and lodged 134 complaints and 40 police cases. The court called the corporation's compliance report "nothing but an eye wash".</li>
@@ -287,7 +349,18 @@ tr:last-child th { border-bottom: 0 }
 </ul>
 <p class="src">Sources: <a href="https://assets.thehansindia.com/auto/cm-bjp-chief-avail-50-traffic-fine-discount-clear-pending-violations-1004697" rel="noopener">The Hans India, September 2025</a>; <a href="https://www.thenewsminute.com/karnataka/bengaluru-court-gives-clean-chit-to-siddaramaiah-and-wife-in-muda-case-accepts-lokayukta-report" rel="noopener">The News Minute, 28 January 2026</a>; <a href="https://www.thenewsminute.com/karnataka/former-bjp-minister-gali-janardhan-reddy-sentenced-to-7-years-in-illegal-mining-case" rel="noopener">The News Minute, 6 May 2025</a>; <a href="https://www.thenewsminute.com/karnataka/why-court-acquitted-bs-yeddyurappa-mining-case-52108" rel="noopener">The News Minute, 29 October 2016</a>.</p>
 
-<h2 id="help"><small>10 · Help us dig</small><span>What we are still looking for</span></h2>
+<h2 id="do"><small>10 · What you can do</small><span>Six things that take an hour or less</span></h2>
+<ol class="steps">
+  <li><b>Look up your own MLA.</b> Every candidate's sworn affidavit, with declared assets and pending cases, is public on the Election Commission's site and on myneta.info. Read it before the next election, not after.</li>
+  <li><b>Ask whether your MLA filed this year's asset statement.</b> The Lokayukta publishes the names of those who did not. If your MLA is on the list, ask them why, in writing or at a public meeting.</li>
+  <li><b>Watch one day of the Assembly.</b> Sittings are streamed. Count how many members are in the House, and note what was passed without discussion.</li>
+  <li><b>Use the information law.</b> Any citizen can ask a public office for a record for Rs 10. Our <a href="rti.html">ready letters</a> show how. If the office refuses, appeal: officials who deny information can be fined.</li>
+  <li><b>Ask a legislator to ask.</b> Written questions in the Assembly and Council get answers on the record, as the traffic-fines question on this page did. Send your MLA or MLC one precise question.</li>
+  <li><b>Share one fact with its source.</b> Pick the entry that matters most where you live and send the link, not a screenshot, so the next reader can check it.</li>
+</ol>
+<p class="note">None of this needs a party, money or permission. Records change behaviour only when people read them.</p>
+
+<h2 id="help"><small>11 · Help us dig</small><span>What we are still looking for</span></h2>
 <ul>
   <li>The official count behind the traffic fines owed by government vehicles: the Council answer confirms the figures but gives no table.</li>
   <li>Any audit after 2018 of how government land is regularised, and who received the 1,055 acres.</li>
@@ -298,7 +371,7 @@ tr:last-child th { border-bottom: 0 }
 </ul>
 <p class="note">If you hold any of these documents, send only the document and where it came from. We do not ask for money, and we do not publish anything about private individuals.</p>
 
-<h2 id="sources"><small>11 · Sources</small><span>How this page was checked</span></h2>
+<h2 id="sources"><small>12 · Sources</small><span>How this page was checked</span></h2>
 <p>Every source linked above was opened and read on 31 December 2026, and the figures and words used here were found on the page. The Council answer, the pay Bills, the 2005 Act, the PRS reviews and the audit report were read as documents. Most other entries are press reports of an official record; where we could not open the record itself, the entry says so. A blocked or unread source was not used.</p>
 <p class="note">This page is in English only for now. Corrections are welcome: if an entry is wrong or out of date, tell us and we will fix it and say that we did.</p>
 </main>
