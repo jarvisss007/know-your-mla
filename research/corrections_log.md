@@ -9,3 +9,5 @@ Every correction to a published figure or claim, in either direction, with the d
 | 24 Nov 2026 | reports/statewide_check.html | Land development: 518 works, ₹20.2 crore material | 710 works, ₹26.9 crore material | same |
 | 30 Nov 2026 | reports/statewide_check.html | Bachigondanahalli: "no pond visible" | Adds the tank-bed explanation and the satellite water-history check | JRC Global Surface Water; Esri imagery |
 | 30 Nov 2026 | reports/statewide_check.html | Devadurga suspensions placed next to approval speed | Removed (the suspension order does not cite photo approvals) | Assembly Q 1359 of 21 Feb 2024 |
+| 31 Dec 2026 | reports/statewide_check.html | Top tile: ₹20.2 cr of material on "land development" (left over from before 24 Nov) | ₹26.9 cr, matching the section below it | Bhuvan-BHUGRAM records, full download |
+| 31 Dec 2026 | reports/statewide_check.html | "Material" used without a definition | Defined: the portal's material/skilled expenditure (materials plus skilled and semi-skilled wages); "wages" means unskilled wages | Bhuvan-BHUGRAM work details ("Expenditure Material/Skilled", "Expenditure Unskilled") |
